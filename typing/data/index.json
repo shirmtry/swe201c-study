@@ -1,0 +1,33 @@
+{
+  "title": "SWE201C · PE Typing",
+  "subtitle": "Luyện gõ đáp án — B5 · NO1 · NO2",
+  "papers": [
+    {
+      "slug": "b5",
+      "title": "SP26 — B5 PE",
+      "subtitle": "Practical Exam · Hotel Booking (HOBS)",
+      "totalPoints": 10,
+      "totalExercises": 6,
+      "totalChars": 6704,
+      "totalWords": 1024
+    },
+    {
+      "slug": "no1",
+      "title": "SP26 — NO1 PE",
+      "subtitle": "Practical Exam · Convenient Store (CSCMS)",
+      "totalPoints": 10,
+      "totalExercises": 6,
+      "totalChars": 6470,
+      "totalWords": 962
+    },
+    {
+      "slug": "no2",
+      "title": "SP26 — NO2 PE",
+      "subtitle": "Practical Exam · Clinic Management (CMS)",
+      "totalPoints": 10,
+      "totalExercises": 6,
+      "totalChars": 6616,
+      "totalWords": 973
+    }
+  ]
+}

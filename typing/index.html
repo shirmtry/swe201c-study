@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Luyện gõ đáp án PE — B5, NO1, NO2. Nhìn đáp án, gõ lại, nhấn Enter để nộp sau 5 giây và xem % chính xác, WPM, CPM."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <title>PE Typing — Luyện gõ đáp án</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#/" aria-label="Về trang chủ">
+          <span class="brand-mark" aria-hidden="true">⌨</span>
+          <span class="brand-text">
+            <strong>PE Typing</strong>
+            <small>Luyện gõ đáp án · B5 · NO1 · NO2</small>
+          </span>
+        </a>
+
+        <nav class="crumbs" id="crumbs" aria-label="Điều hướng"></nav>
+
+        <div class="top-actions">
+          <a class="btn btn-ghost" href="https://swe201c-pe.vercel.app" target="_blank" rel="noreferrer">
+            PE Study ↗
+          </a>
+          <button type="button" class="btn btn-icon" id="toggle-theme" aria-label="Đổi giao diện sáng/tối" title="Sáng/tối">
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="app" aria-live="polite">
+      <div class="loading">
+        <span class="spinner" aria-hidden="true"></span>
+        Đang tải bài luyện gõ…
+      </div>
+    </main>
+
+    <div class="countdown" id="countdown" hidden aria-live="assertive">
+      <div class="countdown-backdrop"></div>
+      <div class="countdown-card" role="status">
+        <p class="countdown-kicker">Đã ghi nhận bài làm</p>
+        <strong id="countdown-number">5</strong>
+        <p class="countdown-text">Đang nộp bài sau <span id="countdown-seconds">5</span> giây…</p>
+        <p class="countdown-hint">Kết quả sẽ hiện ngay sau đó</p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

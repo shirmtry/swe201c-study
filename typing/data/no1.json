@@ -1,0 +1,62 @@
+{
+  "slug": "no1",
+  "title": "SP26 — NO1 PE",
+  "subtitle": "Practical Exam · Convenient Store (CSCMS)",
+  "totalPoints": 10,
+  "exercises": [
+    {
+      "id": "no1-q1",
+      "number": 1,
+      "points": 2,
+      "question": "The team is very experienced; the manager proposes to use the Kanban model. Do you agree? List and explain the principles/practices/characteristics of Kanban, then match each of them to the project's characteristics to justify your answer.",
+      "answer": "Agree - Kanban fits CSCMS.\nVisualise the workflow: a board To Do -> Dev -> Review -> Test -> Deploy -> Done for every feature and every store onboarding wave.\nLimit WIP: split the 4-5 developers; cap 2 items per column (dev/test) so the team never onboards 200 stores at once.\nManage flow: measure cycle time per store go-live; deploy continuously instead of in fixed sprints.\nMake policies explicit: definition of done, onboarding checklist, POS-integration policy and incident escalation thresholds.\nImplement feedback loops: a daily replenishment/review meeting with store-ops representatives; a demo every 2 weeks.\nImprove collaboratively / evolve experimentally: use classes of service on the board (urgent POS bug vs. new feature).\nProject fit: requirements appear gradually as stores are onboarded, deployment is continuous, and the team is 4-5 developers + BA + store-ops -> a pull system fits better than fixed sprints.\nCaveat: a planning/replenishment cadence and a release plan (2 months -> 12 months) are still needed -> Kanban + Scrum (hybrid) is a valid option.",
+      "chars": 1075,
+      "words": 169
+    },
+    {
+      "id": "no1-q2",
+      "number": 2,
+      "points": 1,
+      "question": "The manager requires testing from the smallest unit up to the integrated system: unit tests focus on program structure; the higher levels are based on functional requirements. (a) Which type/level of testing is this? (0.7) (b) Who performs each level, and why? (0.3)",
+      "answer": "a. Type/level (0.7) - the V-model, four levels:\nUnit test - white-box/structural: checks the program structure (statement/branch coverage).\nIntegration test - checks the interfaces and communication between modules.\nSystem test - black-box against the functional requirements, end to end.\nAcceptance test (UAT) - against the customer's business needs.\n\nb. Who performs each level (0.3):\nUnit -> the developer who wrote the code (knows the internals, needs white-box, runs fast in CI).\nIntegration -> developer + tester (understand the interfaces and the build environment).\nSystem -> an independent tester/QA (black-box perspective, not biased by the code, driven by the requirements).\nAcceptance -> the customer/product owner + business representatives (the people who confirm business value).",
+      "chars": 793,
+      "words": 113
+    },
+    {
+      "id": "no1-q3",
+      "number": 3,
+      "points": 2,
+      "question": "From the project description, list: 5 functional requirements, 3 security requirements and 2 scalability requirements.",
+      "answer": "Functional (5)\nF1: A cashier scans products at the POS; the system records the transaction, applies promotions/loyalty discounts and issues a printed or digital receipt.\nF2: Store inventory is decremented in real time; below the reorder threshold the system automatically sends a replenishment request to the nearest warehouse.\nF3: Warehouse staff receive pick-and-pack orders on their handheld devices and update dispatch status; the system reconciles stock across the whole chain.\nF4: A store manager sets shift schedules, logs the daily cash reconciliation and tracks staff performance; any cash discrepancy alerts the store manager and HQ finance.\nF5: An HQ admin views a real-time dashboard of sales/margin/inventory KPIs, configures the catalogue and pricing rules and pushes campaigns; suppliers submit electronic delivery notes matched against purchase orders and discrepancies are flagged.\n\nSecurity (3)\nS1: Role-based credentials plus MFA are mandatory for store-manager and HQ accounts.\nS2: Data is encrypted with TLS 1.3 in transit and AES-256 at rest.\nS3: A tamper-evident audit log records every transaction, stock adjustment and configuration change, retained for >=3 years.\n\nScalability (2)\nSC1: Support >=200 concurrent POS sessions without degrading performance.\nSC2: The backend scales horizontally via container orchestration; every inter-service API is stateless and versioned so modules can be deployed independently.\n(Related performance: POS <1 s, dashboard <2 s, 99.9% uptime with failover.)",
+      "chars": 1514,
+      "words": 217
+    },
+    {
+      "id": "no1-q4",
+      "number": 4,
+      "points": 1.5,
+      "question": "Write 5 user stories derived from question 3.",
+      "answer": "As a cashier, I want to scan items and apply promotions/loyalty discounts at the POS so that checkout completes in under 1 second and the customer gets a receipt.\nAs a store manager, I want real-time stock levels with an automatic replenishment request below the reorder threshold so that fast-moving products never go out of stock.\nAs a warehouse staff member, I want pick-and-pack orders and dispatch updates on my handheld so that stock is reconciled across all locations automatically.\nAs a store manager, I want to log the daily cash reconciliation and be alerted on any discrepancy so that the HQ finance team can act immediately.\nAs an HQ administrator, I want a real-time KPI dashboard plus central catalogue/pricing configuration and campaign push so that I can manage the whole chain consistently.\n(Extra: As a supplier, I want to submit electronic delivery notes matched against purchase orders so that discrepancies are flagged before goods enter stock.)",
+      "chars": 966,
+      "words": 157
+    },
+    {
+      "id": "no1-q5",
+      "number": 5,
+      "points": 1,
+      "question": "List and describe in detail 2 design patterns that can be applied to CSCMS.",
+      "answer": "Observer (Publish-Subscribe)\nIntent: the Subject changes state and notifies every registered Observer automatically.\nApplied to CSCMS: Subject = InventoryService/PromotionService; Observers = POS terminal, HQ dashboard, replenishment service and cash-discrepancy alert.\nBenefit: when stock drops below the threshold, the POS, dashboard and warehouse update together without hard coupling.\nAdapter (or Facade)\nIntent: an Adapter converts the interface of a legacy POS terminal or supplier (EDI) into the CSCMS standard interface; a Facade exposes several services behind one simple API.\nApplied to CSCMS: LegacyPosAdapter and SupplierEdiAdapter (delivery note <-> PO); a CheckoutFacade wraps scan -> promotion -> inventory -> receipt.\nBenefit: 200 stores with different POS models are onboarded without touching the core; changing a supplier means adding an adapter.",
+      "chars": 865,
+      "words": 118
+    },
+    {
+      "id": "no1-q6",
+      "number": 6,
+      "points": 2.5,
+      "question": "Draw a Story Map for the activity \"Manage Product Sales\" (EOS format: A. Activities & user tasks - B. Releases).",
+      "answer": "A. Activities and user tasks\nSell products at the POS\n1.1 Scan a product and record the transaction\n1.2 Apply the promotion and loyalty discount\n1.3 Issue a printed/digital receipt\nControl inventory\n2.1 Decrement stock in real time\n2.2 Trigger the replenishment request\n2.3 Reconcile stock across locations\nManage store operations\n3.1 Set shift schedules\n3.2 Log the daily cash reconciliation\n3.3 Track staff performance\nConfigure chain-wide sales\n4.1 Monitor sales/margin/inventory KPIs\n4.2 Configure the catalogue and pricing rules\n4.3 Push promotions to the stores\n\nB. Releases\nRelease 1 - 1.1.1 scan & record; 1.2.1 apply promotion/loyalty; 1.3.1 issue receipt; 2.1.1 real-time stock decrement; 2.2.1 automatic replenishment request.\nRelease 2 - 3.1.1 shift scheduling; 3.2.1 daily cash reconciliation + discrepancy alert; 4.2.1 central catalogue/pricing config; 2.3.1 cross-location stock reconciliation; 4.3.1 campaign push.\nRelease 3 - 4.1.1 real-time KPI dashboard; 3.3.1 staff performance tracking; supplier delivery note <-> PO matching; MFA/audit-log compliance.\n\n| Release | User tasks (story) |\n|---|---|\n| R1 | 1.1.1, 1.2.1, 1.3.1, 2.1.1, 2.2.1 |\n| R2 | 3.1.1, 3.2.1, 4.2.1, 2.3.1, 4.3.1 |\n| R3 | 4.1.1, 3.3.1, supplier EDI matching, audit log |",
+      "chars": 1257,
+      "words": 188
+    }
+  ]
+}

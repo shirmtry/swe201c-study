@@ -1,0 +1,62 @@
+{
+  "slug": "b5",
+  "title": "SP26 — B5 PE",
+  "subtitle": "Practical Exam · Hotel Booking (HOBS)",
+  "totalPoints": 10,
+  "exercises": [
+    {
+      "id": "b5-q1",
+      "number": 1,
+      "points": 2,
+      "question": "The team is very experienced; the manager proposes to use the RUP process. Do you agree? List and explain the main RUP principles/practices/characteristics, then match each of them to the project's characteristics to justify your answer.",
+      "answer": "Agree - RUP fits HOBS.\nFour sequential, iterative phases: Inception (vision, business case) -> Elaboration (architecture baseline + risk reduction) -> Construction (build the bulk) -> Transition (deploy, handover).\nUse-case driven: the six core use cases (search & book, modify/cancel, check-in/out, housekeeping board, dynamic pricing, analytics) drive requirements -> analysis -> design -> test.\nArchitecture-centric: lock down six subsystems early (Booking, Payment, Pricing, Housekeeping, Analytics, Identity) -> matches \"a stable architectural baseline within the first 3 months\".\nIterative and incremental: the 12-month release is split into iterations; each iteration delivers a working slice (booking + search by month 3, property module by month 6, the full system by month 12).\nRisk-driven: PCI-DSS, 99.9% uptime and a <2 s search are the top risks -> prototype and validate them early in Elaboration.\nTeam and milestone fit: 5-6 developers + BA + UI/UX + hotel-ops representatives -> use a tailored RUP (drop heavyweight artifacts); milestones LCO (Inception) -> LCA (Elaboration) -> IOC (month 6) -> Product Release (month 12).\nCaveat: do not run full-weight RUP (too much documentation) - keep only the disciplines that pay off: Requirements, Analysis & Design, Implementation, Test, Deployment plus CM/PM/QA.",
+      "chars": 1322,
+      "words": 193
+    },
+    {
+      "id": "b5-q2",
+      "number": 2,
+      "points": 1,
+      "question": "The manager requires testing from the smallest unit up to the integrated system: at unit level the tests focus on program structure; at the higher levels they are based on functional requirements. (a) Which type/level of testing is this? (0.7) (b) Who performs each level and why is that a good fit? (0.3)",
+      "answer": "a. Type/level (0.7) - the V-model, four levels:\nUnit test - white-box/structural: checks the program structure (statement/branch coverage).\nIntegration test - checks the interfaces and communication between modules.\nSystem test - black-box against the functional requirements, end to end.\nAcceptance test (UAT) - against the customer's business needs.\n\nb. Who performs each level (0.3):\nUnit -> the developer who wrote the code (knows the internals, needs white-box, runs fast in CI).\nIntegration -> developer + tester (understand the interfaces and the build environment).\nSystem -> an independent tester/QA (black-box perspective, not biased by the code, driven by the requirements).\nAcceptance -> the customer/product owner + business representatives (the people who confirm business value).",
+      "chars": 793,
+      "words": 113
+    },
+    {
+      "id": "b5-q3",
+      "number": 3,
+      "points": 2,
+      "question": "From the project description, list: 5 functional requirements, 3 usability requirements and 2 performance requirements.",
+      "answer": "Functional (5)\nF1: A guest searches rooms by destination, date range, occupancy and room type and sees real-time availability and price.\nF2: A guest books a room (selects the room, enters personal and payment details) and receives email + SMS confirmation with a booking reference and cancellation policy.\nF3: A guest modifies or cancels a booking; the system recalculates fees, returns the room to inventory in real time and notifies the property.\nF4: A front-desk agent works the arrival/departure list, processes walk-ins, checks guests in/out and assigns rooms by housekeeping status.\nF5: A revenue manager configures dynamic pricing rules (season, occupancy, advance purchase) and views the occupancy/ADR/RevPAR dashboard.\n(Also: member accounts + loyalty; the housekeeping room-status board; corporate admin managing the portfolio, roles and permissions.)\n\nUsability (3)\nU1: The booking flow can be completed in <=5 steps by a first-time guest without a user manual.\nU2: The UI is responsive and works correctly on smartphone, tablet and desktop browsers.\nU3: Error messages are written in plain language that says exactly what to do next, with no technical jargon.\n\nPerformance (2)\nP1: Room-availability search returns results in <2 s for any date range up to 30 days, even when querying all 35 properties at once.\nP2: Booking confirmation is issued <5 s after the payment is authorised; 99.9% uptime with automated failover so no booking is lost.",
+      "chars": 1452,
+      "words": 226
+    },
+    {
+      "id": "b5-q4",
+      "number": 4,
+      "points": 1.5,
+      "question": "Write 5 user stories derived from question 3 (correct format: As a / I want / so that).",
+      "answer": "As a guest, I want to search rooms by destination, date range, occupancy and room type so that I can see real-time availability and price in one place.\nAs a first-time guest, I want to complete a booking in no more than five steps and receive email + SMS confirmation with a booking reference so that I can trust that my reservation is secured.\nAs a guest, I want to modify or cancel my booking myself and see the recalculated fee immediately so that I know the cost and the hotel can release the room to inventory.\nAs a front-desk agent, I want to check guests in/out and assign rooms based on live housekeeping status so that I never assign a dirty or out-of-order room.\nAs a revenue manager, I want to configure dynamic pricing rules (season, occupancy, advance purchase) on the analytics dashboard so that displayed rates stay current and RevPAR improves.",
+      "chars": 859,
+      "words": 153
+    },
+    {
+      "id": "b5-q5",
+      "number": 5,
+      "points": 1,
+      "question": "The manager asks you to apply design patterns. List and describe in detail 2 design patterns from the course that can be used in the project.",
+      "answer": "Observer (Publish-Subscribe)\nIntent: when one object (the Subject) changes state, every dependent object (Observer) is notified automatically, without polling.\nApplied to HOBS: Subject = BookingService/HousekeepingService; Observers = the front-desk view, the notification service (email/SMS) and the analytics dashboard.\nBenefit: a housekeeping update appears immediately at the front desk and a new booking appears immediately on the dashboard -> low coupling, and new consumers are easy to add.\nStrategy\nIntent: encapsulate interchangeable algorithms in separate classes so the right one can be selected at runtime.\nApplied to HOBS: PricingStrategy = {SeasonRate, OccupancyRate, AdvancePurchaseRate, MemberRate, PromoRate}; PaymentStrategy = {Card (PCI-DSS tokenised), BankTransfer, EWallet}.\nBenefit: adding a new pricing rule or payment channel means adding a class, without modifying the booking flow (Open/Closed), and each strategy can be tested on its own.",
+      "chars": 965,
+      "words": 129
+    },
+    {
+      "id": "b5-q6",
+      "number": 6,
+      "points": 2.5,
+      "question": "Draw a Story Map for the activities \"Manage Room Search, Reservation, and Booking Management\" (EOS format: A. Activities & user tasks - B. Releases).",
+      "answer": "A. Activities and user tasks\nSearch availability\n1.1 Search by destination and dates\n1.2 Filter by occupancy and room type\n1.3 View the real-time dynamic price\nReservation and booking\n2.1 Enter guest and payment details\n2.2 Confirm the booking (email + SMS)\n2.3 Apply the member/promo rate\nManage own booking\n3.1 View booking history\n3.2 Modify the booking (recalculate fee)\n3.3 Cancel the booking (release inventory)\nManage property booking operations\n4.1 View the arrival/departure list\n4.2 Assign a room by housekeeping status\n4.3 Process a walk-in reservation\n\nB. Releases\nRelease 1 - 1.1.1 search by destination/date; 1.2.1 filter occupancy/room type; 2.1.1 enter guest and payment details; 2.2.1 confirm the booking with a reference; 3.3.1 cancel the booking and release inventory.\nRelease 2 - 1.3.1 show the real-time dynamic price; 2.3.1 apply the member/promo rate; 3.1.1 view booking history; 3.2.1 modify the booking and recalculate the fee; 4.1.1 view the arrival/departure list.\nRelease 3 - 4.2.1 assign a room by housekeeping status; 4.3.1 process a walk-in; 4.2.2 a live room-status board for housekeeping; 2.2.2 a post-stay review.\n\n| Release | User tasks (stories) |\n|---|---|\n| R1 | 1.1.1, 1.2.1, 2.1.1, 2.2.1, 3.3.1 |\n| R2 | 1.3.1, 2.3.1, 3.1.1, 3.2.1, 4.1.1 |\n| R3 | 4.2.1, 4.3.1, 4.2.2, 2.2.2 |",
+      "chars": 1313,
+      "words": 210
+    }
+  ]
+}
