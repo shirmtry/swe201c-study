@@ -12,7 +12,9 @@ FE **không** nằm trong thư mục này.
 
 ## Chạy thử
 
-Không cần build. Chỉ cần một static server (do trình duyệt chặn `fetch()` khi mở `file://`):
+Không cần build. Mở trực tiếp `pe/index.html` bằng trình duyệt (double-click) là được — dữ liệu đã được nhúng sẵn trong `assets/data.js` nên không cần server.
+
+Nếu muốn chạy qua HTTP:
 
 ```powershell
 npx serve pe
@@ -20,14 +22,13 @@ npx serve pe
 npx http-server pe
 ```
 
-Sau đó mở link mà server in ra.
-
 ## Có gì trong đây
 
 - `index.html` — khung trang.
 - `assets/style.css` — giao diện sáng/tối, responsive, style khi in.
 - `assets/app.js` — hash routing, render markdown, sơ đồ Mermaid, ẩn/hiện đề, copy bài làm, lightbox ảnh đề.
 - `data/` — 3 file JSON đã chuẩn hoá (Unicode NFC, whitespace gọn) + `index.json`.
+- `assets/data.js` — bản nhúng của dữ liệu, để mở `index.html` trực tiếp bằng `file://`.
 - `images/` — ảnh đề gốc của từng bài.
 - `vendor/` — `marked` và `mermaid` bundle sẵn, không phụ thuộc CDN.
 

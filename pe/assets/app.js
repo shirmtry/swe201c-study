@@ -474,6 +474,16 @@
     applyTheme();
     applyExamVisibility();
 
+    // Embedded data (assets/data.js) lets the page work from file:// too.
+    if (window.__PE_DATA__?.index) {
+      state.index = window.__PE_DATA__.index;
+      for (const [slug, paper] of Object.entries(window.__PE_DATA__.papers || {})) {
+        state.papers.set(slug, paper);
+      }
+      render();
+      return;
+    }
+
     try {
       const index = await fetchJson('data/index.json');
       state.index = index;
