@@ -109,7 +109,7 @@ function QuestionCard({ q, exam, onZoom, highlight }) {
           style={{ borderColor: 'var(--border)' }}
           title="Xem ảnh đề gốc"
         >
-          <img src={q.image} alt={`Đề câu ${q.number}`} className="max-h-56 w-full object-contain object-top" loading="lazy" />
+          <img src={q.image} alt={`Đề câu ${q.number}`} className="max-h-56 w-full object-contain object-top" decoding="async" />
         </button>
       )}
 
