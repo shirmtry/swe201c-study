@@ -1,0 +1,1434 @@
+{
+  "examTitle": "SWE201c - SP26 - FE - RE",
+  "examType": "FE",
+  "source": "OCR from images (.md đề + ảnh đáp án)",
+  "processedAt": "2026-12-05T05:24:23.745Z",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "content": "In Software Development, what does the principle 'Build Quality In' mainly advocate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Perform quality control at the end of the project"
+        },
+        {
+          "label": "B",
+          "text": "Outsource testing to external vendors"
+        },
+        {
+          "label": "C",
+          "text": "Integrate quality assurance practices throughout development"
+        },
+        {
+          "label": "D",
+          "text": "Avoid customer involvement in reviews"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Build Quality In: lồng ghép QA vào suốt quá trình phát triển, không kiểm tra ở cuối dự án.",
+      "ocrFixed": false,
+      "image": "images/re/001.webp",
+      "notes": ""
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "content": "In your current project, you have access to some intern development resources, which are not currently operating at full capacity. You also know that the testing timeline will be truncated, due to delays in critical-path module development. Which strategy should you employ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allow the testing team to work without (or with quick-to-develop) drivers and stubs, and utilize the intern resources to aid testing once all critical-path development is complete"
+        },
+        {
+          "label": "B",
+          "text": "Utilize the intern resources to design and develop drivers and stubs, while work continues on critical-path module development"
+        },
+        {
+          "label": "C",
+          "text": "Allow the testing team to work without (or with quick-to-develop) drivers and stubs, while using intern resources to aid critical-path development"
+        },
+        {
+          "label": "D",
+          "text": "Make no changes to the current project testing or development allocations, utilizing intern resources to create documentation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dùng nguồn intern để viết driver/stub → test sớm, không chờ module critical-path xong.",
+      "ocrFixed": false,
+      "image": "images/re/002.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "content": "How do you deliver fast (i.e reduce cycle time) without compromising the quality?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Finish the work and leave quality for later."
+        },
+        {
+          "label": "B",
+          "text": "Have people work on multiple things at the same time."
+        },
+        {
+          "label": "C",
+          "text": "Ask people to work overtime."
+        },
+        {
+          "label": "D",
+          "text": "Minimize the number of items in-process."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Giảm số item in-process (WIP) → rút ngắn cycle time mà vẫn giữ chất lượng.",
+      "ocrFixed": false,
+      "image": "images/re/003.webp",
+      "notes": ""
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "content": "Which effective elements of the waterfall model than other ones?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Documentation is produced in each phase"
+        },
+        {
+          "label": "B",
+          "text": "The product meets the immediate needs of customers"
+        },
+        {
+          "label": "C",
+          "text": "The waterfall model can deliver the software product with fast speed"
+        },
+        {
+          "label": "D",
+          "text": "All of the others"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Waterfall tạo tài liệu ở mỗi pha — điểm mạnh so với các model khác.",
+      "ocrFixed": false,
+      "image": "images/re/004.webp",
+      "notes": ""
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "content": "Which of the following is NOT the benefits of the Unified Process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Supports quality and reuse by emphasizing on architecture"
+        },
+        {
+          "label": "B",
+          "text": "Supports/encourages risk identification and mitigation"
+        },
+        {
+          "label": "C",
+          "text": "Easy to understand and implement"
+        },
+        {
+          "label": "D",
+          "text": "Flexible for handling change."
+        },
+        {
+          "label": "F",
+          "text": "Supports to incorporate other models in the process for e.g you can use Agile in construction phase."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "\"Easy to understand and implement\" là nhược điểm của UP, không phải lợi ích.",
+      "ocrFixed": false,
+      "image": "images/re/005.webp",
+      "notes": ""
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "content": "It is possible for errors to remain undiscovered as long as the erroneous ________ is never used.",
+      "options": [
+        {
+          "label": "A",
+          "text": "component"
+        },
+        {
+          "label": "B",
+          "text": "test data"
+        },
+        {
+          "label": "C",
+          "text": "test case"
+        },
+        {
+          "label": "D",
+          "text": "output"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Lỗi có thể không bị phát hiện nếu component lỗi không bao giờ được dùng.",
+      "ocrFixed": false,
+      "image": "images/re/006.webp",
+      "notes": ""
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "content": "Which of the following is most preferred?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allowing one module to affect the program flow of another via the use of a flag (control coupling)"
+        },
+        {
+          "label": "B",
+          "text": "Having more than one module rely on the same version of the RSS standard (external coupling)"
+        },
+        {
+          "label": "C",
+          "text": "Allowing one module to affect the program flow of another via the use of a state message (message coupling)"
+        },
+        {
+          "label": "D",
+          "text": "Having two modules rely on the same global information structure (common coupling)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Message coupling là dạng lỏng nhất → được ưu tiên nhất.",
+      "ocrFixed": false,
+      "image": "images/re/007.webp",
+      "notes": ""
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "content": "Which is not a core property of Kanban?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daily stand-up"
+        },
+        {
+          "label": "B",
+          "text": "Limit work-in-progress"
+        },
+        {
+          "label": "C",
+          "text": "Measure & Manage Flow"
+        },
+        {
+          "label": "D",
+          "text": "Make Process Policies Explicit"
+        },
+        {
+          "label": "F",
+          "text": "Use Models to Recognize Improvement Opportunities"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daily stand-up là nghi thức Scrum/XP, không phải thuộc tính lõi của Kanban.",
+      "ocrFixed": false,
+      "image": "images/re/008.webp",
+      "notes": ""
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "content": "If you need to have a cutover strategy where the replacement machine is running and ready for installation, then you would choose which of the following cutover strategies?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hot failover"
+        },
+        {
+          "label": "B",
+          "text": "Warm standby"
+        },
+        {
+          "label": "C",
+          "text": "Cold backup"
+        },
+        {
+          "label": "D",
+          "text": "Warm failover"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Warm standby: máy thay thế đang chạy và sẵn sàng cài đặt.",
+      "ocrFixed": false,
+      "image": "images/re/009.webp",
+      "notes": ""
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "content": "Who is often credited with popularizing the concept of design thinking in the business world?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tim Brown"
+        },
+        {
+          "label": "B",
+          "text": "Clayton Christensen"
+        },
+        {
+          "label": "C",
+          "text": "Steve Jobs"
+        },
+        {
+          "label": "D",
+          "text": "Michael Porter"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tim Brown (IDEO) phổ biến design thinking trong giới kinh doanh.",
+      "ocrFixed": false,
+      "image": "images/re/010.webp",
+      "notes": ""
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "content": "Which the software process model is appropriate easy to define of progress milestones?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The waterfall model"
+        },
+        {
+          "label": "B",
+          "text": "The incremental model"
+        },
+        {
+          "label": "C",
+          "text": "The spiral model"
+        },
+        {
+          "label": "D",
+          "text": "None of the other choices"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Waterfall dễ xác định mốc tiến độ vì các pha tuần tự rõ ràng.",
+      "ocrFixed": false,
+      "image": "images/re/011.webp",
+      "notes": ""
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "content": "Where does software design fit in the traditional waterfall software development lifecycle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Between implementation and deployment"
+        },
+        {
+          "label": "B",
+          "text": "Between architecture and implementation"
+        },
+        {
+          "label": "C",
+          "text": "Between specification and architecture"
+        },
+        {
+          "label": "D",
+          "text": "Before requirements"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Trong waterfall: specification → design (architecture) → implementation.",
+      "ocrFixed": false,
+      "image": "images/re/012.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "content": "What is the primary goal of implementing Kaizen in a factory?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To increase the number of employees."
+        },
+        {
+          "label": "B",
+          "text": "To improve processes and quality."
+        },
+        {
+          "label": "C",
+          "text": "To reduce the factory's operational costs."
+        },
+        {
+          "label": "D",
+          "text": "To expand the factory's physical space."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kaizen = cải tiến liên tục quy trình và chất lượng.",
+      "ocrFixed": false,
+      "image": "images/re/013.webp",
+      "notes": ""
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "content": "Which method is associated with Lean Startup principles to build a minimum viable product (MVP) quickly and learn from feedback?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Waterfall Model"
+        },
+        {
+          "label": "B",
+          "text": "Kanban"
+        },
+        {
+          "label": "C",
+          "text": "Lean Startup"
+        },
+        {
+          "label": "D",
+          "text": "Scrum"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lean Startup: build MVP nhanh, đo lường và học từ feedback.",
+      "ocrFixed": false,
+      "image": "images/re/014.webp",
+      "notes": ""
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "content": "If you need to have a cutover strategy where the replacement services are ready for the redirection of data with no installation, then you would choose which of the following cutover strategies?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hot failover"
+        },
+        {
+          "label": "B",
+          "text": "Warm standby"
+        },
+        {
+          "label": "C",
+          "text": "Cold backup"
+        },
+        {
+          "label": "D",
+          "text": "Warm failover"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hot failover: dịch vụ thay thế sẵn sàng nhận/điều hướng dữ liệu, không cần cài đặt.",
+      "ocrFixed": false,
+      "image": "images/re/015.webp",
+      "notes": ""
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "content": "What is difference between design pattern and application framework?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application framework can be run immediately without implementing while the design pattern must be implemented or extended depending the abstraction to run"
+        },
+        {
+          "label": "B",
+          "text": "Application framework must be implemented or extending depending the abstraction to run while the design pattern can be run without implementing"
+        },
+        {
+          "label": "C",
+          "text": "All of the others"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Framework phải được implement/extend để chạy; design pattern chỉ là mẫu thiết kế để áp dụng.",
+      "ocrFixed": false,
+      "image": "images/re/016.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "content": "What is not the purpose of version control systems?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Backup and Recovery"
+        },
+        {
+          "label": "B",
+          "text": "Branching and Merging"
+        },
+        {
+          "label": "C",
+          "text": "Traceability"
+        },
+        {
+          "label": "D",
+          "text": "Change Ignorance"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Version control không phục vụ \"Change Ignorance\" mà là backup, branch/merge, traceability.",
+      "ocrFixed": false,
+      "image": "images/re/017.webp",
+      "notes": ""
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "content": "In the Observer Pattern, what is the primary role of the 'Subject' component?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It observes changes in dependent objects"
+        },
+        {
+          "label": "B",
+          "text": "It notifies observers when its state changes"
+        },
+        {
+          "label": "C",
+          "text": "It implements multiple algorithms at runtime"
+        },
+        {
+          "label": "D",
+          "text": "It adapts incompatible interfaces"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Subject thông báo cho observer khi state của nó thay đổi.",
+      "ocrFixed": false,
+      "image": "images/re/018.webp",
+      "notes": ""
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "content": "Which is a false statement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Manually created tests can use randomly selected inputs to maximize defect finding"
+        },
+        {
+          "label": "B",
+          "text": "Code coverage includes statement coverage, ensuring all code statements are executed at least once by at least one test case and all tests pass."
+        },
+        {
+          "label": "C",
+          "text": "Program testing helps find defects, but testing can not prove there are no bugs."
+        },
+        {
+          "label": "D",
+          "text": "The developer of the code is the best person to test that code."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sai: người viết code không phải người tốt nhất để test code của mình (chỉ test hộp trắng phần nhỏ).",
+      "ocrFixed": false,
+      "image": "images/re/019.webp",
+      "notes": ""
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "content": "Select the steps involved in each cycle of the Spiral Model for software development. (Select all that apply)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Define objectives and identify alternatives."
+        },
+        {
+          "label": "B",
+          "text": "Evaluate alternatives and identify risks."
+        },
+        {
+          "label": "C",
+          "text": "Develop and test the prototype."
+        },
+        {
+          "label": "D",
+          "text": "Implement final product without testing."
+        },
+        {
+          "label": "E",
+          "text": "Skip risk analysis for speed."
+        },
+        {
+          "label": "F",
+          "text": "Deploy the solution immediately after design."
+        }
+      ],
+      "correctAnswer": "AB",
+      "explanation": "Mỗi vòng Spiral: xác định mục tiêu/alternatives (A) rồi đánh giá alternatives & rủi ro (B).",
+      "ocrFixed": false,
+      "image": "images/re/020.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, B. Spiral Model: vòng lặp gồm xác định mục tiêu (A) và đánh giá/giảm rủi ro (B); ảnh không đánh dấu C, D.",
+      "correctAnswers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "content": "Choose the most accurate answer: Low coupling aids in...",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decomposability"
+        },
+        {
+          "label": "B",
+          "text": "Abstracting away complex information"
+        },
+        {
+          "label": "C",
+          "text": "Ensuring that changes don't cross boundaries of modules"
+        },
+        {
+          "label": "D",
+          "text": "Lower corruption rate of data"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Low coupling giúp thay đổi không lan qua ranh giới module.",
+      "ocrFixed": false,
+      "image": "images/re/021.webp",
+      "notes": ""
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "content": "Which of the four aspects of modularity can be described as: How well a module meets a single well-defined goal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Information Hiding"
+        },
+        {
+          "label": "B",
+          "text": "Cohesion"
+        },
+        {
+          "label": "C",
+          "text": "Data Encapsulation"
+        },
+        {
+          "label": "D",
+          "text": "Coupling"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cohesion = mức độ module đạt một mục tiêu duy nhất, rõ ràng.",
+      "ocrFixed": false,
+      "image": "images/re/022.webp",
+      "notes": ""
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "content": "What is wrong with the following story? \"As a product owner, I want a list of highly-rated restaurants on the brochure.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "It doesn't specify the value of the story (the \"why\" is missing)."
+        },
+        {
+          "label": "B",
+          "text": "The user who benefits from this story is missing (the \"who\" is missing)."
+        },
+        {
+          "label": "C",
+          "text": "The story is not small."
+        },
+        {
+          "label": "D",
+          "text": "The story is not negotiable"
+        }
+      ],
+      "correctAnswer": "AB",
+      "explanation": "Story thiếu \"why\" (giá trị) và thiếu \"who\" (người dùng hưởng lợi).",
+      "ocrFixed": false,
+      "image": "images/re/023.webp",
+      "notes": "Ảnh đánh dấu A, B.",
+      "correctAnswers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "content": "Which of the following statements does not belong to validation in software testing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Focuses on ensuring that the software meets the actual needs and expectations of the users."
+        },
+        {
+          "label": "B",
+          "text": "Answers the question: \"Are we building the right product?\""
+        },
+        {
+          "label": "C",
+          "text": "Performs checking if the software conforms to its specifications through methods like code reviews and inspections."
+        },
+        {
+          "label": "D",
+          "text": "Involves testing the software in real-world scenarios to confirm that it satisfies user requirements and provides a satisfactory experience."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Validation kiểm tra \"đúng sản phẩm cần\" — không phải kiểm tra theo specification (đó là verification).",
+      "ocrFixed": false,
+      "image": "images/re/024.webp",
+      "notes": ""
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "content": "Which of the following is a critical aspect to consider when planning for deployment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The color scheme of the user interface"
+        },
+        {
+          "label": "B",
+          "text": "The marketing strategy for the product"
+        },
+        {
+          "label": "C",
+          "text": "The planned steps for installation"
+        },
+        {
+          "label": "D",
+          "text": "The number of users expected to use the software"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khi lập kế hoạch deployment, các bước cài đặt là yếu tố then chốt.",
+      "ocrFixed": false,
+      "image": "images/re/025.webp",
+      "notes": ""
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "content": "What is one of the primary benefits of using the Sashimi Model?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It guarantees that all requirements are completed before starting design."
+        },
+        {
+          "label": "B",
+          "text": "It allows for overlapping phases, potentially shortening development time."
+        },
+        {
+          "label": "C",
+          "text": "It eliminates the need for testing."
+        },
+        {
+          "label": "D",
+          "text": "It requires all team members to have the same skills."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sashimi cho phép các pha chồng lấn → rút ngắn thời gian phát triển.",
+      "ocrFixed": false,
+      "image": "images/re/026.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "content": "What is the primary focus of software architecture in the software development process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Designing individual components."
+        },
+        {
+          "label": "B",
+          "text": "Overarching, cross-cutting concerns for the system."
+        },
+        {
+          "label": "C",
+          "text": "Writing code in specific programming languages."
+        },
+        {
+          "label": "D",
+          "text": "Creating user interfaces."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kiến trúc tập trung vào các concern xuyên suốt (cross-cutting), không phải từng component.",
+      "ocrFixed": false,
+      "image": "images/re/027.webp",
+      "notes": ""
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "content": "Which of the following is considered the most difficult in the software development process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Developing a Java program to meet the designed solution"
+        },
+        {
+          "label": "B",
+          "text": "Testing the solution with users"
+        },
+        {
+          "label": "C",
+          "text": "Accurately identifying user needs"
+        },
+        {
+          "label": "D",
+          "text": "Determining the accurate market price for the finished product"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Xác định đúng nhu cầu người dùng là việc khó nhất trong phát triển phần mềm.",
+      "ocrFixed": false,
+      "image": "images/re/028.webp",
+      "notes": ""
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "content": "A UNIX program where the output of one program is the input of another, is an example of which of the software architecture models below:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Blackboard Model."
+        },
+        {
+          "label": "B",
+          "text": "Layered Model."
+        },
+        {
+          "label": "C",
+          "text": "Pipe-and-Filter Model."
+        },
+        {
+          "label": "D",
+          "text": "Event-based Model"
+        },
+        {
+          "label": "E",
+          "text": "Client-Server Model."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Output chương trình này là input chương trình khác → Pipe-and-Filter.",
+      "ocrFixed": false,
+      "image": "images/re/029.webp",
+      "notes": ""
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "content": "What does a Burn down chart primarily help a team identify?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The amount of work remaining in the sprint."
+        },
+        {
+          "label": "B",
+          "text": "Whether the team is on track to complete the sprint goal."
+        },
+        {
+          "label": "C",
+          "text": "Trends in work progress over time."
+        },
+        {
+          "label": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Burndown chart cho biết khối lượng còn lại, có đúng tiến độ không và xu hướng → tất cả.",
+      "ocrFixed": false,
+      "image": "images/re/030.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "content": "Which testing approach is most consistent with Agile?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Testing only at end"
+        },
+        {
+          "label": "B",
+          "text": "CI with automated unit tests"
+        },
+        {
+          "label": "C",
+          "text": "Manual regression once/release"
+        },
+        {
+          "label": "D",
+          "text": "Avoid docs"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Agile phù hợp CI + unit test tự động, không test một lần ở cuối.",
+      "ocrFixed": false,
+      "image": "images/re/031.webp",
+      "notes": ""
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "content": "Parts of modules are together in the same file. This is an example of what type of cohesion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Procedural cohesion"
+        },
+        {
+          "label": "B",
+          "text": "Logical association cohesion"
+        },
+        {
+          "label": "C",
+          "text": "Temporal cohesion"
+        },
+        {
+          "label": "D",
+          "text": "Coincidental cohesion"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Các phần không liên quan bị đặt cùng file → coincidental cohesion.",
+      "ocrFixed": false,
+      "image": "images/re/032.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "content": "What is one of the main issues identified with the Predictive (Waterfall) model?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It allows for continuous user feedback."
+        },
+        {
+          "label": "B",
+          "text": "It often leads to late discovery of problems."
+        },
+        {
+          "label": "C",
+          "text": "It encourages collaboration among team members."
+        },
+        {
+          "label": "D",
+          "text": "It reduces the cost of change."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Waterfall thường phát hiện vấn đề muộn (late discovery).",
+      "ocrFixed": false,
+      "image": "images/re/033.webp",
+      "notes": ""
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "content": "What is usually plotted on the x-axis of the Sprint Burndown Chart?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Days of the sprint"
+        },
+        {
+          "label": "B",
+          "text": "Tasks"
+        },
+        {
+          "label": "C",
+          "text": "Hours"
+        },
+        {
+          "label": "D",
+          "text": "Team member names"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ảnh đánh dấu D, nhưng theo kiến thức SWE201C trục x là \"Days of the sprint\" (A) — cần verify.",
+      "ocrFixed": false,
+      "image": "images/re/034.webp",
+      "notes": "Ảnh đánh dấu D nhưng kiến thức SWE201C: trục x = Days of the sprint (A) — cần verify."
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "content": "What is the purpose of the daily standup? Choose correct answers.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daily team planning"
+        },
+        {
+          "label": "B",
+          "text": "Overlooking obstacles"
+        },
+        {
+          "label": "C",
+          "text": "Collaboration"
+        },
+        {
+          "label": "D",
+          "text": "Status check"
+        }
+      ],
+      "correctAnswer": "ACD",
+      "explanation": "Daily stand-up: lập kế hoạch ngày (A), cộng tác (C), kiểm tra trạng thái (D) — không phải \"bỏ qua trở ngại\".",
+      "ocrFixed": false,
+      "image": "images/re/035.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, C, D. Daily stand-up: A (kế hoạch ngày), C (cộng tác), D (status check).",
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "content": "Which of the following is a key activity in sprint planning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Capacity determination."
+        },
+        {
+          "label": "B",
+          "text": "Backlog grooming."
+        },
+        {
+          "label": "C",
+          "text": "Updating the task board."
+        },
+        {
+          "label": "D",
+          "text": "Generating new user stories."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sprint Planning xác định capacity của team là hoạt động chính.",
+      "ocrFixed": false,
+      "image": "images/re/036.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "content": "The loosest type of coupling; components only communicate through parameters or message passing. This is an example of what type of coupling?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Loose no coupling"
+        },
+        {
+          "label": "B",
+          "text": "Loose data coupling"
+        },
+        {
+          "label": "C",
+          "text": "Loose message coupling"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Chỉ trao đổi qua tham số/message → loose data coupling.",
+      "ocrFixed": false,
+      "image": "images/re/037.webp",
+      "notes": ""
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "content": "One of the practices of XP is \"Whole Team\". Which of the following statements align with its meaning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The whole team should be working together to meet the team's commitment"
+        },
+        {
+          "label": "B",
+          "text": "All the skills necessary to deliver the software product should be present on the team."
+        },
+        {
+          "label": "C",
+          "text": "The whole team should be energized and passionate about the product they are building."
+        },
+        {
+          "label": "D",
+          "text": "The whole team should always sit together in a room."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Whole Team: đủ kỹ năng cần thiết trong team + cùng cam kết (A, B) — không bắt buộc ngồi cùng phòng.",
+      "ocrFixed": false,
+      "image": "images/re/038.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "content": "Which XP practice prescribes that \"the code [always be] written by two programmers at one machine\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pair Programming"
+        },
+        {
+          "label": "B",
+          "text": "Twin Programming"
+        },
+        {
+          "label": "C",
+          "text": "Peer Programming"
+        },
+        {
+          "label": "D",
+          "text": "Buddy Programming"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pair Programming: 2 lập trình viên, 1 máy.",
+      "ocrFixed": false,
+      "image": "images/re/039.webp",
+      "notes": ""
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "content": "The four types of weak cohesion are:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coincidental, temporal, sequential, logical association"
+        },
+        {
+          "label": "B",
+          "text": "Coincidental, temporal, procedural, logical association"
+        },
+        {
+          "label": "C",
+          "text": "Communicational, sequential, object, functional"
+        },
+        {
+          "label": "D",
+          "text": "There is no such thing as loose cohesion"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "4 loại cohesion yếu: coincidental, temporal, procedural, logical.",
+      "ocrFixed": false,
+      "image": "images/re/040.webp",
+      "notes": ""
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "content": "Which estimation style involves team members individually estimating stories and then discussing discrepancies to reach a consensus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Planning Poker."
+        },
+        {
+          "label": "B",
+          "text": "Card Sorting."
+        },
+        {
+          "label": "C",
+          "text": "Free Form."
+        },
+        {
+          "label": "D",
+          "text": "Story Board."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Planning Poker: mỗi người ước lượng riêng rồi thảo luận đến đồng thuận.",
+      "ocrFixed": false,
+      "image": "images/re/041.webp",
+      "notes": ""
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "content": "What are not the key roles in Scrum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Project manager"
+        },
+        {
+          "label": "B",
+          "text": "Product owner"
+        },
+        {
+          "label": "C",
+          "text": "Scrum master"
+        },
+        {
+          "label": "D",
+          "text": "The team"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Scrum không có vai trò Project Manager (chỉ PO, SM, team).",
+      "ocrFixed": false,
+      "image": "images/re/042.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "content": "In Scrum projects, we plan to \"learn as we go\" because",
+      "options": [
+        {
+          "label": "A",
+          "text": "It creates a better relationship between the developers and customer representatives"
+        },
+        {
+          "label": "B",
+          "text": "Many projects are evolutionary, and a better solution emerges this way"
+        },
+        {
+          "label": "C",
+          "text": "It is time-consuming to analyze everything at the beginning of a project"
+        },
+        {
+          "label": "D",
+          "text": "It prevents late delivery of the project"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Nhiều dự án tiến hóa → giải pháp tốt dần lên khi \"learn as we go\".",
+      "ocrFixed": false,
+      "image": "images/re/043.webp",
+      "notes": ""
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "content": "The three types of tight coupling are:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Control; Data Structure; Message"
+        },
+        {
+          "label": "B",
+          "text": "Content, Common; External"
+        },
+        {
+          "label": "C",
+          "text": "There is no such thing as tight coupling"
+        },
+        {
+          "label": "D",
+          "text": "Data; Message; None"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "3 loại tight coupling: content, common, external.",
+      "ocrFixed": false,
+      "image": "images/re/044.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "content": "What is the primary benefit of using acceptance tests in the Agile approach to user requirements?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Validation of user requirements"
+        },
+        {
+          "label": "B",
+          "text": "Improved documentation"
+        },
+        {
+          "label": "C",
+          "text": "Enhanced team collaboration"
+        },
+        {
+          "label": "D",
+          "text": "Better time management"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Acceptance test xác nhận (validate) yêu cầu người dùng.",
+      "ocrFixed": false,
+      "image": "images/re/045.webp",
+      "notes": ""
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "content": "What characteristic does a good user story have according to the INVEST acronym?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Valuable"
+        },
+        {
+          "label": "B",
+          "text": "Imprecise"
+        },
+        {
+          "label": "C",
+          "text": "Rigid"
+        },
+        {
+          "label": "D",
+          "text": "Expansive"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "INVEST: Valuable là tiêu chí bắt buộc của user story tốt.",
+      "ocrFixed": false,
+      "image": "images/re/046.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "content": "Choose the most accurate answer: Low coupling aids in...",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decomposability"
+        },
+        {
+          "label": "B",
+          "text": "Abstracting away complex information"
+        },
+        {
+          "label": "C",
+          "text": "Ensuring that changes don't cross boundaries of modules"
+        },
+        {
+          "label": "D",
+          "text": "Lower corruption rate of data"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Low coupling giúp thay đổi không lan qua ranh giới module.",
+      "ocrFixed": false,
+      "image": "images/re/047.webp",
+      "notes": ""
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "content": "WRSPM stands for",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wide, Requirement, Software, Planning and Model."
+        },
+        {
+          "label": "B",
+          "text": "World, Requirement, Specification, Program and Machine."
+        },
+        {
+          "label": "C",
+          "text": "None of the others"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "WRSPM = World, Requirement, Specification, Program, Machine.",
+      "ocrFixed": false,
+      "image": "images/re/048.webp",
+      "notes": ""
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "content": "Select the architectural viewpoints and perspectives commonly used in software architecture. (Select all that apply)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Functional viewpoint"
+        },
+        {
+          "label": "B",
+          "text": "Development viewpoint"
+        },
+        {
+          "label": "C",
+          "text": "Usability perspective"
+        },
+        {
+          "label": "D",
+          "text": "Maintenance perspective"
+        }
+      ],
+      "correctAnswer": "AB",
+      "explanation": "Viewpoint thường dùng: functional và development (kèm concurrency, physical, scenario).",
+      "ocrFixed": false,
+      "image": "images/re/049.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, B.",
+      "correctAnswers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "content": "Which of the following best describes the value of communication in XP?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Team members should communicate only when necessary."
+        },
+        {
+          "label": "B",
+          "text": "Effective communication can help resolve issues quickly."
+        },
+        {
+          "label": "C",
+          "text": "Communication is not important in software development."
+        },
+        {
+          "label": "D",
+          "text": "Team members should only communicate through written messages."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Giao tiếp hiệu quả giúp giải quyết vấn đề nhanh — giá trị cốt lõi của XP.",
+      "ocrFixed": false,
+      "image": "images/re/050.webp",
+      "notes": "Câu hỏi chọn nhiều đáp án."
+    }
+  ]
+}
