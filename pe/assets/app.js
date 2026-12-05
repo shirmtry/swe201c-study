@@ -409,12 +409,11 @@
 
     if (event.target.closest('[data-print]')) {
       window.print();
-      return;
     }
+  });
 
-    if (event.target.closest('[data-close]')) {
-      closeImages();
-    }
+  lightbox.addEventListener('click', (event) => {
+    if (event.target.closest('[data-close]')) closeImages();
   });
 
   document.addEventListener('keydown', (event) => {

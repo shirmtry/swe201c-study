@@ -1181,6 +1181,11 @@ pre.mermaid-error {
     grid-template-columns: 1fr 1fr;
   }
 
+  body.hide-exam .qa-grid,
+  .qa.exam-off .qa-grid {
+    grid-template-columns: 1fr;
+  }
+
   .case-study:not([open]) .case-body {
     display: block;
   }
