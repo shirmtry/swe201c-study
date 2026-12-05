@@ -8,7 +8,7 @@
     "dev": "vite --host 127.0.0.1",
     "build": "node scripts/sync-data.mjs && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "deploy": "vercel --prod --yes",
+    "deploy": "npm run build && node scripts/make-prebuilt.mjs && vercel deploy --prebuilt --prod --yes",
     "build:exe": "node scripts/build-exe.mjs",
     "i18n": "node scripts/apply-english.mjs"
   },
