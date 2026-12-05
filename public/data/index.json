@@ -17,7 +17,7 @@
       "subtitle": "Final Exam RE · 50 câu trắc nghiệm",
       "examType": "FE",
       "totalQuestions": 50,
-      "source": "OCR from images (.md đề + ảnh đáp án)",
+      "source": "OCR from images (.md questions + marked answer images)",
       "withAnswers": true
     },
     {

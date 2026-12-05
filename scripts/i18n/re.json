@@ -1,0 +1,76 @@
+{
+  "1": { "explanation": "**C. Build Quality In** — build quality into every development step (reviews, tests, standards in the pipeline) instead of testing quality in at the end." },
+  "2": { "explanation": "**B.** Put the idle intern capacity on drivers and stubs so testing starts early, while the critical-path modules stay fully staffed — the test window is truncated." },
+  "3": { "explanation": "**D. Minimize the number of items in-process** — limit WIP and finish work before starting more; that shortens cycle time without lowering quality." },
+  "4": { "explanation": "**A. Documentation is produced in each phase** — every waterfall phase ends with its own deliverable, which makes progress and milestones easy to track." },
+  "5": { "explanation": "**C. Easy to understand and implement** is a waterfall advantage. Unified Process benefits are iterative, risk-driven, use-case driven, architecture-centric and continuously verified development." },
+  "6": { "explanation": "**A. Component** — an error can stay undiscovered as long as the erroneous component is never executed." },
+  "7": { "explanation": "**B.** Several modules depending on the same version of an external standard (RSS) is external coupling, which is high in the \"common/external\" category." },
+  "8": { "explanation": "**A. Daily stand-up** — a Scrum/XP ceremony; it is not one of Kanban's core properties." },
+  "9": { "explanation": "**B. Warm standby** — the replacement machine/runtime is running and ready, so cutover is quick but data still has to be switched over." },
+  "10": { "explanation": "**A. Tim Brown** (IDEO) popularised design thinking in the business world." },
+  "11": { "explanation": "**A. The waterfall model** — its phases have fixed, easily defined progress milestones (each phase ends with a deliverable)." },
+  "12": { "explanation": "**C. Between specification and architecture** — in the waterfall lifecycle, requirements are specified first, then the design/architecture defines how they are realised before implementation." },
+  "13": { "explanation": "**B. To improve processes and quality** — Kaizen is continuous, incremental improvement by the people doing the work." },
+  "14": { "explanation": "**C. Lean Startup** — build a minimum viable product, measure real feedback, learn and iterate (build–measure–learn)." },
+  "15": { "explanation": "**A. Hot failover** — the replacement services are already running and data is redirected, so no installation is needed at cutover." },
+  "16": { "explanation": "**B.** An application framework must be implemented or extended (its hooks are filled in) before it runs, whereas a design pattern is a reusable solution you can apply without implementing a framework." },
+  "17": { "explanation": "**D. Change Ignorance** — not knowing or tracking the impact of changes (e.g. no version control or baselines) is a pathology. Version control exists for history, branching, collaboration and safe rollback." },
+  "18": { "explanation": "**B.** The Subject holds the state and notifies all registered observers whenever that state changes." },
+  "19": { "explanation": "**D. False statement:** \"the developer of the code is the best person to test that code\" — an independent tester sees the code without the author's assumptions and finds defects the author is blind to. XP still pairs testers with developers." },
+  "20": {
+    "explanation": "**A and B.** Every Spiral cycle (a) defines goals, alternatives and constraints and (b) evaluates alternatives, identifies and resolves risks; then the team develops, verifies and plans the next cycle.",
+    "note": "Multiple answers — the image marks A and B."
+  },
+  "21": { "explanation": "**C.** Low coupling ensures that a change does not cross module boundaries, so modifications stay local and cheap." },
+  "22": { "explanation": "**B. Cohesion** — how well a module meets a single, well-defined purpose." },
+  "23": {
+    "explanation": "**A and B.** The story has no value (\"why\" is missing) and no real user (\"who\" is missing) — a Product Owner is not the beneficiary of a restaurant brochure.",
+    "note": "Multiple answers — the image marks A and B."
+  },
+  "24": { "explanation": "**C.** Code reviews and inspections check conformance to specifications — that is verification (\"are we building the product right?\"), not validation (\"are we building the right product?\")." },
+  "25": { "explanation": "**C. The planned steps for installation** — deployment planning must state the concrete installation procedure (plus rollback/backup and environment prerequisites)." },
+  "26": { "explanation": "**B.** The main benefit of Sashimi is that phases overlap, so later work can start earlier and the development time is shortened." },
+  "27": { "explanation": "**B.** Software architecture captures the overarching, cross-cutting decisions and concerns (structure, quality attributes, constraints) that shape the whole system." },
+  "28": { "explanation": "**C. Accurately identifying user needs** is the hardest step — users rarely state what they actually need, and the whole lifecycle depends on getting it right." },
+  "29": { "explanation": "**C. Pipe-and-Filter** — independent filters process data streams, and the output of one program becomes the input of another." },
+  "30": {
+    "explanation": "**D. All of the above** — a burndown chart shows the trend of remaining work versus time, whether the team will meet the goal, and lets it react early when it slides off track.",
+    "note": "Multiple answers — the image marks all options."
+  },
+  "31": { "explanation": "**B. CI with automated unit tests** — short cycles with automated verification fit Agile best." },
+  "32": { "explanation": "**D. Coincidental cohesion** — parts that are together in the same file/module without any meaningful relationship." },
+  "33": { "explanation": "**B.** Waterfall's main issue is that defects and problems are usually discovered late, at integration and testing, when they are expensive to fix." },
+  "34": {
+    "explanation": "**D.** The sprint burndown's x-axis is the days of the sprint (the image marks D, but the axis is time).",
+    "note": "The image marks D; SWE201C says the x-axis is \"Days of the sprint\" (A). Verify before the exam."
+  },
+  "35": {
+    "explanation": "**A, C and D.** A daily stand-up plans the day, coordinates collaboration and checks status; it is not a detailed design meeting.",
+    "note": "Multiple answers — the image marks A, C and D."
+  },
+  "36": {
+    "explanation": "**A. Capacity determination** — Sprint Planning's key activity is to determine the team's capacity and select how much backlog can realistically be done.",
+    "note": "Multiple answers question — the image marks A."
+  },
+  "37": { "explanation": "**B. Loose data coupling** — components exchange only parameters or messages, not shared internals." },
+  "38": { "explanation": "**B.** \"Whole Team\" means all the skills necessary to deliver the product are present on the team (cross-functional team), not that one person owns every role." },
+  "39": { "explanation": "**A. Pair Programming** — the XP practice that prescribes two programmers at one machine writing the code together." },
+  "40": { "explanation": "**B.** Weak cohesion types, from worst to better: coincidental, temporal, procedural and logical association (communication, functional and sequential are stronger)." },
+  "41": { "explanation": "**A. Planning Poker** — team members estimate individually, then discuss the differences until they reach consensus." },
+  "42": {
+    "explanation": "**A. Project manager** is not a Scrum role — accountability sits with the Product Owner, Scrum Master and Developers.",
+    "note": "Multiple answers question — the image marks A."
+  },
+  "43": { "explanation": "**B.** Scrum plans to \"learn as we go\" because requirements and solutions are evolutionary: the plan is refined as the team discovers more." },
+  "44": { "explanation": "**B.** The three tight coupling types are content, common and external coupling." },
+  "45": { "explanation": "**A.** Acceptance tests validate that the delivered behaviour matches the user's requirements (validation, not just verification)." },
+  "46": { "explanation": "**A. Valuable** — the V in INVEST: the story must deliver clear value to a user or customer." },
+  "47": { "explanation": "**C.** Low coupling means a change does not cross module boundaries, so it stays local." },
+  "48": { "explanation": "**B.** WRSPM = World, Requirement, Specification, Program and Machine." },
+  "49": {
+    "explanation": "**A and B.** The functional viewpoint describes what the system does for its users; the development viewpoint describes how it is organised into modules and layers (concurrency and deployment are further viewpoints).",
+    "note": "Multiple answers — the image marks A and B."
+  },
+  "50": { "explanation": "**B.** In XP, effective communication (face-to-face, pair programming, whole team) resolves issues quickly." }
+}

@@ -1,84 +1,135 @@
 # swe201c-sp26-no2-pe
 
-> PE — AI solved — 05/12/2026
+> PE — AI solved — 2026-12-05T05:24:23.748Z
 
-Đáp án do AI đề xuất (SWE201C) — 6 câu, tổng 10 điểm. Đáp án ngắn gọn, trọng tâm.
+6 multiple-choice questions · 10 points. Answers, solutions and notes are written in English.
 
-## Câu 1 (2đ)
+## Case study
 
-**Nội dung:** Team rất có kinh nghiệm; manager đề xuất dùng **XP framework**. Bạn đồng ý hay không? Liệt kê principles/practices/characteristics của XP, rồi match từng cái với đặc điểm dự án.
+MedCare Solutions (MCS) is a mid-sized healthcare technology company based in Vietnam, dedicated to improving patient care through digital innovation. The company serves both public and private medical clinics nationwide. Recognizing the growing demand for efficient healthcare management tools, MCS's board of directors (BOD) has decided to develop a comprehensive Clinic Management System (CMS) to modernize clinic operations and fully replace paper-based workflows.
 
-**Đồng ý (Agree) — XP phù hợp với CMS.**
+The CMS connects patients, doctors, nurses, receptionists, pharmacists, and administrators through a single centralized platform. When a patient arrives, a receptionist or the patient themselves creates a digital profile storing demographics, health insurance, allergies, and full medical history. Appointments are booked online or at the front desk with real-time doctor availability, automated SMS/email reminders, and dynamic queue management with live wait-time estimates on the day of the visit. During the consultation, nurses record vital signs (BP, temperature, HR, SpO2) and doctors enter ICD-10 diagnoses and treatment plans via structured templates; all entries are time-stamped and attributed to the responsible clinician. Lab and imaging orders (X-ray, ultrasound, MRI) are raised electronically from the EMR, results are auto-linked to the patient record, and critical values trigger immediate alerts. Doctors issue e-prescriptions with automatic drug–drug interaction and allergy checks; prescriptions flow to the pharmacy for dispensing with real-time inventory updates and low-stock alerts. After each visit, the system auto-generates an itemized bill, supports multi-channel payment (cash, bank transfer, e-wallet, health insurance), and submits electronic insurance claims. Administrators manage user roles (RBAC), schedules, fee structures, and view KPI dashboards covering patient volume, revenue, and staff productivity.
+
+In addition to the above functional requirements, the system needs to allow staff users to authenticate using MCS's corporate email account via the MCS Identity Platform (Single Sign-On). The CMS must be designed to be intuitive and easy to use, even for clinical staff with limited technical experience. The interface must be clean and consistent, with clearly labeled navigation for high-frequency tasks such as patient lookup, appointment creation, and prescription entry. Color coding must be used meaningfully — green to confirm actions, red for errors or critical alerts — so staff can act quickly without ambiguity.
+
+The system must handle peak transaction volumes without performance degradation, particularly during morning rush hours when multiple patient check-ins, consultations, and lab requests occur simultaneously. The system shall respond to user interactions (page loading, form submission, search) within 2 seconds under normal operating load. The system shall also scale horizontally to support an increasing number of patients, clinics, and staff users without service interruption.
+
+The CMS is a green-field project with evolving requirements; MCS's IT department leads the build with 3–4 experienced developers and clinical representatives, targeting the first release in 3 months and full completion within 9 months.
+
+## Question 1
+
+*2 points*
+
+**Question:** The team is very experienced; the manager proposes to use the **XP framework**. Do you agree? List the principles/practices/characteristics of XP, then match each of them to the project's characteristics to justify your answer.
+
+
+
+**Solution:**
+
+**Agree — XP fits CMS.**
+
 - **Values:** Communication, Simplicity, Feedback, Courage, Respect.
-- **Practices:** Whole Team (clinical reps ngồi cùng team), Planning Game (release/sprint planning), **On-site customer**, **Pair Programming** (3–4 dev → pair), **TDD + Continuous Integration**, **Small Releases** (release 3 tháng), Refactoring, Coding Standards, Sustainable Pace.
-- **Match 1:** green-field + evolving requirements → **emergent design + refactoring** thay vì big design up front.
-- **Match 2:** first release 3 tháng, full 9 tháng → **small releases** + release plan.
-- **Match 3:** clinical reps sẵn sàng → **on-site customer** viết story + acceptance test.
-- **Match 4:** compliance (RBAC, audit, SSO, alert critical) → **TDD + CI** giữ chất lượng khi thay đổi liên tục.
-- **Match 5:** team nhỏ 3–4 dev → **pair programming** + collective code ownership.
-- **Lưu ý:** phải kỷ luật TDD/CI và có acceptance test; nếu team chưa quen, chạy pilot 1–2 sprint trước.
+- **Practices:** Whole Team (clinical representatives sit with the team), Planning Game (release/sprint planning), **On-site customer**, **Pair Programming** (3–4 developers → pair), **TDD + Continuous Integration**, **Small Releases** (3-month releases), Refactoring, Coding Standards, Sustainable Pace.
+- **Match 1:** green-field project with evolving requirements → **emergent design + refactoring** instead of big design up front.
+- **Match 2:** the first release is in 3 months and the full system in 9 → **small releases** plus a release plan.
+- **Match 3:** clinical representatives are available → **on-site customer** writes stories and acceptance tests.
+- **Match 4:** compliance (RBAC, audit, SSO, critical-result alerts) → **TDD + CI** keep quality stable while the code keeps changing.
+- **Match 5:** a small team of 3–4 developers → **pair programming** and collective code ownership.
+- **Caveat:** TDD/CI and acceptance tests need discipline; if the team is new to XP, run a 1–2 sprint pilot first.
 
-## Câu 2 (1đ)
+## Question 2
 
-**Nội dung:** Manager yêu cầu test từ đơn vị nhỏ nhất đến hệ thống tích hợp: unit test tập trung vào cấu trúc chương trình; mức cao hơn dựa trên functional requirements. (a) Loại/mức test nào? (0.7) (b) Ai làm ở từng mức, vì sao? (0.3)
+*1 point*
 
-**a. Type/level (0.7đ) — V-model, 4 levels:**
-- **Unit test** — kiểm thử đơn vị: white-box/structural (kiểm tra cấu trúc chương trình: statement/branch coverage).
-- **Integration test** — kiểm thử tích hợp: kiểm tra interface/giao tiếp giữa các module.
-- **System test** — kiểm thử hệ thống: black-box theo **functional requirements**, end-to-end.
-- **Acceptance test (UAT)** — kiểm thử chấp nhận: theo nhu cầu nghiệp vụ của khách hàng.
+**Question:** The manager requires testing from the smallest unit up to the integrated system: unit tests focus on program structure; the higher levels are based on functional requirements. (a) Which type/level of testing is this? (0.7) (b) Who performs each level, and why? (0.3)
 
-**b. Ai làm ở mỗi mức (0.3đ):**
-- Unit → **developer** viết code (hiểu cấu trúc bên trong, cần white-box, chạy nhanh trong CI).
-- Integration → **developer + tester** (hiểu interface và môi trường build).
-- System → **tester/QA độc lập** (góc nhìn black-box, không thiên lệch theo code, dựa trên requirements).
-- Acceptance → **khách hàng/product owner + đại diện nghiệp vụ** (người xác nhận giá trị nghiệp vụ).
 
-## Câu 3 (2đ)
 
-**Nội dung:** Từ mô tả dự án, liệt kê: **5 functional requirements**, **3 performance requirements**, **2 usability requirements**.
+**Solution:**
+
+**a. Type/level (0.7) — the V-model, four levels:**
+
+- **Unit test** — white-box/structural: checks the program structure (statement/branch coverage).
+- **Integration test** — checks the interfaces and communication between modules.
+- **System test** — black-box against the **functional requirements**, end to end.
+- **Acceptance test (UAT)** — against the customer's business needs.
+
+**b. Who performs each level (0.3):**
+
+- Unit → the **developer** who wrote the code (knows the internals, needs white-box, runs fast in CI).
+- Integration → **developer + tester** (understand the interfaces and the build environment).
+- System → an **independent tester/QA** (black-box perspective, not biased by the code, driven by the requirements).
+- Acceptance → the **customer/product owner + business representatives** (the people who confirm business value).
+
+## Question 3
+
+*2 points*
+
+**Question:** From the project description, list: **5 functional requirements**, **3 performance requirements** and **2 usability requirements**.
+
+
+
+**Solution:**
 
 **Functional (5)**
-- F1: Receptionist/patient tạo digital profile (demographics, insurance, allergies, medical history).
-- F2: Đặt appointment online/tại quầy với real-time doctor availability, SMS/email reminder và dynamic queue + live wait-time.
-- F3: Nurse ghi vital signs (BP, temperature, HR, SpO2); doctor nhập ICD-10 diagnosis + treatment plan theo template, time-stamped & attributed.
-- F4: Lab/imaging order điện tử từ EMR; kết quả auto-link vào patient record; **critical value → alert ngay**.
-- F5: E-prescription có **drug–drug interaction & allergy check**, chuyển pharmacy dispense (real-time inventory + low-stock alert); auto itemized bill + multi-channel payment + electronic insurance claim.
-- (Phụ: RBAC, schedule, fee structure, KPI dashboard.)
+
+- F1: A receptionist or the patient creates a digital profile (demographics, insurance, allergies, medical history).
+- F2: Appointments are booked online or at the front desk with real-time doctor availability, SMS/email reminders and dynamic queueing with live wait-time estimates.
+- F3: Nurses record vital signs (BP, temperature, HR, SpO2); doctors enter the ICD-10 diagnosis and treatment plan from structured templates, time-stamped and attributed to the responsible clinician.
+- F4: Lab/imaging orders are placed electronically from the EMR; results are auto-linked to the patient record, and a **critical value raises an alert immediately**.
+- F5: E-prescriptions run a **drug–drug interaction and allergy check** and go to the pharmacy to be dispensed (real-time inventory + low-stock alert); the system generates an itemised bill with multi-channel payment and an electronic insurance claim.
+- (Also: RBAC, scheduling, fee structure, KPI dashboard.)
 
 **Performance (3)**
-- P1: Chịu **peak transaction volume** (morning rush: nhiều check-in, consultation, lab request) không giảm hiệu năng.
-- P2: Response **<2s** cho page loading, form submission, search ở tải bình thường.
-- P3: **Scale horizontally** khi tăng patients/clinics/staff mà không gián đoạn dịch vụ.
+
+- P1: Sustain **peak transaction volume** (morning rush: check-ins, consultations, lab requests) without degrading performance.
+- P2: Respond in **<2 s** for page loading, form submission and search under normal load.
+- P3: **Scale horizontally** as patients/clinics/staff grow, without service interruption.
 
 **Usability (2)**
-- U1: **SSO** bằng corporate email qua MCS Identity Platform (không tài khoản riêng).
-- U2: UI sạch, nhất quán, nhãn rõ ràng cho tác vụ tần suất cao (patient lookup, appointment, prescription) + **color coding** có nghĩa (green = confirm, red = error/critical alert) để xử lý nhanh, không nhầm.
 
-## Câu 4 (1.5đ)
+- U1: **SSO** with the corporate email via the MCS Identity Platform (no separate account).
+- U2: A clean, consistent UI with clear labels for high-frequency tasks (patient lookup, appointment, prescription) and **meaningful colour coding** (green = confirm, red = error/critical alert) so staff act fast without mistakes.
 
-**Nội dung:** Viết **5 user stories** suy ra từ câu 3.
+## Question 4
+
+*1.5 points*
+
+**Question:** Write **5 user stories** derived from question 3.
+
+
+
+**Solution:**
 
 1. **As a** receptionist, **I want** to create a patient profile with insurance, allergies and medical history **so that** every visit starts with complete, reliable records.
 2. **As a** patient, **I want** to book an appointment online and receive SMS/email reminders with a live wait-time estimate **so that** I arrive on time and avoid queueing.
 3. **As a** nurse, **I want** to record vital signs in structured templates that are time-stamped and attributed to me **so that** the clinical record is accurate and auditable.
 4. **As a** doctor, **I want** lab and imaging results auto-linked to the patient record with critical-value alerts **so that** I can act immediately on abnormal results.
 5. **As a** doctor, **I want** e-prescriptions with automatic drug–drug interaction and allergy checks **so that** prescriptions are safe before they reach the pharmacy.
-- (Phụ: **As an** administrator, **I want** RBAC and KPI dashboards **so that** access is controlled and clinic performance is visible.)
 
-## Câu 5 (1đ)
+- (Extra: **As an** administrator, **I want** RBAC and KPI dashboards **so that** access is controlled and clinic performance is visible.)
 
-**Nội dung:** Liệt kê và mô tả chi tiết **2 design patterns** có thể áp dụng cho CMS.
+## Question 5
+
+*1 point*
+
+**Question:** List and describe in detail **2 design patterns** that can be applied to CMS.
+
+
+
+**Solution:**
 
 **1. Observer (Publish–Subscribe)**
-- **Intent:** Subject đổi state → notify mọi Observer.
-- **Áp dụng:** Subject = LabResultService/PrescriptionService/QueueService; Observer = doctor alert, pharmacy low-stock alert, appointment queue board, KPI dashboard.
-- **Lợi ích:** critical lab value → alert bác sĩ ngay; low stock → alert pharmacy; queue đổi → board real-time.
 
-**2. Strategy (hoặc Adapter cho SSO)**
-- **Intent:** đóng gói thuật toán/biến thể trong class riêng, chọn lúc runtime (Strategy); chuyển interface hệ ngoài về interface chuẩn (Adapter).
-- **Áp dụng:** PaymentStrategy = {Cash, BankTransfer, EWallet, InsuranceClaim}; IdentityAdapter chuyển MCS Identity Platform (SSO) về interface AuthProvider của CMS.
-- **Lợi ích:** thêm kênh thanh toán/bảo hiểm hay identity provider mới = thêm class, không sửa billing/auth flow.
+- **Intent:** the Subject changes state and notifies every registered Observer.
+- **Applied to CMS:** Subject = LabResultService/PrescriptionService/QueueService; Observers = doctor alert, pharmacy low-stock alert, appointment queue board, KPI dashboard.
+- **Benefit:** a critical lab value alerts the doctor immediately; low stock alerts the pharmacy; a queue change updates the board in real time.
+
+**2. Strategy (or an Adapter for SSO)**
+
+- **Intent:** encapsulate interchangeable algorithms/variants in separate classes and choose one at runtime (Strategy); convert the interface of an external system into the standard one (Adapter).
+- **Applied to CMS:** PaymentStrategy = {Cash, BankTransfer, EWallet, InsuranceClaim}; an IdentityAdapter converts the MCS Identity Platform (SSO) into the CMS AuthProvider interface.
+- **Benefit:** adding a payment channel, insurance scheme or identity provider means adding a class, without modifying the billing/auth flow.
 
 ```mermaid
 flowchart LR
@@ -94,34 +145,42 @@ flowchart LR
   AD --> AU[AuthProvider]
 ```
 
-## Câu 6 (2.5đ)
+## Question 6
 
-**Nội dung:** Vẽ **Story Map** cho hoạt động "Manage Patient Appointments" (format EOS).
+*2.5 points*
 
-**A. Activities and User Tasks**
-1. Register patient
-   - 1.1 Create digital profile
-   - 1.2 Verify insurance & allergies
-   - 1.3 Record medical history
-2. Schedule appointment
+**Question:** Draw a **Story Map** for the activity "Manage Patient Appointments" (EOS format).
+
+
+
+**Solution:**
+
+**A. Activities and user tasks**
+
+1. Register the patient
+   - 1.1 Create the digital profile
+   - 1.2 Verify insurance and allergies
+   - 1.3 Record the medical history
+2. Schedule the appointment
    - 2.1 View real-time doctor availability
-   - 2.2 Book online or at front desk
-   - 2.3 Send SMS/email reminder
-   - 2.4 Manage queue & live wait-time
-3. Conduct consultation
+   - 2.2 Book online or at the front desk
+   - 2.3 Send the SMS/email reminder
+   - 2.4 Manage the queue and live wait-time
+3. Conduct the consultation
    - 3.1 Record vital signs
-   - 3.2 Enter ICD-10 diagnosis & treatment plan
-   - 3.3 Raise lab/imaging order
-   - 3.4 Review auto-linked results & critical alerts
-4. Prescribe & bill
-   - 4.1 Issue e-prescription (interaction/allergy check)
-   - 4.2 Dispense at pharmacy (stock update)
-   - 4.3 Generate itemized bill & payment/claim
+   - 3.2 Enter the ICD-10 diagnosis and treatment plan
+   - 3.3 Raise the lab/imaging order
+   - 3.4 Review auto-linked results and critical alerts
+4. Prescribe and bill
+   - 4.1 Issue the e-prescription (interaction/allergy check)
+   - 4.2 Dispense at the pharmacy (stock update)
+   - 4.3 Generate the itemised bill and payment/claim
 
 **B. Releases**
-- **Release 1** — 1.1.1 create profile; 2.1.1 real-time availability; 2.2.1 book appointment; 2.3.1 send reminder; 3.1.1 record vitals.
+
+- **Release 1** — 1.1.1 create profile; 2.1.1 real-time availability; 2.2.1 book appointment; 2.3.1 send reminder; 3.1.1 record vital signs.
 - **Release 2** — 2.4.1 queue & wait-time; 3.2.1 diagnosis & plan; 3.3.1 lab/imaging order; 3.4.1 auto-linked results + critical alert; 4.1.1 e-prescription with interaction check.
-- **Release 3** — 4.2.1 dispense + stock update; 4.3.1 itemized bill + multi-channel payment/claim; 1.2.1 insurance verification; 1.3.1 full history import; 4.4.1 admin RBAC + KPI dashboard.
+- **Release 3** — 4.2.1 dispense + stock update; 4.3.1 itemised bill + multi-channel payment/claim; 1.2.1 insurance verification; 1.3.1 full history import; 4.4.1 admin RBAC + KPI dashboard.
 
 | Release | User tasks (story) |
 |---|---|

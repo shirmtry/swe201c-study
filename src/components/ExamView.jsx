@@ -5,73 +5,13 @@ import Markdown from './Markdown.jsx';
 import {
   IconChevronLeft,
   IconChevronRight,
-  IconClose,
   IconEye,
   IconEyeOff,
   IconSpark,
   IconZoom,
 } from './Icons.jsx';
 
-function Lightbox({ src, alt, onClose }) {
-  const [zoom, setZoom] = useState(false);
-  useEffect(() => {
-    const onKey = (e) => e.key === 'Escape' && onClose();
-    document.addEventListener('keydown', onKey);
-    document.body.style.overflow = 'hidden';
-    return () => {
-      document.removeEventListener('keydown', onKey);
-      document.body.style.overflow = '';
-    };
-  }, [onClose]);
-  return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-black/80 p-3 backdrop-blur-sm" onClick={onClose}>
-      <div className="mb-2 flex items-center justify-between text-white">
-        <span className="text-xs opacity-80">{alt}</span>
-        <div className="flex items-center gap-2" onClick={(e) => e.stopPropagation()}>
-          <button
-            onClick={() => setZoom((z) => !z)}
-            className="rounded-lg border border-white/25 px-2 py-1 text-xs hover:bg-white/10"
-          >
-            {zoom ? 'Thu nhỏ' : 'Phóng to'}
-          </button>
-          <button onClick={onClose} className="rounded-lg border border-white/25 p-1 hover:bg-white/10" aria-label="Đóng">
-            <IconClose className="h-4 w-4" />
-          </button>
-        </div>
-      </div>
-      <div className="flex-1 overflow-auto" onClick={(e) => e.stopPropagation()}>
-        <img
-          src={src}
-          alt={alt}
-          onClick={() => setZoom((z) => !z)}
-          className={`mx-auto rounded-lg bg-white ${zoom ? 'max-w-none cursor-zoom-out' : 'max-h-full w-auto cursor-zoom-in'}`}
-        />
-      </div>
-    </div>
-  );
-}
-
-function Thumb({ src, label, onOpen }) {
-  return (
-    <button
-      onClick={onOpen}
-      className="group relative overflow-hidden rounded-lg border"
-      style={{ borderColor: 'var(--border)' }}
-      title="Bấm để xem ảnh gốc"
-    >
-      <img src={src} alt={label} className="h-24 w-full object-cover object-top opacity-90 transition group-hover:opacity-100" />
-      <span
-        className="absolute inset-x-0 bottom-0 flex items-center gap-1 px-1.5 py-0.5 text-[10px] font-medium text-white"
-        style={{ background: 'rgba(15,23,42,0.7)' }}
-      >
-        <IconZoom className="h-3 w-3" /> {label}
-      </span>
-    </button>
-  );
-}
-
-function QuestionCard({ q, exam, onZoom, highlight }) {
-  const isPE = exam.group === 'PE';
+function QuestionCard({ q, highlight }) {
   return (
     <article
       id={`q-${q.number}`}
@@ -95,23 +35,7 @@ function QuestionCard({ q, exam, onZoom, highlight }) {
             OCR đã fix
           </span>
         ) : null}
-        {isPE ? (
-          <span className="rounded-lg px-2 py-0.5 text-[10px]" style={{ background: 'var(--surface-2)', color: 'var(--muted)' }}>
-            AI đề xuất
-          </span>
-        ) : null}
       </div>
-
-      {!isPE && q.image && (
-        <button
-          onClick={() => onZoom(q.image, `Câu ${q.number}`)}
-          className="mt-3 block w-full overflow-hidden rounded-lg border"
-          style={{ borderColor: 'var(--border)' }}
-          title="Xem ảnh đề gốc"
-        >
-          <img src={q.image} alt={`Đề câu ${q.number}`} className="max-h-56 w-full object-contain object-top" decoding="async" />
-        </button>
-      )}
 
       <p className="mt-3 whitespace-pre-line text-[15px] font-medium leading-relaxed">{q.content}</p>
 
@@ -131,7 +55,7 @@ function QuestionCard({ q, exam, onZoom, highlight }) {
       {q.notes ? (
         <p className="mt-3 rounded-lg border px-2.5 py-2 text-[12px]" style={{ borderColor: 'var(--border)', color: 'var(--muted)' }}>
           <span className="font-semibold" style={{ color: 'var(--text)' }}>
-            Ghi chú:{' '}
+            Note:{' '}
           </span>
           {q.notes}
         </p>
@@ -185,7 +109,7 @@ function AnswerCard({ q, exam, shown, onShow, onHide, highlight }) {
             ) : (
               <div className="md">
                 <p>
-                  <strong style={{ color: 'var(--accent)' }}>Đáp án: {q.correctAnswer}</strong>
+                  <strong style={{ color: 'var(--accent)' }}>Answer: {q.correctAnswer}</strong>
                 </p>
                 {q.explanation ? <p style={{ color: 'var(--muted)' }}>{q.explanation}</p> : null}
               </div>
@@ -205,7 +129,6 @@ function AnswerCard({ q, exam, shown, onShow, onHide, highlight }) {
 
 export default function ExamView({ exam, prev, next, focusNumber }) {
   const { revealed, reveal, hide, reset } = useRevealed(exam.slug);
-  const [zoom, setZoom] = useState(null);
   const [mobileTab, setMobileTab] = useState('de');
   const [highlight, setHighlight] = useState(focusNumber || null);
   const leftRef = useRef(null);
@@ -214,6 +137,7 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
   const total = exam.questions.length;
   const shownCount = revealed.size;
   const pct = total ? Math.round((shownCount / total) * 100) : 0;
+  const imageCount = exam.images?.length || 0;
 
   useEffect(() => {
     setHighlight(focusNumber || null);
@@ -229,12 +153,8 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
 
   const index = exam.questions;
   const meta = useMemo(
-    () => [
-      `${total} câu`,
-      exam.totalPoints ? `${exam.totalPoints} điểm` : null,
-      exam.source,
-    ].filter(Boolean),
-    [exam, total]
+    () => [`${total} câu`, exam.totalPoints ? `${exam.totalPoints} điểm` : null, exam.source].filter(Boolean),
+    [exam, total],
   );
 
   const left = (
@@ -247,8 +167,17 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
           Đề
         </span>
         <span className="text-[11px]" style={{ color: 'var(--muted)' }}>
-          {exam.caseStudy ? 'Case study + câu hỏi' : 'Ảnh đề gốc + nội dung'}
+          {exam.caseStudy ? 'Case study + câu hỏi' : 'Nội dung đề (OCR) + lựa chọn'}
         </span>
+        {imageCount ? (
+          <button
+            onClick={() => navigate(`images/${exam.slug}`)}
+            className="ml-auto flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium hover:bg-[var(--surface-2)]"
+            style={{ borderColor: 'var(--border)' }}
+          >
+            <IconZoom className="h-3.5 w-3.5" /> Ảnh đề ({imageCount})
+          </button>
+        ) : null}
       </div>
       <div ref={leftRef} className="min-h-0 flex-1 space-y-3 overflow-y-auto p-3 scroll-area">
         {exam.caseStudy ? (
@@ -263,17 +192,10 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
                 </p>
               ))}
             </div>
-            {exam.caseStudyImages?.length ? (
-              <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
-                {exam.caseStudyImages.map((src, i) => (
-                  <Thumb key={src} src={src} label={`Trang ${i + 1}`} onOpen={() => setZoom({ src, alt: `Case study — trang ${i + 1}` })} />
-                ))}
-              </div>
-            ) : null}
           </section>
         ) : null}
         {index.map((q) => (
-          <QuestionCard key={q.id} q={q} exam={exam} highlight={highlight === q.number} onZoom={(src, alt) => setZoom({ src, alt })} />
+          <QuestionCard key={q.id} q={q} highlight={highlight === q.number} />
         ))}
       </div>
     </div>
@@ -286,7 +208,7 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
         style={{ borderColor: 'var(--border)', background: 'var(--surface)' }}
       >
         <span className="text-[11px] font-bold uppercase tracking-widest" style={{ color: 'var(--accent)' }}>
-          Giải
+          Answer
         </span>
         <span className="text-[11px]" style={{ color: 'var(--muted)' }}>
           {shownCount}/{total} đã mở
@@ -313,7 +235,8 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
           <div className="card flex items-start gap-2 p-3 text-[12px]" style={{ color: 'var(--muted)' }}>
             <IconSpark className="mt-0.5 h-4 w-4 shrink-0" style={{ color: 'var(--accent)' }} />
             <p>
-              Đáp án do AI đề xuất theo chuẩn SWE201C — ngắn gọn, trọng tâm. Đối chiếu lại với slide môn học trước khi nộp.
+              AI-suggested answer following SWE201C — short and focused. Cross-check with the course slides before
+              submitting.
             </p>
           </div>
         ) : null}
@@ -347,6 +270,15 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
             {exam.subtitle}
           </p>
           <div className="ml-auto flex flex-wrap items-center gap-1.5 text-[11px]">
+            {imageCount ? (
+              <button
+                onClick={() => navigate(`images/${exam.slug}`)}
+                className="flex items-center gap-1 rounded-lg border px-2 py-0.5 font-medium hover:bg-[var(--surface-2)]"
+                style={{ borderColor: 'var(--border)', color: 'var(--accent)' }}
+              >
+                <IconZoom className="h-3.5 w-3.5" /> Ảnh đề
+              </button>
+            ) : null}
             {meta.map((m) => (
               <span key={m} className="rounded-lg px-2 py-0.5" style={{ background: 'var(--surface-2)', color: 'var(--muted)' }}>
                 {m}
@@ -359,7 +291,7 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
       <div className="flex gap-1 px-3 pt-2 lg:hidden sm:px-4">
         {[
           { key: 'de', label: 'Đề' },
-          { key: 'a', label: 'Giải' },
+          { key: 'a', label: 'Đáp án' },
         ].map((t) => (
           <button
             key={t.key}
@@ -427,8 +359,6 @@ export default function ExamView({ exam, prev, next, focusNumber }) {
           </button>
         </div>
       </footer>
-
-      {zoom ? <Lightbox src={zoom.src} alt={zoom.alt} onClose={() => setZoom(null)} /> : null}
     </div>
   );
 }

@@ -58,7 +58,7 @@ for (const exam of EXAMS) {
     totalQuestions: data.totalQuestions ?? questions.length,
     totalPoints: data.totalPoints,
     caseStudy: data.caseStudy,
-    caseStudyImages: exam.group === 'PE' ? files.map((_, i) => imageFor(i + 1)) : undefined,
+    images: files.map((_, i) => imageFor(i + 1)),
     questions,
   };
 

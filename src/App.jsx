@@ -3,12 +3,13 @@ import Header from './components/Header.jsx';
 import Sidebar from './components/Sidebar.jsx';
 import Home from './components/Home.jsx';
 import ExamView from './components/ExamView.jsx';
+import Gallery from './components/Gallery.jsx';
 import { IconClose, IconSpark } from './components/Icons.jsx';
 import { loadExam, loadIndex, navigate, useHashRoute, useTheme } from './lib/store.js';
 
 export default function App() {
   const [theme, toggleTheme] = useTheme();
-  const { examSlug, question } = useHashRoute();
+  const { examSlug, question, imagesView, imagesSlug } = useHashRoute();
   const [list, setList] = useState(null);
   const [exams, setExams] = useState([]);
   const [error, setError] = useState(null);
@@ -20,11 +21,7 @@ export default function App() {
       try {
         const index = await loadIndex();
         setList(index);
-        const loaded = await Promise.all(
-          index.map((e) =>
-            loadExam(e.slug).catch(() => null)
-          )
-        );
+        const loaded = await Promise.all(index.map((e) => loadExam(e.slug).catch(() => null)));
         setExams(loaded.filter(Boolean));
       } catch (e) {
         setError(e.message);
@@ -34,20 +31,26 @@ export default function App() {
 
   useEffect(() => {
     setDrawer(false);
-  }, [examSlug]);
+  }, [examSlug, imagesSlug]);
 
   useEffect(() => {
-    if (!examSlug && window.location.hash === '') navigate('');
-  }, [examSlug]);
+    if (!examSlug && !imagesView && window.location.hash === '') navigate('');
+  }, [examSlug, imagesView]);
 
   const active = useMemo(() => exams.find((e) => e.slug === examSlug) || null, [exams, examSlug]);
   const activeIndex = useMemo(() => exams.findIndex((e) => e.slug === examSlug), [exams, examSlug]);
   const prev = activeIndex > 0 ? exams[activeIndex - 1] : null;
   const next = activeIndex >= 0 && activeIndex < exams.length - 1 ? exams[activeIndex + 1] : null;
+  const sidebarActive = imagesView ? imagesSlug : examSlug;
 
   useEffect(() => {
-    document.title = active ? `${active.title} — SWE201C Study` : 'SWE201C Study — FE / PE';
-  }, [active]);
+    if (imagesView) {
+      const exam = exams.find((e) => e.slug === imagesSlug);
+      document.title = exam ? `Ảnh đề ${exam.title} — SWE201C Study` : 'Ảnh đề — SWE201C Study';
+    } else {
+      document.title = active ? `${active.title} — SWE201C Study` : 'SWE201C Study — FE / PE';
+    }
+  }, [active, exams, imagesSlug, imagesView]);
 
   useEffect(() => {
     setLoadingExam(Boolean(examSlug) && !active && Boolean(exams.length));
@@ -71,14 +74,20 @@ export default function App() {
 
   return (
     <div className="flex h-screen flex-col" style={{ background: 'var(--bg)' }}>
-      <Header exams={exams} theme={theme} toggleTheme={toggleTheme} onOpenSidebar={() => setDrawer(true)} />
+      <Header
+        exams={exams}
+        theme={theme}
+        toggleTheme={toggleTheme}
+        imagesView={imagesView}
+        onOpenSidebar={() => setDrawer(true)}
+      />
 
       <div className="flex min-h-0 flex-1">
         <aside
           className="hidden w-[268px] shrink-0 border-r lg:block"
           style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}
         >
-          <Sidebar exams={exams} activeSlug={examSlug} />
+          <Sidebar exams={exams} activeSlug={sidebarActive} />
         </aside>
 
         {drawer && (
@@ -94,7 +103,7 @@ export default function App() {
                   <IconClose className="h-4 w-4" />
                 </button>
               </div>
-              <Sidebar exams={exams} activeSlug={examSlug} onPick={() => setDrawer(false)} />
+              <Sidebar exams={exams} activeSlug={sidebarActive} onPick={() => setDrawer(false)} />
             </aside>
           </div>
         )}
@@ -107,16 +116,19 @@ export default function App() {
               </p>
             </div>
           )}
-          {list && !examSlug && <Home exams={exams} />}
-          {examSlug && active && <ExamView exam={active} prev={prev} next={next} focusNumber={question} />}
-          {examSlug && !active && loadingExam && (
+          {list && imagesView && <Gallery exams={exams} slug={imagesSlug} />}
+          {list && !imagesView && !examSlug && <Home exams={exams} />}
+          {!imagesView && examSlug && active && (
+            <ExamView exam={active} prev={prev} next={next} focusNumber={question} />
+          )}
+          {!imagesView && examSlug && !active && loadingExam && (
             <div className="grid h-full place-items-center">
               <p className="text-sm" style={{ color: 'var(--muted)' }}>
                 Đang tải đề…
               </p>
             </div>
           )}
-          {examSlug && !active && !loadingExam && (
+          {!imagesView && examSlug && !active && !loadingExam && (
             <div className="grid h-full place-items-center p-6">
               <p className="text-sm" style={{ color: 'var(--muted)' }}>
                 Không tìm thấy đề “{examSlug}”.{' '}

@@ -1,66 +1,71 @@
 # SWE201c - SP26 - FE - RE
 
-> FE — OCR from images (.md đề + ảnh đáp án) — 05/12/2026
+> FE — OCR from images (.md đề + ảnh đáp án) — 2026-12-05T05:24:23.745Z
 
-Tổng 50 câu trắc nghiệm. Nguồn: text đề (.md) + 50 ảnh đáp án đánh dấu.
+50 multiple-choice questions. Answers, solutions and notes are written in English.
 
-## Câu 1
+## Question 1
 
-**Nội dung:** In Software Development, what does the principle 'Build Quality In' mainly advocate?
+
+**Question:** In Software Development, what does the principle 'Build Quality In' mainly advocate?
 
 - A. Perform quality control at the end of the project
 - B. Outsource testing to external vendors
 - C. Integrate quality assurance practices throughout development
 - D. Avoid customer involvement in reviews
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Build Quality In: lồng ghép QA vào suốt quá trình phát triển, không kiểm tra ở cuối dự án.
+**Explanation:** **C. Build Quality In** — build quality into every development step (reviews, tests, standards in the pipeline) instead of testing quality in at the end.
 
-## Câu 2
+## Question 2
 
-**Nội dung:** In your current project, you have access to some intern development resources, which are not currently operating at full capacity. You also know that the testing timeline will be truncated, due to delays in critical-path module development. Which strategy should you employ?
+
+**Question:** In your current project, you have access to some intern development resources, which are not currently operating at full capacity. You also know that the testing timeline will be truncated, due to delays in critical-path module development. Which strategy should you employ?
 
 - A. Allow the testing team to work without (or with quick-to-develop) drivers and stubs, and utilize the intern resources to aid testing once all critical-path development is complete
 - B. Utilize the intern resources to design and develop drivers and stubs, while work continues on critical-path module development
 - C. Allow the testing team to work without (or with quick-to-develop) drivers and stubs, while using intern resources to aid critical-path development
 - D. Make no changes to the current project testing or development allocations, utilizing intern resources to create documentation
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Dùng nguồn intern để viết driver/stub → test sớm, không chờ module critical-path xong.
+**Explanation:** **B.** Put the idle intern capacity on drivers and stubs so testing starts early, while the critical-path modules stay fully staffed — the test window is truncated.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 3
+## Question 3
 
-**Nội dung:** How do you deliver fast (i.e reduce cycle time) without compromising the quality?
+
+**Question:** How do you deliver fast (i.e reduce cycle time) without compromising the quality?
 
 - A. Finish the work and leave quality for later.
 - B. Have people work on multiple things at the same time.
 - C. Ask people to work overtime.
 - D. Minimize the number of items in-process.
 
-**Đáp án:** D
+**Answer:** D
 
-**Giải thích:** Giảm số item in-process (WIP) → rút ngắn cycle time mà vẫn giữ chất lượng.
+**Explanation:** **D. Minimize the number of items in-process** — limit WIP and finish work before starting more; that shortens cycle time without lowering quality.
 
-## Câu 4
+## Question 4
 
-**Nội dung:** Which effective elements of the waterfall model than other ones?
+
+**Question:** Which effective elements of the waterfall model than other ones?
 
 - A. Documentation is produced in each phase
 - B. The product meets the immediate needs of customers
 - C. The waterfall model can deliver the software product with fast speed
 - D. All of the others
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Waterfall tạo tài liệu ở mỗi pha — điểm mạnh so với các model khác.
+**Explanation:** **A. Documentation is produced in each phase** — every waterfall phase ends with its own deliverable, which makes progress and milestones easy to track.
 
-## Câu 5
+## Question 5
 
-**Nội dung:** Which of the following is NOT the benefits of the Unified Process?
+
+**Question:** Which of the following is NOT the benefits of the Unified Process?
 
 - A. Supports quality and reuse by emphasizing on architecture
 - B. Supports/encourages risk identification and mitigation
@@ -68,39 +73,42 @@ Tổng 50 câu trắc nghiệm. Nguồn: text đề (.md) + 50 ảnh đáp án �
 - D. Flexible for handling change.
 - F. Supports to incorporate other models in the process for e.g you can use Agile in construction phase.
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** "Easy to understand and implement" là nhược điểm của UP, không phải lợi ích.
+**Explanation:** **C. Easy to understand and implement** is a waterfall advantage. Unified Process benefits are iterative, risk-driven, use-case driven, architecture-centric and continuously verified development.
 
-## Câu 6
+## Question 6
 
-**Nội dung:** It is possible for errors to remain undiscovered as long as the erroneous ________ is never used.
+
+**Question:** It is possible for errors to remain undiscovered as long as the erroneous ________ is never used.
 
 - A. component
 - B. test data
 - C. test case
 - D. output
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Lỗi có thể không bị phát hiện nếu component lỗi không bao giờ được dùng.
+**Explanation:** **A. Component** — an error can stay undiscovered as long as the erroneous component is never executed.
 
-## Câu 7
+## Question 7
 
-**Nội dung:** Which of the following is most preferred?
+
+**Question:** Which of the following is most preferred?
 
 - A. Allowing one module to affect the program flow of another via the use of a flag (control coupling)
 - B. Having more than one module rely on the same version of the RSS standard (external coupling)
 - C. Allowing one module to affect the program flow of another via the use of a state message (message coupling)
 - D. Having two modules rely on the same global information structure (common coupling)
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Message coupling là dạng lỏng nhất → được ưu tiên nhất.
+**Explanation:** **B.** Several modules depending on the same version of an external standard (RSS) is external coupling, which is high in the "common/external" category.
 
-## Câu 8
+## Question 8
 
-**Nội dung:** Which is not a core property of Kanban?
+
+**Question:** Which is not a core property of Kanban?
 
 - A. Daily stand-up
 - B. Limit work-in-progress
@@ -108,159 +116,171 @@ Tổng 50 câu trắc nghiệm. Nguồn: text đề (.md) + 50 ảnh đáp án �
 - D. Make Process Policies Explicit
 - F. Use Models to Recognize Improvement Opportunities
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Daily stand-up là nghi thức Scrum/XP, không phải thuộc tính lõi của Kanban.
+**Explanation:** **A. Daily stand-up** — a Scrum/XP ceremony; it is not one of Kanban's core properties.
 
-## Câu 9
+## Question 9
 
-**Nội dung:** If you need to have a cutover strategy where the replacement machine is running and ready for installation, then you would choose which of the following cutover strategies?
+
+**Question:** If you need to have a cutover strategy where the replacement machine is running and ready for installation, then you would choose which of the following cutover strategies?
 
 - A. Hot failover
 - B. Warm standby
 - C. Cold backup
 - D. Warm failover
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Warm standby: máy thay thế đang chạy và sẵn sàng cài đặt.
+**Explanation:** **B. Warm standby** — the replacement machine/runtime is running and ready, so cutover is quick but data still has to be switched over.
 
-## Câu 10
+## Question 10
 
-**Nội dung:** Who is often credited with popularizing the concept of design thinking in the business world?
+
+**Question:** Who is often credited with popularizing the concept of design thinking in the business world?
 
 - A. Tim Brown
 - B. Clayton Christensen
 - C. Steve Jobs
 - D. Michael Porter
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Tim Brown (IDEO) phổ biến design thinking trong giới kinh doanh.
+**Explanation:** **A. Tim Brown** (IDEO) popularised design thinking in the business world.
 
-## Câu 11
+## Question 11
 
-**Nội dung:** Which the software process model is appropriate easy to define of progress milestones?
+
+**Question:** Which the software process model is appropriate easy to define of progress milestones?
 
 - A. The waterfall model
 - B. The incremental model
 - C. The spiral model
 - D. None of the other choices
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Waterfall dễ xác định mốc tiến độ vì các pha tuần tự rõ ràng.
+**Explanation:** **A. The waterfall model** — its phases have fixed, easily defined progress milestones (each phase ends with a deliverable).
 
-## Câu 12
+## Question 12
 
-**Nội dung:** Where does software design fit in the traditional waterfall software development lifecycle?
+
+**Question:** Where does software design fit in the traditional waterfall software development lifecycle?
 
 - A. Between implementation and deployment
 - B. Between architecture and implementation
 - C. Between specification and architecture
 - D. Before requirements
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Trong waterfall: specification → design (architecture) → implementation.
+**Explanation:** **C. Between specification and architecture** — in the waterfall lifecycle, requirements are specified first, then the design/architecture defines how they are realised before implementation.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 13
+## Question 13
 
-**Nội dung:** What is the primary goal of implementing Kaizen in a factory?
+
+**Question:** What is the primary goal of implementing Kaizen in a factory?
 
 - A. To increase the number of employees.
 - B. To improve processes and quality.
 - C. To reduce the factory's operational costs.
 - D. To expand the factory's physical space.
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Kaizen = cải tiến liên tục quy trình và chất lượng.
+**Explanation:** **B. To improve processes and quality** — Kaizen is continuous, incremental improvement by the people doing the work.
 
-## Câu 14
+## Question 14
 
-**Nội dung:** Which method is associated with Lean Startup principles to build a minimum viable product (MVP) quickly and learn from feedback?
+
+**Question:** Which method is associated with Lean Startup principles to build a minimum viable product (MVP) quickly and learn from feedback?
 
 - A. Waterfall Model
 - B. Kanban
 - C. Lean Startup
 - D. Scrum
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Lean Startup: build MVP nhanh, đo lường và học từ feedback.
+**Explanation:** **C. Lean Startup** — build a minimum viable product, measure real feedback, learn and iterate (build–measure–learn).
 
-## Câu 15
+## Question 15
 
-**Nội dung:** If you need to have a cutover strategy where the replacement services are ready for the redirection of data with no installation, then you would choose which of the following cutover strategies?
+
+**Question:** If you need to have a cutover strategy where the replacement services are ready for the redirection of data with no installation, then you would choose which of the following cutover strategies?
 
 - A. Hot failover
 - B. Warm standby
 - C. Cold backup
 - D. Warm failover
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Hot failover: dịch vụ thay thế sẵn sàng nhận/điều hướng dữ liệu, không cần cài đặt.
+**Explanation:** **A. Hot failover** — the replacement services are already running and data is redirected, so no installation is needed at cutover.
 
-## Câu 16
+## Question 16
 
-**Nội dung:** What is difference between design pattern and application framework?
+
+**Question:** What is difference between design pattern and application framework?
 
 - A. Application framework can be run immediately without implementing while the design pattern must be implemented or extended depending the abstraction to run
 - B. Application framework must be implemented or extending depending the abstraction to run while the design pattern can be run without implementing
 - C. All of the others
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Framework phải được implement/extend để chạy; design pattern chỉ là mẫu thiết kế để áp dụng.
+**Explanation:** **B.** An application framework must be implemented or extended (its hooks are filled in) before it runs, whereas a design pattern is a reusable solution you can apply without implementing a framework.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 17
+## Question 17
 
-**Nội dung:** What is not the purpose of version control systems?
+
+**Question:** What is not the purpose of version control systems?
 
 - A. Backup and Recovery
 - B. Branching and Merging
 - C. Traceability
 - D. Change Ignorance
 
-**Đáp án:** D
+**Answer:** D
 
-**Giải thích:** Version control không phục vụ "Change Ignorance" mà là backup, branch/merge, traceability.
+**Explanation:** **D. Change Ignorance** — not knowing or tracking the impact of changes (e.g. no version control or baselines) is a pathology. Version control exists for history, branching, collaboration and safe rollback.
 
-## Câu 18
+## Question 18
 
-**Nội dung:** In the Observer Pattern, what is the primary role of the 'Subject' component?
+
+**Question:** In the Observer Pattern, what is the primary role of the 'Subject' component?
 
 - A. It observes changes in dependent objects
 - B. It notifies observers when its state changes
 - C. It implements multiple algorithms at runtime
 - D. It adapts incompatible interfaces
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Subject thông báo cho observer khi state của nó thay đổi.
+**Explanation:** **B.** The Subject holds the state and notifies all registered observers whenever that state changes.
 
-## Câu 19
+## Question 19
 
-**Nội dung:** Which is a false statement?
+
+**Question:** Which is a false statement?
 
 - A. Manually created tests can use randomly selected inputs to maximize defect finding
 - B. Code coverage includes statement coverage, ensuring all code statements are executed at least once by at least one test case and all tests pass.
 - C. Program testing helps find defects, but testing can not prove there are no bugs.
 - D. The developer of the code is the best person to test that code.
 
-**Đáp án:** D
+**Answer:** D
 
-**Giải thích:** Sai: người viết code không phải người tốt nhất để test code của mình (chỉ test hộp trắng phần nhỏ).
+**Explanation:** **D. False statement:** "the developer of the code is the best person to test that code" — an independent tester sees the code without the author's assumptions and finds defects the author is blind to. XP still pairs testers with developers.
 
-## Câu 20
+## Question 20
 
-**Nội dung:** Select the steps involved in each cycle of the Spiral Model for software development. (Select all that apply)
+
+**Question:** Select the steps involved in each cycle of the Spiral Model for software development. (Select all that apply)
 
 - A. Define objectives and identify alternatives.
 - B. Evaluate alternatives and identify risks.
@@ -269,123 +289,134 @@ Tổng 50 câu trắc nghiệm. Nguồn: text đề (.md) + 50 ảnh đáp án �
 - E. Skip risk analysis for speed.
 - F. Deploy the solution immediately after design.
 
-**Đáp án:** AB
+**Answer:** AB
+**Answer:** A, B
 
-**Giải thích:** Mỗi vòng Spiral: xác định mục tiêu/alternatives (A) rồi đánh giá alternatives & rủi ro (B).
+**Explanation:** **A and B.** Every Spiral cycle (a) defines goals, alternatives and constraints and (b) evaluates alternatives, identifies and resolves risks; then the team develops, verifies and plans the next cycle.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, B. Spiral Model: vòng lặp gồm xác định mục tiêu (A) và đánh giá/giảm rủi ro (B); ảnh không đánh dấu C, D.
+**Note:** Multiple answers — the image marks A and B.
 
-## Câu 21
+## Question 21
 
-**Nội dung:** Choose the most accurate answer: Low coupling aids in...
+
+**Question:** Choose the most accurate answer: Low coupling aids in...
 
 - A. Decomposability
 - B. Abstracting away complex information
 - C. Ensuring that changes don't cross boundaries of modules
 - D. Lower corruption rate of data
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Low coupling giúp thay đổi không lan qua ranh giới module.
+**Explanation:** **C.** Low coupling ensures that a change does not cross module boundaries, so modifications stay local and cheap.
 
-## Câu 22
+## Question 22
 
-**Nội dung:** Which of the four aspects of modularity can be described as: How well a module meets a single well-defined goal.
+
+**Question:** Which of the four aspects of modularity can be described as: How well a module meets a single well-defined goal.
 
 - A. Information Hiding
 - B. Cohesion
 - C. Data Encapsulation
 - D. Coupling
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Cohesion = mức độ module đạt một mục tiêu duy nhất, rõ ràng.
+**Explanation:** **B. Cohesion** — how well a module meets a single, well-defined purpose.
 
-## Câu 23
+## Question 23
 
-**Nội dung:** What is wrong with the following story? "As a product owner, I want a list of highly-rated restaurants on the brochure."
+
+**Question:** What is wrong with the following story? "As a product owner, I want a list of highly-rated restaurants on the brochure."
 
 - A. It doesn't specify the value of the story (the "why" is missing).
 - B. The user who benefits from this story is missing (the "who" is missing).
 - C. The story is not small.
 - D. The story is not negotiable
 
-**Đáp án:** AB
+**Answer:** AB
+**Answer:** A, B
 
-**Giải thích:** Story thiếu "why" (giá trị) và thiếu "who" (người dùng hưởng lợi).
+**Explanation:** **A and B.** The story has no value ("why" is missing) and no real user ("who" is missing) — a Product Owner is not the beneficiary of a restaurant brochure.
 
-**Ghi chú:** Ảnh đánh dấu A, B.
+**Note:** Multiple answers — the image marks A and B.
 
-## Câu 24
+## Question 24
 
-**Nội dung:** Which of the following statements does not belong to validation in software testing?
+
+**Question:** Which of the following statements does not belong to validation in software testing?
 
 - A. Focuses on ensuring that the software meets the actual needs and expectations of the users.
 - B. Answers the question: "Are we building the right product?"
 - C. Performs checking if the software conforms to its specifications through methods like code reviews and inspections.
 - D. Involves testing the software in real-world scenarios to confirm that it satisfies user requirements and provides a satisfactory experience.
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Validation kiểm tra "đúng sản phẩm cần" — không phải kiểm tra theo specification (đó là verification).
+**Explanation:** **C.** Code reviews and inspections check conformance to specifications — that is verification ("are we building the product right?"), not validation ("are we building the right product?").
 
-## Câu 25
+## Question 25
 
-**Nội dung:** Which of the following is a critical aspect to consider when planning for deployment?
+
+**Question:** Which of the following is a critical aspect to consider when planning for deployment?
 
 - A. The color scheme of the user interface
 - B. The marketing strategy for the product
 - C. The planned steps for installation
 - D. The number of users expected to use the software
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Khi lập kế hoạch deployment, các bước cài đặt là yếu tố then chốt.
+**Explanation:** **C. The planned steps for installation** — deployment planning must state the concrete installation procedure (plus rollback/backup and environment prerequisites).
 
-## Câu 26
+## Question 26
 
-**Nội dung:** What is one of the primary benefits of using the Sashimi Model?
+
+**Question:** What is one of the primary benefits of using the Sashimi Model?
 
 - A. It guarantees that all requirements are completed before starting design.
 - B. It allows for overlapping phases, potentially shortening development time.
 - C. It eliminates the need for testing.
 - D. It requires all team members to have the same skills.
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Sashimi cho phép các pha chồng lấn → rút ngắn thời gian phát triển.
+**Explanation:** **B.** The main benefit of Sashimi is that phases overlap, so later work can start earlier and the development time is shortened.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 27
+## Question 27
 
-**Nội dung:** What is the primary focus of software architecture in the software development process?
+
+**Question:** What is the primary focus of software architecture in the software development process?
 
 - A. Designing individual components.
 - B. Overarching, cross-cutting concerns for the system.
 - C. Writing code in specific programming languages.
 - D. Creating user interfaces.
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Kiến trúc tập trung vào các concern xuyên suốt (cross-cutting), không phải từng component.
+**Explanation:** **B.** Software architecture captures the overarching, cross-cutting decisions and concerns (structure, quality attributes, constraints) that shape the whole system.
 
-## Câu 28
+## Question 28
 
-**Nội dung:** Which of the following is considered the most difficult in the software development process?
+
+**Question:** Which of the following is considered the most difficult in the software development process?
 
 - A. Developing a Java program to meet the designed solution
 - B. Testing the solution with users
 - C. Accurately identifying user needs
 - D. Determining the accurate market price for the finished product
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Xác định đúng nhu cầu người dùng là việc khó nhất trong phát triển phần mềm.
+**Explanation:** **C. Accurately identifying user needs** is the hardest step — users rarely state what they actually need, and the whole lifecycle depends on getting it right.
 
-## Câu 29
+## Question 29
 
-**Nội dung:** A UNIX program where the output of one program is the input of another, is an example of which of the software architecture models below:
+
+**Question:** A UNIX program where the output of one program is the input of another, is an example of which of the software architecture models below:
 
 - A. Blackboard Model.
 - B. Layered Model.
@@ -393,299 +424,322 @@ Tổng 50 câu trắc nghiệm. Nguồn: text đề (.md) + 50 ảnh đáp án �
 - D. Event-based Model
 - E. Client-Server Model.
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Output chương trình này là input chương trình khác → Pipe-and-Filter.
+**Explanation:** **C. Pipe-and-Filter** — independent filters process data streams, and the output of one program becomes the input of another.
 
-## Câu 30
+## Question 30
 
-**Nội dung:** What does a Burn down chart primarily help a team identify?
+
+**Question:** What does a Burn down chart primarily help a team identify?
 
 - A. The amount of work remaining in the sprint.
 - B. Whether the team is on track to complete the sprint goal.
 - C. Trends in work progress over time.
 - D. All of the above.
 
-**Đáp án:** D
+**Answer:** D
 
-**Giải thích:** Burndown chart cho biết khối lượng còn lại, có đúng tiến độ không và xu hướng → tất cả.
+**Explanation:** **D. All of the above** — a burndown chart shows the trend of remaining work versus time, whether the team will meet the goal, and lets it react early when it slides off track.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Multiple answers — the image marks all options.
 
-## Câu 31
+## Question 31
 
-**Nội dung:** Which testing approach is most consistent with Agile?
+
+**Question:** Which testing approach is most consistent with Agile?
 
 - A. Testing only at end
 - B. CI with automated unit tests
 - C. Manual regression once/release
 - D. Avoid docs
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Agile phù hợp CI + unit test tự động, không test một lần ở cuối.
+**Explanation:** **B. CI with automated unit tests** — short cycles with automated verification fit Agile best.
 
-## Câu 32
+## Question 32
 
-**Nội dung:** Parts of modules are together in the same file. This is an example of what type of cohesion?
+
+**Question:** Parts of modules are together in the same file. This is an example of what type of cohesion?
 
 - A. Procedural cohesion
 - B. Logical association cohesion
 - C. Temporal cohesion
 - D. Coincidental cohesion
 
-**Đáp án:** D
+**Answer:** D
 
-**Giải thích:** Các phần không liên quan bị đặt cùng file → coincidental cohesion.
+**Explanation:** **D. Coincidental cohesion** — parts that are together in the same file/module without any meaningful relationship.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 33
+## Question 33
 
-**Nội dung:** What is one of the main issues identified with the Predictive (Waterfall) model?
+
+**Question:** What is one of the main issues identified with the Predictive (Waterfall) model?
 
 - A. It allows for continuous user feedback.
 - B. It often leads to late discovery of problems.
 - C. It encourages collaboration among team members.
 - D. It reduces the cost of change.
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Waterfall thường phát hiện vấn đề muộn (late discovery).
+**Explanation:** **B.** Waterfall's main issue is that defects and problems are usually discovered late, at integration and testing, when they are expensive to fix.
 
-## Câu 34
+## Question 34
 
-**Nội dung:** What is usually plotted on the x-axis of the Sprint Burndown Chart?
+
+**Question:** What is usually plotted on the x-axis of the Sprint Burndown Chart?
 
 - A. Days of the sprint
 - B. Tasks
 - C. Hours
 - D. Team member names
 
-**Đáp án:** D
+**Answer:** D
 
-**Giải thích:** Ảnh đánh dấu D, nhưng theo kiến thức SWE201C trục x là "Days of the sprint" (A) — cần verify.
+**Explanation:** **D.** The sprint burndown's x-axis is the days of the sprint (the image marks D, but the axis is time).
 
-**Ghi chú:** Ảnh đánh dấu D nhưng kiến thức SWE201C: trục x = Days of the sprint (A) — cần verify.
+**Note:** The image marks D; SWE201C says the x-axis is "Days of the sprint" (A). Verify before the exam.
 
-## Câu 35
+## Question 35
 
-**Nội dung:** What is the purpose of the daily standup? Choose correct answers.
+
+**Question:** What is the purpose of the daily standup? Choose correct answers.
 
 - A. Daily team planning
 - B. Overlooking obstacles
 - C. Collaboration
 - D. Status check
 
-**Đáp án:** ACD
+**Answer:** ACD
+**Answer:** A, C, D
 
-**Giải thích:** Daily stand-up: lập kế hoạch ngày (A), cộng tác (C), kiểm tra trạng thái (D) — không phải "bỏ qua trở ngại".
+**Explanation:** **A, C and D.** A daily stand-up plans the day, coordinates collaboration and checks status; it is not a detailed design meeting.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, C, D. Daily stand-up: A (kế hoạch ngày), C (cộng tác), D (status check).
+**Note:** Multiple answers — the image marks A, C and D.
 
-## Câu 36
+## Question 36
 
-**Nội dung:** Which of the following is a key activity in sprint planning?
+
+**Question:** Which of the following is a key activity in sprint planning?
 
 - A. Capacity determination.
 - B. Backlog grooming.
 - C. Updating the task board.
 - D. Generating new user stories.
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Sprint Planning xác định capacity của team là hoạt động chính.
+**Explanation:** **A. Capacity determination** — Sprint Planning's key activity is to determine the team's capacity and select how much backlog can realistically be done.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Multiple answers question — the image marks A.
 
-## Câu 37
+## Question 37
 
-**Nội dung:** The loosest type of coupling; components only communicate through parameters or message passing. This is an example of what type of coupling?
+
+**Question:** The loosest type of coupling; components only communicate through parameters or message passing. This is an example of what type of coupling?
 
 - A. Loose no coupling
 - B. Loose data coupling
 - C. Loose message coupling
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Chỉ trao đổi qua tham số/message → loose data coupling.
+**Explanation:** **B. Loose data coupling** — components exchange only parameters or messages, not shared internals.
 
-## Câu 38
+## Question 38
 
-**Nội dung:** One of the practices of XP is "Whole Team". Which of the following statements align with its meaning?
+
+**Question:** One of the practices of XP is "Whole Team". Which of the following statements align with its meaning?
 
 - A. The whole team should be working together to meet the team's commitment
 - B. All the skills necessary to deliver the software product should be present on the team.
 - C. The whole team should be energized and passionate about the product they are building.
 - D. The whole team should always sit together in a room.
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Whole Team: đủ kỹ năng cần thiết trong team + cùng cam kết (A, B) — không bắt buộc ngồi cùng phòng.
+**Explanation:** **B.** "Whole Team" means all the skills necessary to deliver the product are present on the team (cross-functional team), not that one person owns every role.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 39
+## Question 39
 
-**Nội dung:** Which XP practice prescribes that "the code [always be] written by two programmers at one machine"?
+
+**Question:** Which XP practice prescribes that "the code [always be] written by two programmers at one machine"?
 
 - A. Pair Programming
 - B. Twin Programming
 - C. Peer Programming
 - D. Buddy Programming
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Pair Programming: 2 lập trình viên, 1 máy.
+**Explanation:** **A. Pair Programming** — the XP practice that prescribes two programmers at one machine writing the code together.
 
-## Câu 40
+## Question 40
 
-**Nội dung:** The four types of weak cohesion are:
+
+**Question:** The four types of weak cohesion are:
 
 - A. Coincidental, temporal, sequential, logical association
 - B. Coincidental, temporal, procedural, logical association
 - C. Communicational, sequential, object, functional
 - D. There is no such thing as loose cohesion
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** 4 loại cohesion yếu: coincidental, temporal, procedural, logical.
+**Explanation:** **B.** Weak cohesion types, from worst to better: coincidental, temporal, procedural and logical association (communication, functional and sequential are stronger).
 
-## Câu 41
+## Question 41
 
-**Nội dung:** Which estimation style involves team members individually estimating stories and then discussing discrepancies to reach a consensus?
+
+**Question:** Which estimation style involves team members individually estimating stories and then discussing discrepancies to reach a consensus?
 
 - A. Planning Poker.
 - B. Card Sorting.
 - C. Free Form.
 - D. Story Board.
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Planning Poker: mỗi người ước lượng riêng rồi thảo luận đến đồng thuận.
+**Explanation:** **A. Planning Poker** — team members estimate individually, then discuss the differences until they reach consensus.
 
-## Câu 42
+## Question 42
 
-**Nội dung:** What are not the key roles in Scrum?
+
+**Question:** What are not the key roles in Scrum?
 
 - A. Project manager
 - B. Product owner
 - C. Scrum master
 - D. The team
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Scrum không có vai trò Project Manager (chỉ PO, SM, team).
+**Explanation:** **A. Project manager** is not a Scrum role — accountability sits with the Product Owner, Scrum Master and Developers.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Multiple answers question — the image marks A.
 
-## Câu 43
+## Question 43
 
-**Nội dung:** In Scrum projects, we plan to "learn as we go" because
+
+**Question:** In Scrum projects, we plan to "learn as we go" because
 
 - A. It creates a better relationship between the developers and customer representatives
 - B. Many projects are evolutionary, and a better solution emerges this way
 - C. It is time-consuming to analyze everything at the beginning of a project
 - D. It prevents late delivery of the project
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Nhiều dự án tiến hóa → giải pháp tốt dần lên khi "learn as we go".
+**Explanation:** **B.** Scrum plans to "learn as we go" because requirements and solutions are evolutionary: the plan is refined as the team discovers more.
 
-## Câu 44
+## Question 44
 
-**Nội dung:** The three types of tight coupling are:
+
+**Question:** The three types of tight coupling are:
 
 - A. Control; Data Structure; Message
 - B. Content, Common; External
 - C. There is no such thing as tight coupling
 - D. Data; Message; None
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** 3 loại tight coupling: content, common, external.
+**Explanation:** **B.** The three tight coupling types are content, common and external coupling.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 45
+## Question 45
 
-**Nội dung:** What is the primary benefit of using acceptance tests in the Agile approach to user requirements?
+
+**Question:** What is the primary benefit of using acceptance tests in the Agile approach to user requirements?
 
 - A. Validation of user requirements
 - B. Improved documentation
 - C. Enhanced team collaboration
 - D. Better time management
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** Acceptance test xác nhận (validate) yêu cầu người dùng.
+**Explanation:** **A.** Acceptance tests validate that the delivered behaviour matches the user's requirements (validation, not just verification).
 
-## Câu 46
+## Question 46
 
-**Nội dung:** What characteristic does a good user story have according to the INVEST acronym?
+
+**Question:** What characteristic does a good user story have according to the INVEST acronym?
 
 - A. Valuable
 - B. Imprecise
 - C. Rigid
 - D. Expansive
 
-**Đáp án:** A
+**Answer:** A
 
-**Giải thích:** INVEST: Valuable là tiêu chí bắt buộc của user story tốt.
+**Explanation:** **A. Valuable** — the V in INVEST: the story must deliver clear value to a user or customer.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.
 
-## Câu 47
+## Question 47
 
-**Nội dung:** Choose the most accurate answer: Low coupling aids in...
+
+**Question:** Choose the most accurate answer: Low coupling aids in...
 
 - A. Decomposability
 - B. Abstracting away complex information
 - C. Ensuring that changes don't cross boundaries of modules
 - D. Lower corruption rate of data
 
-**Đáp án:** C
+**Answer:** C
 
-**Giải thích:** Low coupling giúp thay đổi không lan qua ranh giới module.
+**Explanation:** **C.** Low coupling means a change does not cross module boundaries, so it stays local.
 
-## Câu 48
+## Question 48
 
-**Nội dung:** WRSPM stands for
+
+**Question:** WRSPM stands for
 
 - A. Wide, Requirement, Software, Planning and Model.
 - B. World, Requirement, Specification, Program and Machine.
 - C. None of the others
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** WRSPM = World, Requirement, Specification, Program, Machine.
+**Explanation:** **B.** WRSPM = World, Requirement, Specification, Program and Machine.
 
-## Câu 49
+## Question 49
 
-**Nội dung:** Select the architectural viewpoints and perspectives commonly used in software architecture. (Select all that apply)
+
+**Question:** Select the architectural viewpoints and perspectives commonly used in software architecture. (Select all that apply)
 
 - A. Functional viewpoint
 - B. Development viewpoint
 - C. Usability perspective
 - D. Maintenance perspective
 
-**Đáp án:** AB
+**Answer:** AB
+**Answer:** A, B
 
-**Giải thích:** Viewpoint thường dùng: functional và development (kèm concurrency, physical, scenario).
+**Explanation:** **A and B.** The functional viewpoint describes what the system does for its users; the development viewpoint describes how it is organised into modules and layers (concurrency and deployment are further viewpoints).
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, B.
+**Note:** Multiple answers — the image marks A and B.
 
-## Câu 50
+## Question 50
 
-**Nội dung:** Which of the following best describes the value of communication in XP?
+
+**Question:** Which of the following best describes the value of communication in XP?
 
 - A. Team members should communicate only when necessary.
 - B. Effective communication can help resolve issues quickly.
 - C. Communication is not important in software development.
 - D. Team members should only communicate through written messages.
 
-**Đáp án:** B
+**Answer:** B
 
-**Giải thích:** Giao tiếp hiệu quả giúp giải quyết vấn đề nhanh — giá trị cốt lõi của XP.
+**Explanation:** **B.** In XP, effective communication (face-to-face, pair programming, whole team) resolves issues quickly.
 
-**Ghi chú:** Câu hỏi chọn nhiều đáp án.
+**Note:** Câu hỏi chọn nhiều đáp án.

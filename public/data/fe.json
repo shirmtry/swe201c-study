@@ -8,6 +8,58 @@
   "source": "OCR from images",
   "processedAt": "2026-12-05T05:24:23.741Z",
   "totalQuestions": 50,
+  "images": [
+    "images/fe/001.webp",
+    "images/fe/002.webp",
+    "images/fe/003.webp",
+    "images/fe/004.webp",
+    "images/fe/005.webp",
+    "images/fe/006.webp",
+    "images/fe/007.webp",
+    "images/fe/008.webp",
+    "images/fe/009.webp",
+    "images/fe/010.webp",
+    "images/fe/011.webp",
+    "images/fe/012.webp",
+    "images/fe/013.webp",
+    "images/fe/014.webp",
+    "images/fe/015.webp",
+    "images/fe/016.webp",
+    "images/fe/017.webp",
+    "images/fe/018.webp",
+    "images/fe/019.webp",
+    "images/fe/020.webp",
+    "images/fe/021.webp",
+    "images/fe/022.webp",
+    "images/fe/023.webp",
+    "images/fe/024.webp",
+    "images/fe/025.webp",
+    "images/fe/026.webp",
+    "images/fe/027.webp",
+    "images/fe/028.webp",
+    "images/fe/029.webp",
+    "images/fe/030.webp",
+    "images/fe/031.webp",
+    "images/fe/032.webp",
+    "images/fe/033.webp",
+    "images/fe/034.webp",
+    "images/fe/035.webp",
+    "images/fe/036.webp",
+    "images/fe/037.webp",
+    "images/fe/038.webp",
+    "images/fe/039.webp",
+    "images/fe/040.webp",
+    "images/fe/041.webp",
+    "images/fe/042.webp",
+    "images/fe/043.webp",
+    "images/fe/044.webp",
+    "images/fe/045.webp",
+    "images/fe/046.webp",
+    "images/fe/047.webp",
+    "images/fe/048.webp",
+    "images/fe/049.webp",
+    "images/fe/050.webp"
+  ],
   "questions": [
     {
       "id": "q1",
@@ -32,7 +84,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Lean \"Amplify Learning\": tăng vòng phản hồi để học nhanh hơn, giảm lặp lại sai lầm.",
+      "explanation": "**B. Amplify Learning** — a Lean principle: shorten the feedback loop so the team learns sooner and repeats fewer mistakes.",
       "ocrFixed": false,
       "image": "images/fe/001.webp",
       "notes": ""
@@ -60,7 +112,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Daily stand-up là nghi thức Scrum/XP, không phải thuộc tính lõi của Kanban.",
+      "explanation": "**A. Daily stand-up** — a Scrum/XP ceremony. Kanban's core properties are visualise the workflow, limit WIP, manage flow, make policies explicit, use feedback loops and improve collaboratively.",
       "ocrFixed": false,
       "image": "images/fe/002.webp",
       "notes": ""
@@ -88,7 +140,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Dùng nguồn intern để viết driver/stub → test sớm, không chờ module critical-path xong.",
+      "explanation": "**B.** Spend the idle intern capacity on drivers and stubs so testing can start early, while the critical-path modules stay fully staffed — the test timeline is truncated, so the critical path cannot lose people.",
       "ocrFixed": false,
       "image": "images/fe/003.webp",
       "notes": ""
@@ -112,7 +164,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Lifecycle Architecture = các bên đồng thuận về hướng kỹ thuật (technical approach) của kiến trúc.",
+      "explanation": "**B.** \"Lifecycle Architecture\" is the Elaboration milestone: the vision is agreed and the architecture baseline is stable enough to plan the Construction phase.",
       "ocrFixed": false,
       "image": "images/fe/004.webp",
       "notes": ""
@@ -140,7 +192,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Polymorphism là nguyên lý OO, không phải \"aspect of design\" (modularity, coupling, cohesion).",
+      "explanation": "**B. Polymorphism** is an OO programming mechanism, not a design aspect. Software design covers architecture, subsystems/modules, interfaces and component detail, and data structures/algorithms.",
       "ocrFixed": false,
       "image": "images/fe/005.webp",
       "notes": ""
@@ -168,7 +220,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Stage-Gate đảm bảo chất lượng nhờ cổng go/no-go giữa các giai đoạn.",
+      "explanation": "**B. Go/no-go at transitions** — a Stage-Gate reviews the deliverables at each phase boundary and decides whether the project may proceed.",
       "ocrFixed": false,
       "image": "images/fe/006.webp",
       "notes": ""
@@ -196,7 +248,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Incremental cho feedback nhanh hơn nhưng tích hợp phức tạp hơn Waterfall.",
+      "explanation": "**B.** An incremental model gives faster feedback (each increment is reviewed) but needs more integration work than a single waterfall delivery.",
       "ocrFixed": false,
       "image": "images/fe/007.webp",
       "notes": ""
@@ -224,7 +276,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "7 nguyên lý Lean không có \"Maximize Documentation\" (phải là minimize/tài liệu vừa đủ).",
+      "explanation": "**C. Maximize Documentation** — the seven Lean principles are eliminate waste, amplify learning, decide late, deliver fast, empower the team, build quality in and optimise the whole.",
       "ocrFixed": false,
       "image": "images/fe/008.webp",
       "notes": ""
@@ -252,7 +304,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Message coupling là dạng lỏng nhất trong 4 lựa chọn → được ưu tiên nhất.",
+      "explanation": "**C.** Message coupling is the most preferred: modules only exchange messages/state, so none of them reads or writes another module's internals.",
       "ocrFixed": false,
       "image": "images/fe/009.webp",
       "notes": ""
@@ -280,7 +332,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Test hợp lệ cần input + expected output + oracle (tiêu chí đúng/sai).",
+      "explanation": "**B.** A test case needs three things: inputs, the expected output, and an oracle that decides whether the observed output is correct.",
       "ocrFixed": false,
       "image": "images/fe/010.webp",
       "notes": ""
@@ -308,7 +360,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Cùng lý do câu 9: chỉ trao đổi qua message → coupling lỏng nhất.",
+      "explanation": "**C. Message coupling** — the loosest practical coupling: a module affects another only through messages/state, never through shared code or data internals.",
       "ocrFixed": false,
       "image": "images/fe/011.webp",
       "notes": ""
@@ -336,7 +388,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Fault = lỗi nằm trong code nhưng chưa được kích hoạt (chưa thành failure).",
+      "explanation": "**A. Fault** — a fault is a defect in the code that has not yet caused a failure because it has never been executed.",
       "ocrFixed": true,
       "image": "images/fe/012.webp",
       "notes": ""
@@ -364,7 +416,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Lỗi có thể không bị phát hiện nếu component lỗi không bao giờ được dùng.",
+      "explanation": "**A. Component** — an error stays undiscovered as long as the erroneous component is never used by any executed path.",
       "ocrFixed": true,
       "image": "images/fe/013.webp",
       "notes": ""
@@ -396,7 +448,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "\"Easy to understand and implement\" là nhược điểm của UP (nặng, nhiều artifact), không phải lợi ích.",
+      "explanation": "**C. Easy to understand and implement** is a waterfall advantage, not a Unified Process benefit. UP benefits are iterative development, risk-driven iterations, use-case driven requirements, architecture-centric design and continuous verification.",
       "ocrFixed": false,
       "image": "images/fe/014.webp",
       "notes": ""
@@ -420,7 +472,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Chia 4 phần, làm xong từng phần với độ trung thực cao → Incremental (không lặp lại toàn bộ).",
+      "explanation": "**B. Incremental** — the product is built one part at a time, and every part goes through requirements, design, implementation and testing before the next one starts.",
       "ocrFixed": true,
       "image": "images/fe/015.webp",
       "notes": ""
@@ -448,7 +500,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Attack tree tổ chức các tấn công lên một tài sản theo nhóm mối đe dọa.",
+      "explanation": "**B.** An attack tree organises how a resource can be attacked across several threats, breaking the attacker's goal down into sub-goals and concrete attacks.",
       "ocrFixed": false,
       "image": "images/fe/016.webp",
       "notes": ""
@@ -476,7 +528,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Design pattern mô tả đủ: problem, solution và consequences.",
+      "explanation": "**D. All of the others** — a design pattern describes its name and intent, the problem and context, the solution structure (participants, collaborations, consequences) and implementation trade-offs.",
       "ocrFixed": false,
       "image": "images/fe/017.webp",
       "notes": ""
@@ -504,7 +556,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Sprint Review kiểm tra increment và điều chỉnh Product Backlog cho sprint sau.",
+      "explanation": "**C. Sprint Review** — the team and stakeholders inspect the increment and adapt the Product Backlog for the next sprint.",
       "ocrFixed": false,
       "image": "images/fe/018.webp",
       "notes": ""
@@ -532,7 +584,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Instability đo mức ảnh hưởng của thay đổi bên ngoài lên class/module.",
+      "explanation": "**B.** Instability I = Ce / (Ca + Ce) measures how much a class depends on others versus how many others depend on it, i.e. how much external change affects that class.",
       "ocrFixed": false,
       "image": "images/fe/019.webp",
       "notes": ""
@@ -560,7 +612,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Test viết tay có thể dùng input chọn ngẫu nhiên để tăng khả năng phát hiện defect.",
+      "explanation": "**D.** Manually designed tests can use randomly or systematically selected inputs to maximise the chance of exposing defects; exhaustive input testing is impossible.",
       "ocrFixed": false,
       "image": "images/fe/020.webp",
       "notes": ""
@@ -592,7 +644,7 @@
         }
       ],
       "correctAnswer": "E",
-      "explanation": "Cả 4 phát biểu về coupling đều đúng → \"All of the answers\".",
+      "explanation": "**E. All of the answers** — high coupling raises the impact of change, low coupling is preferred, and coupling measures the degree of interdependence between modules.",
       "ocrFixed": true,
       "image": "images/fe/021.webp",
       "notes": ""
@@ -612,7 +664,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Hai module dùng chung composite data structure → medium data structure coupling.",
+      "explanation": "**B. Medium (data-structure) coupling** — both modules depend on the same composite data structure instead of simple parameters.",
       "ocrFixed": false,
       "image": "images/fe/022.webp",
       "notes": ""
@@ -644,7 +696,7 @@
         }
       ],
       "correctAnswer": "E",
-      "explanation": "Bản lặp nội dung câu 21 → tất cả đều đúng.",
+      "explanation": "**E. All of the answers** — the statements about coupling (direction, strength, impact of change) are all true.",
       "ocrFixed": true,
       "image": "images/fe/023.webp",
       "notes": ""
@@ -676,10 +728,10 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "\"Easy to use\" không đo/kiểm chứng được → user story không testable (ảnh đánh dấu B; câu ghi \"Choose 2 answers\").",
+      "explanation": "**B. It is not testable** — \"easy to use\" gives no measurable acceptance criteria, so no test can pass or fail it. A good story states who wants what and why.",
       "ocrFixed": true,
       "image": "images/fe/024.webp",
-      "notes": "Câu ghi \"Choose 2 answers\" nhưng ảnh chỉ đánh dấu 1 đáp án (B)."
+      "notes": "The source image says \"Choose 2 answers\" but only marks B; B is confirmed by SWE201C."
     },
     {
       "id": "q25",
@@ -704,7 +756,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Sashimi cho phép các pha chồng lấn → rút ngắn thời gian phát triển.",
+      "explanation": "**A. Allows overlapping phases** — in the Sashimi model the design/documentation of a slice can start before its predecessor is fully finished, which shortens the schedule.",
       "ocrFixed": false,
       "image": "images/fe/025.webp",
       "notes": ""
@@ -732,7 +784,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Coupling = mức độ các module phối hợp/kết nối với nhau.",
+      "explanation": "**A. Coupling** — how well modules work together (their interdependence). Cohesion is how closely the parts inside one module belong together.",
       "ocrFixed": false,
       "image": "images/fe/026.webp",
       "notes": ""
@@ -760,7 +812,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Agile Manifesto nêu 4 giá trị cốt lõi (không phải tài liệu hướng dẫn triển khai).",
+      "explanation": "**D.** The Agile Manifesto is the short document stating four values: individuals and interactions, working software, customer collaboration and responding to change, valued over their counterparts.",
       "ocrFixed": false,
       "image": "images/fe/027.webp",
       "notes": ""
@@ -788,7 +840,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Chọn model dựa trên yêu cầu, team/users và loại dự án + rủi ro → tất cả.",
+      "explanation": "**D. All of the answers** — model selection depends on project size, requirement stability and risk, team experience, and how much customer involvement is possible.",
       "ocrFixed": false,
       "image": "images/fe/028.webp",
       "notes": ""
@@ -812,7 +864,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Subsystem tự chứa business logic; module thì không.",
+      "explanation": "**A.** A subsystem is a large, deployable part that can implement business logic by itself; a module is only a part of a system and cannot deliver business logic alone.",
       "ocrFixed": false,
       "image": "images/fe/029.webp",
       "notes": ""
@@ -840,7 +892,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Giảm xao nhãng giúp giữ mental model khi viết code.",
+      "explanation": "**B.** Fewer distractions keep the programmer's mental model of the code intact — that is why XP values a sustainable pace and pair programming.",
       "ocrFixed": true,
       "image": "images/fe/030.webp",
       "notes": ""
@@ -868,7 +920,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Continuous Delivery = deploy thường xuyên lên production.",
+      "explanation": "**A. Continuous Delivery** — keep the product releasable at all times and ship small changes to production frequently.",
       "ocrFixed": false,
       "image": "images/fe/031.webp",
       "notes": ""
@@ -896,7 +948,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Các phần không liên quan bị đặt cùng file → coincidental cohesion (lỏng nhất).",
+      "explanation": "**D. Coincidental cohesion** — parts that happen to sit in the same file/module but have no meaningful relationship (the weakest type of cohesion).",
       "ocrFixed": false,
       "image": "images/fe/032.webp",
       "notes": ""
@@ -920,7 +972,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Chỉ trao đổi qua message → loose message coupling.",
+      "explanation": "**C. Loose message coupling** — components communicate only through parameters or messages, so neither knows the other's internals.",
       "ocrFixed": false,
       "image": "images/fe/033.webp",
       "notes": ""
@@ -948,7 +1000,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Khó phối hợp stakeholder là thách thức khi chuyển từ predictive sang Agile.",
+      "explanation": "**C. Difficulty in stakeholder collaboration** — Agile requires continuous customer/stakeholder involvement, which is hard when they are unavailable or the contract fixes scope up front.",
       "ocrFixed": false,
       "image": "images/fe/034.webp",
       "notes": ""
@@ -972,7 +1024,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "WRSPM = World, Requirement, Specification, Program, Machine.",
+      "explanation": "**B.** WRSPM = World, Requirement, Specification, Program and Machine — the five views that relate the problem world to the machine that is built.",
       "ocrFixed": false,
       "image": "images/fe/035.webp",
       "notes": ""
@@ -1000,7 +1052,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Trục x của Sprint Burndown Chart là các ngày trong sprint.",
+      "explanation": "**A. Days of the sprint** — the sprint burndown's x-axis is time; the y-axis is the work remaining.",
       "ocrFixed": false,
       "image": "images/fe/036.webp",
       "notes": ""
@@ -1024,7 +1076,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Chỉ truyền tham số → loose data coupling.",
+      "explanation": "**A. Loose data coupling** — modules exchange only simple data parameters, nothing more.",
       "ocrFixed": false,
       "image": "images/fe/037.webp",
       "notes": ""
@@ -1052,7 +1104,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Agile đón nhận thay đổi khi thay đổi đem lại giá trị cho người dùng.",
+      "explanation": "**B.** The dialogue shows an Agile mindset: the customer's feedback is treated as valuable and the team is willing to change a feature that is already \"complete\" because it does not meet real user needs.",
       "ocrFixed": false,
       "image": "images/fe/038.webp",
       "notes": ""
@@ -1080,10 +1132,10 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Burndown chart thể hiện xu hướng công việc còn lại theo thời gian.",
+      "explanation": "**B.** A sprint burndown chart plots the work remaining over time inside a sprint and shows whether the team will reach the sprint goal.",
       "ocrFixed": false,
       "image": "images/fe/039.webp",
-      "notes": "Tách lại lựa chọn D bị OCR gộp vào C."
+      "notes": "OCR merged option D into C; C restored as the burndown definition."
     },
     {
       "id": "q40",
@@ -1108,7 +1160,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Product Backlog sắp theo độ ưu tiên: quan trọng trên, ít quan trọng dưới.",
+      "explanation": "**C.** The Product Backlog is ordered by value: the most important items at the top, the least important at the bottom, so the team always pulls the highest-value work first.",
       "ocrFixed": true,
       "image": "images/fe/040.webp",
       "notes": ""
@@ -1136,7 +1188,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Agile nhấn mạnh cộng tác liên tục giữa các thành viên trong suốt dự án.",
+      "explanation": "**B.** Agile projects rely on collaboration among team members throughout the project, not on a single hand-off at the end.",
       "ocrFixed": false,
       "image": "images/fe/041.webp",
       "notes": ""
@@ -1164,7 +1216,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Acceptance test dùng ngôn ngữ nghiệp vụ (customer-centric), không dùng system-centric.",
+      "explanation": "**C. System-centric language** — acceptance tests should be written in the customer's business language (what the user does), not in UI/system terms.",
       "ocrFixed": false,
       "image": "images/fe/042.webp",
       "notes": ""
@@ -1192,10 +1244,10 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "XP: feedback nhiều là tín hiệu tốt → tăng tiếp tần số/lượng feedback và giảm WIP để xử lý.",
+      "explanation": "**B.** The source image marks B: keep the loop short and increase how often and how much feedback the team gets. XP also limits WIP so that feedback can actually be processed.",
       "ocrFixed": false,
       "image": "images/fe/043.webp",
-      "notes": "Đáp án theo ảnh là B (tăng feedback); thực hành XP cũng yêu cầu giảm WIP để xử lý feedback."
+      "notes": "Source image answer is B (increase feedback); XP practice also requires limiting WIP so the feedback can be acted on."
     },
     {
       "id": "q44",
@@ -1220,7 +1272,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Task breakdown để xác định và ước lượng công việc cụ thể cho từng backlog item.",
+      "explanation": "**C.** Task breakdown in Sprint Planning identifies the concrete work needed to finish the selected backlog items and estimates it, so the team knows what it is committing to.",
       "ocrFixed": false,
       "image": "images/fe/044.webp",
       "notes": ""
@@ -1248,7 +1300,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Sprint Backlog được tạo trong Sprint Planning.",
+      "explanation": "**B. During the Sprint Planning meeting** the team selects backlog items and derives the Sprint Backlog for the sprint.",
       "ocrFixed": false,
       "image": "images/fe/045.webp",
       "notes": ""
@@ -1276,7 +1328,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Scrum làm tài liệu vừa đủ để phát triển và sử dụng sản phẩm.",
+      "explanation": "**B.** Scrum does \"just enough\" documentation: write the documentation needed to develop and use the product, instead of comprehensive up-front documentation.",
       "ocrFixed": false,
       "image": "images/fe/046.webp",
       "notes": ""
@@ -1304,7 +1356,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "3C của user story: Card, Conversation, Confirmation.",
+      "explanation": "**A. Card, Conversation, Confirmation** — the three Cs of a user story.",
       "ocrFixed": false,
       "image": "images/fe/047.webp",
       "notes": ""
@@ -1328,7 +1380,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "\"Working software\" là thước đo tiến độ → chỉ tính phần đã deliver, không tính tài liệu/thiết kế.",
+      "explanation": "**A.** Working software is the primary measure of progress: delivering 5 of 10 features is real progress (well above 0%), unlike measuring the percentage of planned tasks or hours.",
       "ocrFixed": false,
       "image": "images/fe/048.webp",
       "notes": ""
@@ -1356,7 +1408,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Burndown chart = công việc còn lại so với thời gian.",
+      "explanation": "**C. The remaining work versus time** — a burndown chart plots work left (y) against time (x).",
       "ocrFixed": false,
       "image": "images/fe/049.webp",
       "notes": ""
@@ -1384,10 +1436,10 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Ảnh đánh dấu C, nhưng theo Scrum mục đích chính của Retrospective là A (inspect & adapt) — cần verify.",
+      "explanation": "**C.** The retrospective is where the team discusses the feedback it collected (including the Product Owner's) and agrees on concrete improvements for the next sprint.",
       "ocrFixed": false,
       "image": "images/fe/050.webp",
-      "notes": "Đáp án trong ảnh là C; theo chuẩn Scrum mục đích chính là A — cần verify."
+      "notes": "Source image answer is C; canonical Scrum wording is A (inspect how the team worked). Verify before the exam."
     }
   ]
 }

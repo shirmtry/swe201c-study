@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { navigate, resetAllProgress } from '../lib/store.js';
-import { IconClose, IconMenu, IconMoon, IconReset, IconSearch, IconSun } from './Icons.jsx';
+import { IconBook, IconClose, IconMenu, IconMoon, IconReset, IconSearch, IconSun, IconZoom } from './Icons.jsx';
 
 function SearchBox({ exams }) {
   const [q, setQ] = useState('');
@@ -99,7 +99,22 @@ function SearchBox({ exams }) {
   );
 }
 
-export default function Header({ exams, theme, toggleTheme, onOpenSidebar }) {
+function NavTab({ active, onClick, icon: Icon, children }) {
+  return (
+    <button
+      onClick={onClick}
+      className="flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold"
+      style={{
+        background: active ? 'var(--accent-soft)' : 'transparent',
+        color: active ? 'var(--accent)' : 'var(--muted)',
+      }}
+    >
+      <Icon className="h-4 w-4" /> {children}
+    </button>
+  );
+}
+
+export default function Header({ exams, theme, toggleTheme, onOpenSidebar, imagesView }) {
   const [resetDone, setResetDone] = useState(false);
   return (
     <header
@@ -131,6 +146,18 @@ export default function Header({ exams, theme, toggleTheme, onOpenSidebar }) {
           </span>
         </button>
 
+        <nav
+          className="hidden items-center gap-0.5 rounded-xl border p-0.5 md:flex"
+          style={{ borderColor: 'var(--border)', background: 'var(--surface-2)' }}
+        >
+          <NavTab active={!imagesView} onClick={() => navigate('')} icon={IconBook}>
+            Luyện trắc nghiệm
+          </NavTab>
+          <NavTab active={imagesView} onClick={() => navigate('images')} icon={IconZoom}>
+            Ảnh đề
+          </NavTab>
+        </nav>
+
         <div className="ml-auto flex flex-1 items-center justify-end gap-2">
           <SearchBox exams={exams} />
           <button
@@ -157,6 +184,26 @@ export default function Header({ exams, theme, toggleTheme, onOpenSidebar }) {
             {resetDone ? 'Đã reset' : 'Reset'}
           </button>
         </div>
+      </div>
+
+      <div className="flex gap-1 px-3 pb-2 md:hidden">
+        {[
+          { key: 'quiz', label: 'Luyện trắc nghiệm', active: !imagesView, to: '' },
+          { key: 'images', label: 'Ảnh đề', active: imagesView, to: 'images' },
+        ].map((t) => (
+          <button
+            key={t.key}
+            onClick={() => navigate(t.to)}
+            className="flex-1 rounded-lg border px-3 py-1.5 text-xs font-medium"
+            style={{
+              borderColor: 'var(--border)',
+              background: t.active ? 'var(--accent)' : 'var(--surface)',
+              color: t.active ? '#fff' : 'var(--text)',
+            }}
+          >
+            {t.label}
+          </button>
+        ))}
       </div>
     </header>
   );

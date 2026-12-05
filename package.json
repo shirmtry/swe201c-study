@@ -9,7 +9,8 @@
     "build": "node scripts/sync-data.mjs && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "deploy": "vercel --prod --yes",
-    "build:exe": "node scripts/build-exe.mjs"
+    "build:exe": "node scripts/build-exe.mjs",
+    "i18n": "node scripts/apply-english.mjs"
   },
   "dependencies": {
     "marked": "^14.1.3",

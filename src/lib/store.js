@@ -12,8 +12,17 @@ export function useHashRoute() {
     return () => window.removeEventListener('hashchange', onChange);
   }, []);
   const path = route.split('/').filter(Boolean);
+  const imagesView = path[0] === 'images';
+  const imagesSlug = imagesView ? path[1] : undefined;
   const [examSlug, question] = path[0] === 'exam' ? [path[1], path[2]] : [undefined, undefined];
-  return { route, examSlug, question: question ? Number(question) : undefined, navigate };
+  return {
+    route,
+    imagesView,
+    imagesSlug,
+    examSlug,
+    question: question ? Number(question) : undefined,
+    navigate,
+  };
 }
 
 export function navigate(to) {

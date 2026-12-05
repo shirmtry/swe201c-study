@@ -1,7 +1,7 @@
 {
   "examTitle": "SWE201c - SP26 - FE - RE",
   "examType": "FE",
-  "source": "OCR from images (.md đề + ảnh đáp án)",
+  "source": "OCR from images (.md questions + marked answer images)",
   "processedAt": "2026-12-05T05:24:23.745Z",
   "totalQuestions": 50,
   "questions": [
@@ -28,7 +28,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Build Quality In: lồng ghép QA vào suốt quá trình phát triển, không kiểm tra ở cuối dự án.",
+      "explanation": "**C. Build Quality In** — build quality into every development step (reviews, tests, standards in the pipeline) instead of testing quality in at the end.",
       "ocrFixed": false,
       "image": "images/re/001.webp",
       "notes": ""
@@ -56,7 +56,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Dùng nguồn intern để viết driver/stub → test sớm, không chờ module critical-path xong.",
+      "explanation": "**B.** Put the idle intern capacity on drivers and stubs so testing starts early, while the critical-path modules stay fully staffed — the test window is truncated.",
       "ocrFixed": false,
       "image": "images/re/002.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -84,7 +84,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Giảm số item in-process (WIP) → rút ngắn cycle time mà vẫn giữ chất lượng.",
+      "explanation": "**D. Minimize the number of items in-process** — limit WIP and finish work before starting more; that shortens cycle time without lowering quality.",
       "ocrFixed": false,
       "image": "images/re/003.webp",
       "notes": ""
@@ -112,7 +112,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Waterfall tạo tài liệu ở mỗi pha — điểm mạnh so với các model khác.",
+      "explanation": "**A. Documentation is produced in each phase** — every waterfall phase ends with its own deliverable, which makes progress and milestones easy to track.",
       "ocrFixed": false,
       "image": "images/re/004.webp",
       "notes": ""
@@ -144,7 +144,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "\"Easy to understand and implement\" là nhược điểm của UP, không phải lợi ích.",
+      "explanation": "**C. Easy to understand and implement** is a waterfall advantage. Unified Process benefits are iterative, risk-driven, use-case driven, architecture-centric and continuously verified development.",
       "ocrFixed": false,
       "image": "images/re/005.webp",
       "notes": ""
@@ -172,7 +172,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Lỗi có thể không bị phát hiện nếu component lỗi không bao giờ được dùng.",
+      "explanation": "**A. Component** — an error can stay undiscovered as long as the erroneous component is never executed.",
       "ocrFixed": false,
       "image": "images/re/006.webp",
       "notes": ""
@@ -200,7 +200,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Message coupling là dạng lỏng nhất → được ưu tiên nhất.",
+      "explanation": "**B.** Several modules depending on the same version of an external standard (RSS) is external coupling, which is high in the \"common/external\" category.",
       "ocrFixed": false,
       "image": "images/re/007.webp",
       "notes": ""
@@ -232,7 +232,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Daily stand-up là nghi thức Scrum/XP, không phải thuộc tính lõi của Kanban.",
+      "explanation": "**A. Daily stand-up** — a Scrum/XP ceremony; it is not one of Kanban's core properties.",
       "ocrFixed": false,
       "image": "images/re/008.webp",
       "notes": ""
@@ -260,7 +260,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Warm standby: máy thay thế đang chạy và sẵn sàng cài đặt.",
+      "explanation": "**B. Warm standby** — the replacement machine/runtime is running and ready, so cutover is quick but data still has to be switched over.",
       "ocrFixed": false,
       "image": "images/re/009.webp",
       "notes": ""
@@ -288,7 +288,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Tim Brown (IDEO) phổ biến design thinking trong giới kinh doanh.",
+      "explanation": "**A. Tim Brown** (IDEO) popularised design thinking in the business world.",
       "ocrFixed": false,
       "image": "images/re/010.webp",
       "notes": ""
@@ -316,7 +316,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Waterfall dễ xác định mốc tiến độ vì các pha tuần tự rõ ràng.",
+      "explanation": "**A. The waterfall model** — its phases have fixed, easily defined progress milestones (each phase ends with a deliverable).",
       "ocrFixed": false,
       "image": "images/re/011.webp",
       "notes": ""
@@ -344,7 +344,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Trong waterfall: specification → design (architecture) → implementation.",
+      "explanation": "**C. Between specification and architecture** — in the waterfall lifecycle, requirements are specified first, then the design/architecture defines how they are realised before implementation.",
       "ocrFixed": false,
       "image": "images/re/012.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -372,7 +372,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Kaizen = cải tiến liên tục quy trình và chất lượng.",
+      "explanation": "**B. To improve processes and quality** — Kaizen is continuous, incremental improvement by the people doing the work.",
       "ocrFixed": false,
       "image": "images/re/013.webp",
       "notes": ""
@@ -400,7 +400,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Lean Startup: build MVP nhanh, đo lường và học từ feedback.",
+      "explanation": "**C. Lean Startup** — build a minimum viable product, measure real feedback, learn and iterate (build–measure–learn).",
       "ocrFixed": false,
       "image": "images/re/014.webp",
       "notes": ""
@@ -428,7 +428,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Hot failover: dịch vụ thay thế sẵn sàng nhận/điều hướng dữ liệu, không cần cài đặt.",
+      "explanation": "**A. Hot failover** — the replacement services are already running and data is redirected, so no installation is needed at cutover.",
       "ocrFixed": false,
       "image": "images/re/015.webp",
       "notes": ""
@@ -452,7 +452,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Framework phải được implement/extend để chạy; design pattern chỉ là mẫu thiết kế để áp dụng.",
+      "explanation": "**B.** An application framework must be implemented or extended (its hooks are filled in) before it runs, whereas a design pattern is a reusable solution you can apply without implementing a framework.",
       "ocrFixed": false,
       "image": "images/re/016.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -480,7 +480,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Version control không phục vụ \"Change Ignorance\" mà là backup, branch/merge, traceability.",
+      "explanation": "**D. Change Ignorance** — not knowing or tracking the impact of changes (e.g. no version control or baselines) is a pathology. Version control exists for history, branching, collaboration and safe rollback.",
       "ocrFixed": false,
       "image": "images/re/017.webp",
       "notes": ""
@@ -508,7 +508,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Subject thông báo cho observer khi state của nó thay đổi.",
+      "explanation": "**B.** The Subject holds the state and notifies all registered observers whenever that state changes.",
       "ocrFixed": false,
       "image": "images/re/018.webp",
       "notes": ""
@@ -536,7 +536,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Sai: người viết code không phải người tốt nhất để test code của mình (chỉ test hộp trắng phần nhỏ).",
+      "explanation": "**D. False statement:** \"the developer of the code is the best person to test that code\" — an independent tester sees the code without the author's assumptions and finds defects the author is blind to. XP still pairs testers with developers.",
       "ocrFixed": false,
       "image": "images/re/019.webp",
       "notes": ""
@@ -572,10 +572,10 @@
         }
       ],
       "correctAnswer": "AB",
-      "explanation": "Mỗi vòng Spiral: xác định mục tiêu/alternatives (A) rồi đánh giá alternatives & rủi ro (B).",
+      "explanation": "**A and B.** Every Spiral cycle (a) defines goals, alternatives and constraints and (b) evaluates alternatives, identifies and resolves risks; then the team develops, verifies and plans the next cycle.",
       "ocrFixed": false,
       "image": "images/re/020.webp",
-      "notes": "Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, B. Spiral Model: vòng lặp gồm xác định mục tiêu (A) và đánh giá/giảm rủi ro (B); ảnh không đánh dấu C, D.",
+      "notes": "Multiple answers — the image marks A and B.",
       "correctAnswers": [
         "A",
         "B"
@@ -604,7 +604,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Low coupling giúp thay đổi không lan qua ranh giới module.",
+      "explanation": "**C.** Low coupling ensures that a change does not cross module boundaries, so modifications stay local and cheap.",
       "ocrFixed": false,
       "image": "images/re/021.webp",
       "notes": ""
@@ -632,7 +632,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Cohesion = mức độ module đạt một mục tiêu duy nhất, rõ ràng.",
+      "explanation": "**B. Cohesion** — how well a module meets a single, well-defined purpose.",
       "ocrFixed": false,
       "image": "images/re/022.webp",
       "notes": ""
@@ -660,10 +660,10 @@
         }
       ],
       "correctAnswer": "AB",
-      "explanation": "Story thiếu \"why\" (giá trị) và thiếu \"who\" (người dùng hưởng lợi).",
+      "explanation": "**A and B.** The story has no value (\"why\" is missing) and no real user (\"who\" is missing) — a Product Owner is not the beneficiary of a restaurant brochure.",
       "ocrFixed": false,
       "image": "images/re/023.webp",
-      "notes": "Ảnh đánh dấu A, B.",
+      "notes": "Multiple answers — the image marks A and B.",
       "correctAnswers": [
         "A",
         "B"
@@ -692,7 +692,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Validation kiểm tra \"đúng sản phẩm cần\" — không phải kiểm tra theo specification (đó là verification).",
+      "explanation": "**C.** Code reviews and inspections check conformance to specifications — that is verification (\"are we building the product right?\"), not validation (\"are we building the right product?\").",
       "ocrFixed": false,
       "image": "images/re/024.webp",
       "notes": ""
@@ -720,7 +720,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Khi lập kế hoạch deployment, các bước cài đặt là yếu tố then chốt.",
+      "explanation": "**C. The planned steps for installation** — deployment planning must state the concrete installation procedure (plus rollback/backup and environment prerequisites).",
       "ocrFixed": false,
       "image": "images/re/025.webp",
       "notes": ""
@@ -748,7 +748,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Sashimi cho phép các pha chồng lấn → rút ngắn thời gian phát triển.",
+      "explanation": "**B.** The main benefit of Sashimi is that phases overlap, so later work can start earlier and the development time is shortened.",
       "ocrFixed": false,
       "image": "images/re/026.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -776,7 +776,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Kiến trúc tập trung vào các concern xuyên suốt (cross-cutting), không phải từng component.",
+      "explanation": "**B.** Software architecture captures the overarching, cross-cutting decisions and concerns (structure, quality attributes, constraints) that shape the whole system.",
       "ocrFixed": false,
       "image": "images/re/027.webp",
       "notes": ""
@@ -804,7 +804,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Xác định đúng nhu cầu người dùng là việc khó nhất trong phát triển phần mềm.",
+      "explanation": "**C. Accurately identifying user needs** is the hardest step — users rarely state what they actually need, and the whole lifecycle depends on getting it right.",
       "ocrFixed": false,
       "image": "images/re/028.webp",
       "notes": ""
@@ -836,7 +836,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Output chương trình này là input chương trình khác → Pipe-and-Filter.",
+      "explanation": "**C. Pipe-and-Filter** — independent filters process data streams, and the output of one program becomes the input of another.",
       "ocrFixed": false,
       "image": "images/re/029.webp",
       "notes": ""
@@ -864,10 +864,10 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Burndown chart cho biết khối lượng còn lại, có đúng tiến độ không và xu hướng → tất cả.",
+      "explanation": "**D. All of the above** — a burndown chart shows the trend of remaining work versus time, whether the team will meet the goal, and lets it react early when it slides off track.",
       "ocrFixed": false,
       "image": "images/re/030.webp",
-      "notes": "Câu hỏi chọn nhiều đáp án."
+      "notes": "Multiple answers — the image marks all options."
     },
     {
       "id": "q31",
@@ -892,7 +892,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Agile phù hợp CI + unit test tự động, không test một lần ở cuối.",
+      "explanation": "**B. CI with automated unit tests** — short cycles with automated verification fit Agile best.",
       "ocrFixed": false,
       "image": "images/re/031.webp",
       "notes": ""
@@ -920,7 +920,7 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Các phần không liên quan bị đặt cùng file → coincidental cohesion.",
+      "explanation": "**D. Coincidental cohesion** — parts that are together in the same file/module without any meaningful relationship.",
       "ocrFixed": false,
       "image": "images/re/032.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -948,7 +948,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Waterfall thường phát hiện vấn đề muộn (late discovery).",
+      "explanation": "**B.** Waterfall's main issue is that defects and problems are usually discovered late, at integration and testing, when they are expensive to fix.",
       "ocrFixed": false,
       "image": "images/re/033.webp",
       "notes": ""
@@ -976,10 +976,10 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Ảnh đánh dấu D, nhưng theo kiến thức SWE201C trục x là \"Days of the sprint\" (A) — cần verify.",
+      "explanation": "**D.** The sprint burndown's x-axis is the days of the sprint (the image marks D, but the axis is time).",
       "ocrFixed": false,
       "image": "images/re/034.webp",
-      "notes": "Ảnh đánh dấu D nhưng kiến thức SWE201C: trục x = Days of the sprint (A) — cần verify."
+      "notes": "The image marks D; SWE201C says the x-axis is \"Days of the sprint\" (A). Verify before the exam."
     },
     {
       "id": "q35",
@@ -1004,10 +1004,10 @@
         }
       ],
       "correctAnswer": "ACD",
-      "explanation": "Daily stand-up: lập kế hoạch ngày (A), cộng tác (C), kiểm tra trạng thái (D) — không phải \"bỏ qua trở ngại\".",
+      "explanation": "**A, C and D.** A daily stand-up plans the day, coordinates collaboration and checks status; it is not a detailed design meeting.",
       "ocrFixed": false,
       "image": "images/re/035.webp",
-      "notes": "Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, C, D. Daily stand-up: A (kế hoạch ngày), C (cộng tác), D (status check).",
+      "notes": "Multiple answers — the image marks A, C and D.",
       "correctAnswers": [
         "A",
         "C",
@@ -1037,10 +1037,10 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Sprint Planning xác định capacity của team là hoạt động chính.",
+      "explanation": "**A. Capacity determination** — Sprint Planning's key activity is to determine the team's capacity and select how much backlog can realistically be done.",
       "ocrFixed": false,
       "image": "images/re/036.webp",
-      "notes": "Câu hỏi chọn nhiều đáp án."
+      "notes": "Multiple answers question — the image marks A."
     },
     {
       "id": "q37",
@@ -1061,7 +1061,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Chỉ trao đổi qua tham số/message → loose data coupling.",
+      "explanation": "**B. Loose data coupling** — components exchange only parameters or messages, not shared internals.",
       "ocrFixed": false,
       "image": "images/re/037.webp",
       "notes": ""
@@ -1089,7 +1089,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Whole Team: đủ kỹ năng cần thiết trong team + cùng cam kết (A, B) — không bắt buộc ngồi cùng phòng.",
+      "explanation": "**B.** \"Whole Team\" means all the skills necessary to deliver the product are present on the team (cross-functional team), not that one person owns every role.",
       "ocrFixed": false,
       "image": "images/re/038.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -1117,7 +1117,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Pair Programming: 2 lập trình viên, 1 máy.",
+      "explanation": "**A. Pair Programming** — the XP practice that prescribes two programmers at one machine writing the code together.",
       "ocrFixed": false,
       "image": "images/re/039.webp",
       "notes": ""
@@ -1145,7 +1145,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "4 loại cohesion yếu: coincidental, temporal, procedural, logical.",
+      "explanation": "**B.** Weak cohesion types, from worst to better: coincidental, temporal, procedural and logical association (communication, functional and sequential are stronger).",
       "ocrFixed": false,
       "image": "images/re/040.webp",
       "notes": ""
@@ -1173,7 +1173,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Planning Poker: mỗi người ước lượng riêng rồi thảo luận đến đồng thuận.",
+      "explanation": "**A. Planning Poker** — team members estimate individually, then discuss the differences until they reach consensus.",
       "ocrFixed": false,
       "image": "images/re/041.webp",
       "notes": ""
@@ -1201,10 +1201,10 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Scrum không có vai trò Project Manager (chỉ PO, SM, team).",
+      "explanation": "**A. Project manager** is not a Scrum role — accountability sits with the Product Owner, Scrum Master and Developers.",
       "ocrFixed": false,
       "image": "images/re/042.webp",
-      "notes": "Câu hỏi chọn nhiều đáp án."
+      "notes": "Multiple answers question — the image marks A."
     },
     {
       "id": "q43",
@@ -1229,7 +1229,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Nhiều dự án tiến hóa → giải pháp tốt dần lên khi \"learn as we go\".",
+      "explanation": "**B.** Scrum plans to \"learn as we go\" because requirements and solutions are evolutionary: the plan is refined as the team discovers more.",
       "ocrFixed": false,
       "image": "images/re/043.webp",
       "notes": ""
@@ -1257,7 +1257,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "3 loại tight coupling: content, common, external.",
+      "explanation": "**B.** The three tight coupling types are content, common and external coupling.",
       "ocrFixed": false,
       "image": "images/re/044.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -1285,7 +1285,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "Acceptance test xác nhận (validate) yêu cầu người dùng.",
+      "explanation": "**A.** Acceptance tests validate that the delivered behaviour matches the user's requirements (validation, not just verification).",
       "ocrFixed": false,
       "image": "images/re/045.webp",
       "notes": ""
@@ -1313,7 +1313,7 @@
         }
       ],
       "correctAnswer": "A",
-      "explanation": "INVEST: Valuable là tiêu chí bắt buộc của user story tốt.",
+      "explanation": "**A. Valuable** — the V in INVEST: the story must deliver clear value to a user or customer.",
       "ocrFixed": false,
       "image": "images/re/046.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
@@ -1341,7 +1341,7 @@
         }
       ],
       "correctAnswer": "C",
-      "explanation": "Low coupling giúp thay đổi không lan qua ranh giới module.",
+      "explanation": "**C.** Low coupling means a change does not cross module boundaries, so it stays local.",
       "ocrFixed": false,
       "image": "images/re/047.webp",
       "notes": ""
@@ -1365,7 +1365,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "WRSPM = World, Requirement, Specification, Program, Machine.",
+      "explanation": "**B.** WRSPM = World, Requirement, Specification, Program and Machine.",
       "ocrFixed": false,
       "image": "images/re/048.webp",
       "notes": ""
@@ -1393,10 +1393,10 @@
         }
       ],
       "correctAnswer": "AB",
-      "explanation": "Viewpoint thường dùng: functional và development (kèm concurrency, physical, scenario).",
+      "explanation": "**A and B.** The functional viewpoint describes what the system does for its users; the development viewpoint describes how it is organised into modules and layers (concurrency and deployment are further viewpoints).",
       "ocrFixed": false,
       "image": "images/re/049.webp",
-      "notes": "Câu hỏi chọn nhiều đáp án. Ảnh đánh dấu A, B.",
+      "notes": "Multiple answers — the image marks A and B.",
       "correctAnswers": [
         "A",
         "B"
@@ -1425,7 +1425,7 @@
         }
       ],
       "correctAnswer": "B",
-      "explanation": "Giao tiếp hiệu quả giúp giải quyết vấn đề nhanh — giá trị cốt lõi của XP.",
+      "explanation": "**B.** In XP, effective communication (face-to-face, pair programming, whole team) resolves issues quickly.",
       "ocrFixed": false,
       "image": "images/re/050.webp",
       "notes": "Câu hỏi chọn nhiều đáp án."
