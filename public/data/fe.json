@@ -1,0 +1,1393 @@
+{
+  "slug": "fe",
+  "group": "FE",
+  "title": "SP26 — FE",
+  "subtitle": "Final Exam · 50 câu trắc nghiệm",
+  "examTitle": "SWE201c - SP26 - FE",
+  "examType": "FE",
+  "source": "OCR from images",
+  "processedAt": "2026-12-05T05:24:23.741Z",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "content": "Which principle emphasizes increasing feedback loops to enhance product development?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Defer Commitment"
+        },
+        {
+          "label": "B",
+          "text": "Amplify Learning"
+        },
+        {
+          "label": "C",
+          "text": "Eliminate Waste"
+        },
+        {
+          "label": "D",
+          "text": "Build Quality In"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lean \"Amplify Learning\": tăng vòng phản hồi để học nhanh hơn, giảm lặp lại sai lầm.",
+      "ocrFixed": false,
+      "image": "images/fe/001.webp",
+      "notes": ""
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "content": "Which is not a core property of Kanban?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daily stand-up"
+        },
+        {
+          "label": "B",
+          "text": "Limit work-in-progress"
+        },
+        {
+          "label": "C",
+          "text": "Measure & Manage Flow"
+        },
+        {
+          "label": "D",
+          "text": "Make Process Policies Explicit"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daily stand-up là nghi thức Scrum/XP, không phải thuộc tính lõi của Kanban.",
+      "ocrFixed": false,
+      "image": "images/fe/002.webp",
+      "notes": ""
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "content": "In your current project, you have access to some intern development resources, which are not currently operating at full capacity. You also know that the testing timeline will be truncated, due to delays in critical-path module development. Which strategy should you employ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allow the testing team to work without (or with quick-to-develop) drivers and stubs, and utilize the intern resources to aid testing once all critical-path development is complete"
+        },
+        {
+          "label": "B",
+          "text": "Utilize the intern resources to design and develop drivers and stubs, while work continues on critical-path module development"
+        },
+        {
+          "label": "C",
+          "text": "Allow the testing team to work without (or with quick-to-develop) drivers and stubs, while using intern resources to aid critical-path development"
+        },
+        {
+          "label": "D",
+          "text": "Make no changes to the current project testing or development allocations, utilizing intern resources to create documentation."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dùng nguồn intern để viết driver/stub → test sớm, không chờ module critical-path xong.",
+      "ocrFixed": false,
+      "image": "images/fe/003.webp",
+      "notes": ""
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "content": "In the Unified Process, what does the milestone of \"Lifecycle Architecture\" mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Agreement among stakeholders about the objectives of the project and to proceed with the project"
+        },
+        {
+          "label": "B",
+          "text": "Agreement among the stakeholders about the technical approach"
+        },
+        {
+          "label": "C",
+          "text": "Agreement among the stakeholders about the deployment of the system to actual users."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lifecycle Architecture = các bên đồng thuận về hướng kỹ thuật (technical approach) của kiến trúc.",
+      "ocrFixed": false,
+      "image": "images/fe/004.webp",
+      "notes": ""
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "content": "Which of the following is NOT an aspect of software design?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Modularity"
+        },
+        {
+          "label": "B",
+          "text": "Polymorphism"
+        },
+        {
+          "label": "C",
+          "text": "Coupling"
+        },
+        {
+          "label": "D",
+          "text": "Cohesion"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Polymorphism là nguyên lý OO, không phải \"aspect of design\" (modularity, coupling, cohesion).",
+      "ocrFixed": false,
+      "image": "images/fe/005.webp",
+      "notes": ""
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "content": "Which aspect of Stage-Gate ensures quality?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Skip reviews"
+        },
+        {
+          "label": "B",
+          "text": "Go/no-go at transitions"
+        },
+        {
+          "label": "C",
+          "text": "Ignore risks"
+        },
+        {
+          "label": "D",
+          "text": "No testing"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Stage-Gate đảm bảo chất lượng nhờ cổng go/no-go giữa các giai đoạn.",
+      "ocrFixed": false,
+      "image": "images/fe/006.webp",
+      "notes": ""
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "content": "Trade-off of Incremental vs Waterfall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Slower feedback but easier mgmt"
+        },
+        {
+          "label": "B",
+          "text": "Faster feedback but higher integration complexity"
+        },
+        {
+          "label": "C",
+          "text": "Less flexible but adaptive"
+        },
+        {
+          "label": "D",
+          "text": "Risk mgmt but costly"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Incremental cho feedback nhanh hơn nhưng tích hợp phức tạp hơn Waterfall.",
+      "ocrFixed": false,
+      "image": "images/fe/007.webp",
+      "notes": ""
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "content": "Which of the following is NOT one of the seven principles of Lean software development?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eliminate Waste."
+        },
+        {
+          "label": "B",
+          "text": "Amplify Learning."
+        },
+        {
+          "label": "C",
+          "text": "Maximize Documentation"
+        },
+        {
+          "label": "D",
+          "text": "Build Quality In."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "7 nguyên lý Lean không có \"Maximize Documentation\" (phải là minimize/tài liệu vừa đủ).",
+      "ocrFixed": false,
+      "image": "images/fe/008.webp",
+      "notes": ""
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "content": "Which of the following is most preferred?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allowing one module to affect the program flow of another via the use of a flag (control coupling)"
+        },
+        {
+          "label": "B",
+          "text": "Having more than one module rely on the same version of the RSS standard (external coupling)"
+        },
+        {
+          "label": "C",
+          "text": "Allowing one module to affect the program flow of another via the use of a state message (message coupling)"
+        },
+        {
+          "label": "D",
+          "text": "Having two modules rely on the same global information structure (common coupling)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Message coupling là dạng lỏng nhất trong 4 lựa chọn → được ưu tiên nhất.",
+      "ocrFixed": false,
+      "image": "images/fe/009.webp",
+      "notes": ""
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "content": "Which of the following are necessary before proper testing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "inputs which cause issues"
+        },
+        {
+          "label": "B",
+          "text": "inputs, expected output, and an oracle"
+        },
+        {
+          "label": "C",
+          "text": "inputs, expected output, an oracle, and the actual output"
+        },
+        {
+          "label": "D",
+          "text": "inputs and expected output"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Test hợp lệ cần input + expected output + oracle (tiêu chí đúng/sai).",
+      "ocrFixed": false,
+      "image": "images/fe/010.webp",
+      "notes": ""
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "content": "Which of the following is most preferred?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allowing one module to affect the program flow of another via the use of a flag (control coupling)"
+        },
+        {
+          "label": "B",
+          "text": "Having more than one module rely on the same version of the RSS standard (external coupling)"
+        },
+        {
+          "label": "C",
+          "text": "Allowing one module to affect the program flow of another via the use of a state message (message coupling)"
+        },
+        {
+          "label": "D",
+          "text": "Having two modules rely on the same global information structure (common coupling)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Cùng lý do câu 9: chỉ trao đổi qua message → coupling lỏng nhất.",
+      "ocrFixed": false,
+      "image": "images/fe/011.webp",
+      "notes": ""
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "content": "Which of the following is a mistake in code which has not yet been activated?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fault"
+        },
+        {
+          "label": "B",
+          "text": "Effective error"
+        },
+        {
+          "label": "C",
+          "text": "Latent error"
+        },
+        {
+          "label": "D",
+          "text": "Failure"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Fault = lỗi nằm trong code nhưng chưa được kích hoạt (chưa thành failure).",
+      "ocrFixed": true,
+      "image": "images/fe/012.webp",
+      "notes": ""
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "content": "It is possible for errors to remain undiscovered as long as the erroneous is never used",
+      "options": [
+        {
+          "label": "A",
+          "text": "component"
+        },
+        {
+          "label": "B",
+          "text": "test data"
+        },
+        {
+          "label": "C",
+          "text": "test case"
+        },
+        {
+          "label": "D",
+          "text": "output"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Lỗi có thể không bị phát hiện nếu component lỗi không bao giờ được dùng.",
+      "ocrFixed": true,
+      "image": "images/fe/013.webp",
+      "notes": ""
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "content": "Which of the following is NOT the benefits of the Unified Process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Supports quality and reuse by emphasizing on architecture"
+        },
+        {
+          "label": "B",
+          "text": "Supports / encourages risk identification and mitigation"
+        },
+        {
+          "label": "C",
+          "text": "Easy to understand and implement"
+        },
+        {
+          "label": "D",
+          "text": "Flexible for handling change."
+        },
+        {
+          "label": "E",
+          "text": "Supports to incorporate other models in the process for e.g you can use Agile in construction phase."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "\"Easy to understand and implement\" là nhược điểm của UP (nặng, nhiều artifact), không phải lợi ích.",
+      "ocrFixed": false,
+      "image": "images/fe/014.webp",
+      "notes": ""
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "content": "A team divided the application they were building into 4 parts and planning to build one part at a time. To build each part, they are planning to go through the steps of requirements, design, implementation, test, and deployment. Also, they are planning to complete each part fully with high fidelity. By fidelity we mean the completeness of the features implemented in each part. Based on this information, what type of model do you suggest they use for their software development process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iterative and Incremental"
+        },
+        {
+          "label": "B",
+          "text": "Incremental"
+        },
+        {
+          "label": "C",
+          "text": "Iterative"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Chia 4 phần, làm xong từng phần với độ trung thực cao → Incremental (không lặp lại toàn bộ).",
+      "ocrFixed": true,
+      "image": "images/fe/015.webp",
+      "notes": ""
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "content": "What is the primary purpose of an attack tree?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To list all possible software bugs."
+        },
+        {
+          "label": "B",
+          "text": "To organize attacks on a resource across various threats."
+        },
+        {
+          "label": "C",
+          "text": "To create a marketing strategy for security software."
+        },
+        {
+          "label": "D",
+          "text": "To document user feedback on security measures."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Attack tree tổ chức các tấn công lên một tài sản theo nhóm mối đe dọa.",
+      "ocrFixed": false,
+      "image": "images/fe/016.webp",
+      "notes": ""
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "content": "Which elements are described in design pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Problem description"
+        },
+        {
+          "label": "B",
+          "text": "Solution description"
+        },
+        {
+          "label": "C",
+          "text": "Consequences"
+        },
+        {
+          "label": "D",
+          "text": "All of the others"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Design pattern mô tả đủ: problem, solution và consequences.",
+      "ocrFixed": false,
+      "image": "images/fe/017.webp",
+      "notes": ""
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "content": "Which Scrum event inspects increment and adapts backlog?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sprint Planning"
+        },
+        {
+          "label": "B",
+          "text": "Daily Scrum"
+        },
+        {
+          "label": "C",
+          "text": "Sprint Review"
+        },
+        {
+          "label": "D",
+          "text": "Retrospective"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sprint Review kiểm tra increment và điều chỉnh Product Backlog cho sprint sau.",
+      "ocrFixed": false,
+      "image": "images/fe/018.webp",
+      "notes": ""
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "content": "What does instability measure in the context of coupling?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of classes in a system."
+        },
+        {
+          "label": "B",
+          "text": "How external change affects a class."
+        },
+        {
+          "label": "C",
+          "text": "The speed of the program execution."
+        },
+        {
+          "label": "D",
+          "text": "The amount of data stored in a class."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Instability đo mức ảnh hưởng của thay đổi bên ngoài lên class/module.",
+      "ocrFixed": false,
+      "image": "images/fe/019.webp",
+      "notes": ""
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "content": "Select the true statement:",
+      "options": [
+        {
+          "label": "A",
+          "text": "The goal of test selection is to find the maximum number of tests that can be successfully run."
+        },
+        {
+          "label": "B",
+          "text": "Randomly testing is the poorest form of testing."
+        },
+        {
+          "label": "C",
+          "text": "The developer of the code is the best person to test that code."
+        },
+        {
+          "label": "D",
+          "text": "Manually created tests can use randomly selected inputs to maximize defect finding."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Test viết tay có thể dùng input chọn ngẫu nhiên để tăng khả năng phát hiện defect.",
+      "ocrFixed": false,
+      "image": "images/fe/020.webp",
+      "notes": ""
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "content": "Which of the following statements about coupling are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coupling measures the strength of connections between components."
+        },
+        {
+          "label": "B",
+          "text": "Loose coupling makes it unlikely that changes will be propagated across components."
+        },
+        {
+          "label": "C",
+          "text": "Shared variables and control information leads to tight coupling."
+        },
+        {
+          "label": "D",
+          "text": "Loose coupling is partly achieved through message passing."
+        },
+        {
+          "label": "E",
+          "text": "All of the answers"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": "Cả 4 phát biểu về coupling đều đúng → \"All of the answers\".",
+      "ocrFixed": true,
+      "image": "images/fe/021.webp",
+      "notes": ""
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "content": "Module A and B both rely on the same composite data structure. This is an example of what type of coupling?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Medium control coupling"
+        },
+        {
+          "label": "B",
+          "text": "Medium data structure coupling"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Hai module dùng chung composite data structure → medium data structure coupling.",
+      "ocrFixed": false,
+      "image": "images/fe/022.webp",
+      "notes": ""
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "content": "Which of the following statements about coupling are true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coupling measures the strength of connections between components."
+        },
+        {
+          "label": "B",
+          "text": "Loose coupling makes it unlikely that changes will be propagated across components."
+        },
+        {
+          "label": "C",
+          "text": "Shared variables and control information leads to tight coupling."
+        },
+        {
+          "label": "D",
+          "text": "Loose coupling is partly achieved through message passing."
+        },
+        {
+          "label": "E",
+          "text": "All of the answers"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": "Bản lặp nội dung câu 21 → tất cả đều đúng.",
+      "ocrFixed": true,
+      "image": "images/fe/023.webp",
+      "notes": ""
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "content": "What is wrong with following user story? \"I want the software to be easy to use.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "No valid user is identified."
+        },
+        {
+          "label": "B",
+          "text": "It is not testable"
+        },
+        {
+          "label": "C",
+          "text": "It does not specify the user this story is written for."
+        },
+        {
+          "label": "D",
+          "text": "The story is not valuable."
+        },
+        {
+          "label": "E",
+          "text": "The story is very big."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "\"Easy to use\" không đo/kiểm chứng được → user story không testable (ảnh đánh dấu B; câu ghi \"Choose 2 answers\").",
+      "ocrFixed": true,
+      "image": "images/fe/024.webp",
+      "notes": "Câu ghi \"Choose 2 answers\" nhưng ảnh chỉ đánh dấu 1 đáp án (B)."
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "content": "Select the characteristics and pros of the Sashimi Model in software development.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allows overlapping phases"
+        },
+        {
+          "label": "B",
+          "text": "Ensures strict phase completion"
+        },
+        {
+          "label": "C",
+          "text": "Reduces testing time"
+        },
+        {
+          "label": "D",
+          "text": "Focuses on continuous feedback"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sashimi cho phép các pha chồng lấn → rút ngắn thời gian phát triển.",
+      "ocrFixed": false,
+      "image": "images/fe/025.webp",
+      "notes": ""
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "content": "Which of the four aspects of modularity is defined as: How well modules work together.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coupling"
+        },
+        {
+          "label": "B",
+          "text": "Cohesion"
+        },
+        {
+          "label": "C",
+          "text": "Data Encapsulation"
+        },
+        {
+          "label": "D",
+          "text": "Information Hiding"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Coupling = mức độ các module phối hợp/kết nối với nhau.",
+      "ocrFixed": false,
+      "image": "images/fe/026.webp",
+      "notes": ""
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "content": "What is the Agile Manifesto?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A document that describes how to implement agile"
+        },
+        {
+          "label": "B",
+          "text": "A document developed during agile planning"
+        },
+        {
+          "label": "C",
+          "text": "A document developed for the customer"
+        },
+        {
+          "label": "D",
+          "text": "A document that describes four highly valued concepts in agile"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Agile Manifesto nêu 4 giá trị cốt lõi (không phải tài liệu hướng dẫn triển khai).",
+      "ocrFixed": false,
+      "image": "images/fe/027.webp",
+      "notes": ""
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "content": "Model selection is basedon",
+      "options": [
+        {
+          "label": "A",
+          "text": "Requirements"
+        },
+        {
+          "label": "B",
+          "text": "Development team & users"
+        },
+        {
+          "label": "C",
+          "text": "Project type & associated risk"
+        },
+        {
+          "label": "D",
+          "text": "All of the answers"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Chọn model dựa trên yêu cầu, team/users và loại dự án + rủi ro → tất cả.",
+      "ocrFixed": false,
+      "image": "images/fe/028.webp",
+      "notes": ""
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "content": "The difference between subsystems and modules are:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Subsystems can independently comprise the business logic by itself while modules can't."
+        },
+        {
+          "label": "B",
+          "text": "Subsystems can communicate with other subsystems while modules cannot communicate with other modules."
+        },
+        {
+          "label": "C",
+          "text": "All of the answers."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Subsystem tự chứa business logic; module thì không.",
+      "ocrFixed": false,
+      "image": "images/fe/029.webp",
+      "notes": ""
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "content": "What is a key reason for minimizing distractions while programming?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It allows for more breaks."
+        },
+        {
+          "label": "B",
+          "text": "It helps maintain mental models"
+        },
+        {
+          "label": "C",
+          "text": "It increases the number of lines of code written."
+        },
+        {
+          "label": "D",
+          "text": "It reduces the need for documentation."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Giảm xao nhãng giúp giữ mental model khi viết code.",
+      "ocrFixed": true,
+      "image": "images/fe/030.webp",
+      "notes": ""
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "content": "Which Agile deployment practice delivers frequently to production?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Continuous Delivery"
+        },
+        {
+          "label": "B",
+          "text": "Manual Cutover"
+        },
+        {
+          "label": "C",
+          "text": "Parallel"
+        },
+        {
+          "label": "D",
+          "text": "Big Bang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Continuous Delivery = deploy thường xuyên lên production.",
+      "ocrFixed": false,
+      "image": "images/fe/031.webp",
+      "notes": ""
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "content": "Parts of modules are together in the same file. This is an example of what type of cohesion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Procedural cohesion"
+        },
+        {
+          "label": "B",
+          "text": "Logical association cohesion"
+        },
+        {
+          "label": "C",
+          "text": "Temporal cohesion"
+        },
+        {
+          "label": "D",
+          "text": "Coincidental cohesion"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Các phần không liên quan bị đặt cùng file → coincidental cohesion (lỏng nhất).",
+      "ocrFixed": false,
+      "image": "images/fe/032.webp",
+      "notes": ""
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "content": "The loosest type of coupling; components only communicate through parameters or message passing. This is an example of what type of coupling?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Loose no coupling"
+        },
+        {
+          "label": "B",
+          "text": "Loose data coupling"
+        },
+        {
+          "label": "C",
+          "text": "Loose message coupling"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Chỉ trao đổi qua message → loose message coupling.",
+      "ocrFixed": false,
+      "image": "images/fe/033.webp",
+      "notes": ""
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "content": "One challenge of adopting Agile compared to a predictive model is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rigid early-phase requirements"
+        },
+        {
+          "label": "B",
+          "text": "Higher up-front documentation"
+        },
+        {
+          "label": "C",
+          "text": "Difficulty in stakeholder collaboration"
+        },
+        {
+          "label": "D",
+          "text": "Delayed customer feedback"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khó phối hợp stakeholder là thách thức khi chuyển từ predictive sang Agile.",
+      "ocrFixed": false,
+      "image": "images/fe/034.webp",
+      "notes": ""
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "content": "WRSPM stands for",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wide, Requirement, Software, Planning and Model."
+        },
+        {
+          "label": "B",
+          "text": "World, Requirement, Specification, Program and Machine."
+        },
+        {
+          "label": "C",
+          "text": "None of the others"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "WRSPM = World, Requirement, Specification, Program, Machine.",
+      "ocrFixed": false,
+      "image": "images/fe/035.webp",
+      "notes": ""
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "content": "What is usually plotted on the x-axis of the Sprint Burndown Chart?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Days of the sprint"
+        },
+        {
+          "label": "B",
+          "text": "Tasks"
+        },
+        {
+          "label": "C",
+          "text": "Hours"
+        },
+        {
+          "label": "D",
+          "text": "Team member names"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Trục x của Sprint Burndown Chart là các ngày trong sprint.",
+      "ocrFixed": false,
+      "image": "images/fe/036.webp",
+      "notes": ""
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "content": "Modules only share parameters. This is an example of what type of coupling?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Loose data coupling"
+        },
+        {
+          "label": "B",
+          "text": "Loose no coupling"
+        },
+        {
+          "label": "C",
+          "text": "Loose message coupling"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Chỉ truyền tham số → loose data coupling.",
+      "ocrFixed": false,
+      "image": "images/fe/037.webp",
+      "notes": ""
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "content": "Which one of the following statements/situations/conversations align with an agile mindset?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A manager providing a status update to a customer says: “We are done with requirements and design so we are 50% done."
+        },
+        {
+          "label": "B",
+          "text": "Manager: “The customer is suggesting another change in feature X which is complete as per specification. They agree that it was built as we agreed upon but it lacks some functionality and will result in user frustration. Should we implement the change or not?” Developer: “Yes, if it does not fulfill user needs, we should make the change.\""
+        },
+        {
+          "label": "C",
+          "text": "A software vendor says to a client: \"We must define exactly what the user needs and put that in agreement.\""
+        },
+        {
+          "label": "D",
+          "text": "A manager e-mails her team: “Meeting face to face just for a 15 minute discussion is inefficient, let us all just dial-in from our desk."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Agile đón nhận thay đổi khi thay đổi đem lại giá trị cho người dùng.",
+      "ocrFixed": false,
+      "image": "images/fe/038.webp",
+      "notes": ""
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "content": "What is a Sprint Burndown Chart?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A sprint plan which is burned to celebrate successful completion of sprint."
+        },
+        {
+          "label": "B",
+          "text": "A chart showing the trend of work remaining across time in a sprint"
+        },
+        {
+          "label": "C",
+          "text": "A chart showing the trend of work accomplished across time in a sprint"
+        },
+        {
+          "label": "D",
+          "text": "A graph to measure human burnout effect due to fast pace of sprint"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Burndown chart thể hiện xu hướng công việc còn lại theo thời gian.",
+      "ocrFixed": false,
+      "image": "images/fe/039.webp",
+      "notes": "Tách lại lựa chọn D bị OCR gộp vào C."
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "content": "In Scrum, how is Product Backlog Arranged?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Into categories, P1, P2, P3 etc"
+        },
+        {
+          "label": "B",
+          "text": "Large items at the top, small items at the bottom"
+        },
+        {
+          "label": "C",
+          "text": "Most important items at the top, least important items at the bottom"
+        },
+        {
+          "label": "D",
+          "text": "Items are randomly arranged"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Product Backlog sắp theo độ ưu tiên: quan trọng trên, ít quan trọng dưới.",
+      "ocrFixed": true,
+      "image": "images/fe/040.webp",
+      "notes": ""
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "content": "Which of the following best describes a key characteristic of Agile projects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Long planning phases with minimal feedback."
+        },
+        {
+          "label": "B",
+          "text": "Collaboration among team members throughout the project."
+        },
+        {
+          "label": "C",
+          "text": "Strict handoffs between different teams."
+        },
+        {
+          "label": "D",
+          "text": "A focus on detailed documentation before implementation."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Agile nhấn mạnh cộng tác liên tục giữa các thành viên trong suốt dự án.",
+      "ocrFixed": false,
+      "image": "images/fe/041.webp",
+      "notes": ""
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "content": "The key components of acceptance tests do not include:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Demonstration steps"
+        },
+        {
+          "label": "B",
+          "text": "Error conditions"
+        },
+        {
+          "label": "C",
+          "text": "System-centric language"
+        },
+        {
+          "label": "D",
+          "text": "Clear criteria"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Acceptance test dùng ngôn ngữ nghiệp vụ (customer-centric), không dùng system-centric.",
+      "ocrFixed": false,
+      "image": "images/fe/042.webp",
+      "notes": ""
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "content": "An XP team is getting feedback more frequently than they can handle. What should they do?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Slow down the frequency of feedback."
+        },
+        {
+          "label": "B",
+          "text": "Further increase the frequency and quantity of feedback"
+        },
+        {
+          "label": "C",
+          "text": "Ignore the extra feedback."
+        },
+        {
+          "label": "D",
+          "text": "Work extra hours each day to address all of the feedback."
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "XP: feedback nhiều là tín hiệu tốt → tăng tiếp tần số/lượng feedback và giảm WIP để xử lý.",
+      "ocrFixed": false,
+      "image": "images/fe/043.webp",
+      "notes": "Đáp án theo ảnh là B (tăng feedback); thực hành XP cũng yêu cầu giảm WIP để xử lý feedback."
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "content": "In Agile, what is the main purpose of task breakdown during Sprint Planning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To prioritize features"
+        },
+        {
+          "label": "B",
+          "text": "To allocate tasks among managers"
+        },
+        {
+          "label": "C",
+          "text": "To identify and estimate specific work needed to complete backlog items"
+        },
+        {
+          "label": "D",
+          "text": "To predict the product release date"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Task breakdown để xác định và ước lượng công việc cụ thể cho từng backlog item.",
+      "ocrFixed": false,
+      "image": "images/fe/044.webp",
+      "notes": ""
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "content": "In Scrum, when is the sprint backlog created?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the beginning of the project"
+        },
+        {
+          "label": "B",
+          "text": "During the sprint planning meeting"
+        },
+        {
+          "label": "C",
+          "text": "During the backlog refinement meeting"
+        },
+        {
+          "label": "D",
+          "text": "Whenever needed"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sprint Backlog được tạo trong Sprint Planning.",
+      "ocrFixed": false,
+      "image": "images/fe/045.webp",
+      "notes": ""
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "content": "The Scrum approach to documentation is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Do no documentation because it is a waste of time"
+        },
+        {
+          "label": "B",
+          "text": "Do the necessary documentation to support the development and use of the product"
+        },
+        {
+          "label": "C",
+          "text": "Do sufficient documentation to prove you have done a good job"
+        },
+        {
+          "label": "D",
+          "text": "Do more documentation than usual, because Agile is risky"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Scrum làm tài liệu vừa đủ để phát triển và sử dụng sản phẩm.",
+      "ocrFixed": false,
+      "image": "images/fe/046.webp",
+      "notes": ""
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "content": "What are the three Cs of user stories in the Agile approach?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Card, Conversation, Confirmation."
+        },
+        {
+          "label": "B",
+          "text": "Concept, Creation, Completion."
+        },
+        {
+          "label": "C",
+          "text": "Client, Communication, Criteria."
+        },
+        {
+          "label": "D",
+          "text": "Card, Criteria, Completion."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "3C của user story: Card, Conversation, Confirmation.",
+      "ocrFixed": false,
+      "image": "images/fe/047.webp",
+      "notes": ""
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "content": "Which of the following align with this principle: \" Working software is the primary measure of progress.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "If a team has delivered 5 features out of 10 features (or stories), team has made progress (they are more than 0% done)"
+        },
+        {
+          "label": "B",
+          "text": "If a team has written the requirements and done the design for 5 out of 10 stories, then the team has made some progress (they are more than 0% done)"
+        },
+        {
+          "label": "C",
+          "text": "On a 10 month project, the team has been working for 5 months. Thus, the project is 50% complete."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "\"Working software\" là thước đo tiến độ → chỉ tính phần đã deliver, không tính tài liệu/thiết kế.",
+      "ocrFixed": false,
+      "image": "images/fe/048.webp",
+      "notes": ""
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "content": "What does a Burndown Chart typically show during a Sprint?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The cumulative work completed over time"
+        },
+        {
+          "label": "B",
+          "text": "The list of new features proposed"
+        },
+        {
+          "label": "C",
+          "text": "The remaining work versus time"
+        },
+        {
+          "label": "D",
+          "text": "The number of unresolved bugs"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Burndown chart = công việc còn lại so với thời gian.",
+      "ocrFixed": false,
+      "image": "images/fe/049.webp",
+      "notes": ""
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "content": "What is a key purpose of conducting a Sprint Retrospective in Scrum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To reflect on the sprint and identify improvements."
+        },
+        {
+          "label": "B",
+          "text": "To plan the next sprint."
+        },
+        {
+          "label": "C",
+          "text": "To discuss feedback from the product owner."
+        },
+        {
+          "label": "D",
+          "text": "To increase stakeholder engagement."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ảnh đánh dấu C, nhưng theo Scrum mục đích chính của Retrospective là A (inspect & adapt) — cần verify.",
+      "ocrFixed": false,
+      "image": "images/fe/050.webp",
+      "notes": "Đáp án trong ảnh là C; theo chuẩn Scrum mục đích chính là A — cần verify."
+    }
+  ]
+}

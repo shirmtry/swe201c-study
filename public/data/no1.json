@@ -1,0 +1,76 @@
+{
+  "slug": "no1",
+  "group": "PE",
+  "title": "SP26 — NO1 PE",
+  "subtitle": "Practical Exam · Convenient Store (CSCMS)",
+  "examTitle": "swe201c-sp26-no1-pe",
+  "examType": "PE",
+  "source": "AI solved",
+  "processedAt": "2026-12-05T05:24:23.747Z",
+  "totalQuestions": 6,
+  "totalPoints": 10,
+  "caseStudy": "QuickMart Vietnam (QMV) is a fast-growing retail company operating a chain of over 200 convenient stores across major cities in Vietnam. To stay competitive and streamline multi-store operations, QMV's board of directors (BOD) has decided to build a centralized Convenient Store Chain Management System (CSCMS) to replace its fragmented, store-level spreadsheets and manual processes with a unified digital platform.\n\nThe CSCMS connects cashiers, store managers, warehouse staff, delivery drivers, and headquarters (HQ) administrators through a single platform. When a customer checks out, the cashier scans products at the point-of-sale (POS) terminal; the system records the transaction, applies any active promotions or loyalty discounts, and issues a printed or digital receipt. Inventory levels at the store are decremented in real time, and when any product falls below its reorder threshold, an automatic replenishment request is sent to the nearest warehouse. Warehouse staff receive pick-and-pack orders on their handheld devices, update dispatch status after delivery, and the system reconciles stock across all locations automatically. Store managers can set shift schedules, log daily cash reconciliation, and track individual staff performance through a dashboard; any cash discrepancy triggers an alert to both the store manager and the HQ finance team. HQ administrators monitor chain-wide sales, margin, and inventory KPIs on a real-time analytics dashboard, configure product catalogues and pricing rules centrally, and push promotional campaigns to selected stores or all locations simultaneously. Suppliers are onboarded into the system and can submit electronic delivery notes that are matched against purchase orders, with discrepancies flagged for review before goods are accepted into stock.\n\nOn the security front, all users authenticate via role-based credentials with multi-factor authentication (MFA) enforced for manager and HQ accounts; all data in transit is encrypted with TLS 1.3 and data at rest is encrypted using AES-256; and the system maintains a tamper-evident audit log of every transaction, stock adjustment, and configuration change for at least three years to satisfy regulatory requirements. For scalability, the platform must support at least 200 concurrent store POS sessions without performance degradation; the backend must scale horizontally through container orchestration so that adding new stores requires no manual infrastructure changes; and all inter-service APIs must be stateless and versioned to allow independent deployment of individual modules as the store network grows. Every POS interaction must respond within 1 second under peak load to avoid checkout queues; the web dashboard must load within 2 seconds; and the system must maintain 99.9% uptime with automated failover so that a regional server outage does not halt store operations.\n\nThe CSCMS replaces several disconnected legacy tools; each store currently operates independently, so integration requirements are expected to emerge and change incrementally as stores are onboarded one by one. QMV's IT department will lead development with a cross-functional team of 4–5 developers, a business analyst, and store-operations representatives who will continuously provide feedback. Leadership expects the first stores to go live within 2 months and the full chain to be covered within 12 months, with new features delivered and deployed continuously throughout.",
+  "caseStudyImages": [
+    "images/no1/001.webp",
+    "images/no1/002.webp",
+    "images/no1/003.webp"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "points": 2,
+      "content": "Team rất có kinh nghiệm; manager đề xuất dùng **Kanban model**. Bạn đồng ý hay không? Liệt kê và giải thích principles/practices/characteristics của Kanban, rồi match từng cái với đặc điểm dự án.",
+      "answer": "**Đồng ý (Agree) — Kanban phù hợp với CSCMS.**\n- **Visualize the workflow:** board To Do → Dev → Review → Test → Deploy → Done cho từng feature và từng đợt onboarding store.\n- **Limit WIP:** 4–5 dev chia nhỏ; giới hạn 2 item/column (dev/test) để tránh onboard 200 store cùng lúc.\n- **Manage flow:** đo cycle time mỗi store go-live; deploy liên tục, không sprint cố định.\n- **Make policies explicit:** definition of done, checklist onboarding, chính sách tích hợp POS, ngưỡng escalation sự cố.\n- **Implement feedback loops:** replenishment/review meeting hằng ngày với store-ops reps; demo 2 tuần.\n- **Improve collaboratively / evolve experimentally:** dùng model board (circle/queue) cho class of service (bug POS khẩn vs feature mới).\n- **Match dự án:** requirements xuất hiện dần khi onboard từng store, deploy liên tục, team 4–5 dev + BA + store-ops → **pull system** phù hợp hơn sprint cố định.\n- **Lưu ý:** vẫn cần cadence planning/replenishment và release plan (2 tháng → 12 tháng) → có thể dùng **Kanban + Scrum (hybrid)**.",
+      "answerSource": "ai_suggested",
+      "notes": ""
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "points": 1,
+      "content": "Manager yêu cầu test từ đơn vị nhỏ nhất đến hệ thống tích hợp: unit test tập trung vào cấu trúc chương trình; mức cao hơn dựa trên functional requirements. (a) Loại/mức test nào? (0.7) (b) Ai làm ở từng mức, vì sao? (0.3)",
+      "answer": "**a. Type/level (0.7đ) — V-model, 4 levels:**\n- **Unit test** — kiểm thử đơn vị: white-box/structural (kiểm tra cấu trúc chương trình: statement/branch coverage).\n- **Integration test** — kiểm thử tích hợp: kiểm tra interface/giao tiếp giữa các module.\n- **System test** — kiểm thử hệ thống: black-box theo **functional requirements**, end-to-end.\n- **Acceptance test (UAT)** — kiểm thử chấp nhận: theo nhu cầu nghiệp vụ của khách hàng.\n\n**b. Ai làm ở mỗi mức (0.3đ):**\n- Unit → **developer** viết code (hiểu cấu trúc bên trong, cần white-box, chạy nhanh trong CI).\n- Integration → **developer + tester** (hiểu interface và môi trường build).\n- System → **tester/QA độc lập** (góc nhìn black-box, không thiên lệch theo code, dựa trên requirements).\n- Acceptance → **khách hàng/product owner + đại diện nghiệp vụ** (người xác nhận giá trị nghiệp vụ).",
+      "answerSource": "ai_suggested",
+      "notes": ""
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "points": 2,
+      "content": "Từ mô tả dự án, liệt kê: **5 functional requirements**, **3 security requirements**, **2 scalability requirements**.",
+      "answer": "**Functional (5)**\n- F1: Cashier scan sản phẩm tại POS; hệ thống ghi transaction, áp promotion/loyalty discount, in/gửi receipt.\n- F2: Inventory store giảm real-time; dưới reorder threshold → tự gửi replenishment request đến warehouse gần nhất.\n- F3: Warehouse staff nhận pick-and-pack order trên handheld, cập nhật dispatch status; hệ thống reconcile stock toàn chain.\n- F4: Store manager đặt shift schedule, log daily cash reconciliation, theo dõi staff performance; chênh lệch cash → alert store manager + HQ finance.\n- F5: HQ admin xem dashboard sales/margin/inventory KPIs real-time, cấu hình catalogue & pricing rules, push campaign; supplier submit electronic delivery note đối chiếu PO, flag discrepancy.\n\n**Security (3)**\n- S1: Role-based credentials + **MFA** bắt buộc cho manager và HQ accounts.\n- S2: Dữ liệu on transit mã hóa **TLS 1.3**, at rest **AES-256**.\n- S3: **Tamper-evident audit log** cho mọi transaction/stock adjustment/config change, lưu **≥3 năm**.\n\n**Scalability (2)**\n- SC1: Hỗ trợ **≥200 POS session đồng thời** không giảm hiệu năng.\n- SC2: Backend scale **horizontally** bằng container orchestration; mọi inter-service API **stateless + versioned** để deploy module độc lập.\n- (Performance kèm theo: POS <1s, dashboard <2s, 99.9% uptime + failover.)",
+      "answerSource": "ai_suggested",
+      "notes": ""
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "points": 1.5,
+      "content": "Viết **5 user stories** suy ra từ câu 3.",
+      "answer": "1. **As a** cashier, **I want** to scan items and apply promotions/loyalty discounts at the POS **so that** checkout completes in under 1 second and the customer gets a receipt.\n2. **As a** store manager, **I want** real-time stock levels with an automatic replenishment request below the reorder threshold **so that** fast-moving products never go out of stock.\n3. **As a** warehouse staff member, **I want** pick-and-pack orders and dispatch updates on my handheld **so that** stock is reconciled across all locations automatically.\n4. **As a** store manager, **I want** to log daily cash reconciliation and be alerted on any discrepancy **so that** the HQ finance team can act immediately.\n5. **As an** HQ administrator, **I want** a real-time KPI dashboard plus central catalogue/pricing configuration and campaign push **so that** I can manage the whole chain consistently.\n- (Phụ: **As a** supplier, **I want** to submit electronic delivery notes matched against purchase orders **so that** discrepancies are flagged before goods enter stock.)",
+      "answerSource": "ai_suggested",
+      "notes": ""
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "points": 1,
+      "content": "Liệt kê và mô tả chi tiết **2 design patterns** có thể áp dụng cho CSCMS.",
+      "answer": "**1. Observer (Publish–Subscribe)**\n- **Intent:** Subject đổi state → thông báo cho mọi Observer đã đăng ký.\n- **Áp dụng:** Subject = InventoryService/PromotionService; Observer = POS terminal, HQ dashboard, replenishment service, alert (cash discrepancy).\n- **Lợi ích:** stock xuống dưới threshold → POS + dashboard + warehouse cùng cập nhật, không coupling cứng.\n\n**2. Adapter (hoặc Facade)**\n- **Intent:** Adapter chuyển interface của legacy POS terminal/nhà cung cấp (EDI) sang interface chuẩn của CSCMS; Facade gom nhiều service sau một API đơn giản.\n- **Áp dụng:** LegacyPosAdapter, SupplierEdiAdapter (delivery note ↔ PO); Facade CheckoutFacade gói scan → promotion → inventory → receipt.\n- **Lợi ích:** onboard 200 store với nhiều loại POS khác nhau mà không sửa core; thay nhà cung cấp = thêm adapter.",
+      "answerSource": "ai_suggested",
+      "diagram": "flowchart LR\n  POS[POS terminal legacy] --> AD[PosAdapter]\n  POS2[POS terminal mới] --> AD\n  AD --> CK[CheckoutFacade]\n  CK --> INV[InventoryService]\n  INV --> OB[Observer: Dashboard/Replenishment/Alert]\n  SUP[Supplier EDI] --> AD2[SupplierEdiAdapter]\n  AD2 --> PO[PurchaseOrderService]",
+      "notes": ""
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "points": 2.5,
+      "content": "Vẽ **Story Map** cho hoạt động \"Manage Product Sales\" (format EOS: A. Activities & user tasks — B. Releases).",
+      "answer": "**A. Activities and User Tasks**\n1. Sell products at POS\n   - 1.1 Scan product & record transaction\n   - 1.2 Apply promotion & loyalty discount\n   - 1.3 Issue printed/digital receipt\n2. Control inventory\n   - 2.1 Decrement stock in real time\n   - 2.2 Trigger replenishment request\n   - 2.3 Reconcile stock across locations\n3. Manage store operations\n   - 3.1 Set shift schedules\n   - 3.2 Log daily cash reconciliation\n   - 3.3 Track staff performance\n4. Configure chain-wide sales\n   - 4.1 Monitor sales/margin/inventory KPIs\n   - 4.2 Configure catalogue & pricing rules\n   - 4.3 Push promotions to stores\n\n**B. Releases**\n- **Release 1** — 1.1.1 scan & record; 1.2.1 apply promotion/loyalty; 1.3.1 issue receipt; 2.1.1 real-time stock decrement; 2.2.1 auto replenishment request.\n- **Release 2** — 3.1.1 shift scheduling; 3.2.1 daily cash reconciliation + discrepancy alert; 4.2.1 central catalogue/pricing config; 2.3.1 cross-location stock reconciliation; 4.3.1 campaign push.\n- **Release 3** — 4.1.1 real-time KPI dashboard; 3.3.1 staff performance tracking; supplier delivery note ↔ PO matching; MFA/audit log compliance.\n\n| Release | User tasks (story) |\n|---|---|\n| R1 | 1.1.1, 1.2.1, 1.3.1, 2.1.1, 2.2.1 |\n| R2 | 3.1.1, 3.2.1, 4.2.1, 2.3.1, 4.3.1 |\n| R3 | 4.1.1, 3.3.1, 4.4.1 (supplier EDI), 2.1.2 (audit log) |",
+      "answerSource": "ai_suggested",
+      "diagram": "flowchart LR\n  subgraph R1[Release 1]\n    A1[Scan & record transaction]\n    A2[Apply promotion/loyalty]\n    A3[Issue receipt]\n    A4[Real-time stock decrement]\n    A5[Auto replenishment request]\n  end\n  subgraph R2[Release 2]\n    B1[Shift scheduling]\n    B2[Cash reconciliation + alert]\n    B3[Central catalogue/pricing]\n    B4[Cross-location reconciliation]\n    B5[Campaign push]\n  end\n  subgraph R3[Release 3]\n    C1[Real-time KPI dashboard]\n    C2[Staff performance tracking]\n    C3[Supplier EDI matching]\n    C4[MFA + audit log]\n  end\n  R1 --> R2 --> R3",
+      "notes": ""
+    }
+  ]
+}

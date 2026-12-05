@@ -1,0 +1,57 @@
+{
+  "exams": [
+    {
+      "slug": "fe",
+      "group": "FE",
+      "title": "SP26 — FE",
+      "subtitle": "Final Exam · 50 câu trắc nghiệm",
+      "examType": "FE",
+      "totalQuestions": 50,
+      "source": "OCR from images",
+      "withAnswers": true
+    },
+    {
+      "slug": "re",
+      "group": "FE",
+      "title": "SP26 — FE (RE)",
+      "subtitle": "Final Exam RE · 50 câu trắc nghiệm",
+      "examType": "FE",
+      "totalQuestions": 50,
+      "source": "OCR from images (.md đề + ảnh đáp án)",
+      "withAnswers": true
+    },
+    {
+      "slug": "b5",
+      "group": "PE",
+      "title": "SP26 — B5 PE",
+      "subtitle": "Practical Exam · Hotel Booking (HOBS)",
+      "examType": "PE",
+      "totalQuestions": 6,
+      "totalPoints": 10,
+      "source": "AI solved",
+      "withAnswers": true
+    },
+    {
+      "slug": "no1",
+      "group": "PE",
+      "title": "SP26 — NO1 PE",
+      "subtitle": "Practical Exam · Convenient Store (CSCMS)",
+      "examType": "PE",
+      "totalQuestions": 6,
+      "totalPoints": 10,
+      "source": "AI solved",
+      "withAnswers": true
+    },
+    {
+      "slug": "no2",
+      "group": "PE",
+      "title": "SP26 — NO2 PE",
+      "subtitle": "Practical Exam · Clinic Management (CMS)",
+      "examType": "PE",
+      "totalQuestions": 6,
+      "totalPoints": 10,
+      "source": "AI solved",
+      "withAnswers": true
+    }
+  ]
+}
