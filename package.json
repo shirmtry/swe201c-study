@@ -10,6 +10,8 @@
     "preview": "vite preview --host 127.0.0.1",
     "deploy": "npm run build && node scripts/make-prebuilt.mjs && vercel deploy --prebuilt --prod --yes",
     "build:exe": "node scripts/build-exe.mjs",
+    "build:pe": "node scripts/build-pe-folder.mjs",
+    "deploy:pe": "npm run build:pe && cd pe && vercel deploy --prod --yes",
     "i18n": "node scripts/apply-english.mjs"
   },
   "dependencies": {

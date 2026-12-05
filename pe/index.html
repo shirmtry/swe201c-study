@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="SWE201C PE — bài làm thực hành B5, NO1, NO2. Đề và bài làm song song, có thể ẩn đề để đọc bài làm."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>SWE201C PE — Bài làm thực hành</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#/" aria-label="Về trang chủ">
+          <span class="brand-mark">PE</span>
+          <span class="brand-text">
+            <strong>SWE201C · PE</strong>
+            <small>Bài thực hành — B5 · NO1 · NO2</small>
+          </span>
+        </a>
+
+        <nav class="paper-tabs" id="paper-tabs" aria-label="Chọn đề PE"></nav>
+
+        <div class="top-actions">
+          <button type="button" class="btn btn-ghost" id="toggle-exam" aria-pressed="false" title="Ẩn/hiện phần đề">
+            <span class="eye" aria-hidden="true"></span>
+            <span id="toggle-exam-label">Ẩn đề</span>
+          </button>
+          <button type="button" class="btn btn-icon" id="toggle-theme" aria-label="Đổi giao diện sáng/tối" title="Sáng/tối">
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="app" aria-live="polite">
+      <div class="loading">
+        <span class="spinner" aria-hidden="true"></span>
+        Đang tải bài PE…
+      </div>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <div class="lightbox-backdrop" data-close></div>
+      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="Ảnh đề gốc">
+        <div class="lightbox-head">
+          <strong id="lightbox-title">Ảnh đề</strong>
+          <button type="button" class="btn btn-icon" data-close aria-label="Đóng">✕</button>
+        </div>
+        <div class="lightbox-body" id="lightbox-body"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="vendor/marked.min.js"></script>
+    <script src="vendor/mermaid.min.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

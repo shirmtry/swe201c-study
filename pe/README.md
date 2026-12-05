@@ -1,0 +1,63 @@
+# SWE201C · PE — bài làm thực hành
+
+Thư mục này là một **website tĩnh độc lập**, chỉ chứa 3 đề **PE** (Practical Exam):
+
+| Slug | Đề | Nội dung | Câu | Điểm |
+| --- | --- | --- | --- | --- |
+| `b5` | SP26 — B5 PE | Hotel Booking (HOBS) | 6 | 10 |
+| `no1` | SP26 — NO1 PE | Convenient Store (CSCMS) | 6 | 10 |
+| `no2` | SP26 — NO2 PE | Clinic Management (CMS) | 6 | 10 |
+
+FE **không** nằm trong thư mục này.
+
+## Chạy thử
+
+Không cần build. Chỉ cần một static server (do trình duyệt chặn `fetch()` khi mở `file://`):
+
+```powershell
+npx serve pe
+# hoặc
+npx http-server pe
+```
+
+Sau đó mở link mà server in ra.
+
+## Có gì trong đây
+
+- `index.html` — khung trang.
+- `assets/style.css` — giao diện sáng/tối, responsive, style khi in.
+- `assets/app.js` — hash routing, render markdown, sơ đồ Mermaid, ẩn/hiện đề, copy bài làm, lightbox ảnh đề.
+- `data/` — 3 file JSON đã chuẩn hoá (Unicode NFC, whitespace gọn) + `index.json`.
+- `images/` — ảnh đề gốc của từng bài.
+- `vendor/` — `marked` và `mermaid` bundle sẵn, không phụ thuộc CDN.
+
+## Tính năng chính
+
+- **Đề và bài làm song song**: mỗi câu là một hàng, đề bên trái — bài làm bên phải.
+- **Ẩn đề**: nút `Ẩn đề` trên thanh trên cùng (lưu lựa chọn vào `localStorage`), hoặc nút `Ẩn đề` riêng từng câu.
+- **Chế độ xem**: `Đề + bài làm` / `Chỉ bài làm`.
+- **Ảnh đề gốc**: mở lightbox 3 trang ảnh của từng đề.
+- **Copy bài làm** từng câu, **In / PDF** toàn bộ.
+- **Dark mode**, tự nhớ lựa chọn.
+- **Sơ đồ Mermaid** (câu 5, 6) render trực tiếp.
+
+## Deploy lên Vercel
+
+Từ thư mục gốc repo:
+
+```powershell
+cd pe
+vercel deploy --prod --yes
+```
+
+Lần đầu Vercel sẽ hỏi/tạo project; các lần sau chỉ cần chạy lại lệnh trên. Không cần `buildCommand` vì đây là static site.
+
+## Cập nhật dữ liệu
+
+Nếu sửa `public/data/b5.json`, `no1.json`, `no2.json` hoặc ảnh trong `public/images/`, chạy lại:
+
+```powershell
+node scripts/build-pe-folder.mjs
+```
+
+Script sẽ chuẩn hoá lại nội dung, chép ảnh và bundle lại `marked`/`mermaid` vào `pe/`.
