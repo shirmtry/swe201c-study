@@ -35,6 +35,7 @@ npx http-server pe
 ## Tính năng chính
 
 - **Đề và bài làm song song**: mỗi câu là một hàng, đề bên trái — bài làm bên phải.
+- **Hướng dẫn & suy luận tiếng Việt**: mỗi câu có thêm khối `Hướng dẫn làm & suy luận` gồm 3 phần: trích xuất suy luận, các bước làm, mẹo ăn điểm. Phần **bài làm vẫn giữ nguyên tiếng Anh**.
 - **Ẩn đề**: nút `Ẩn đề` trên thanh trên cùng (lưu lựa chọn vào `localStorage`), hoặc nút `Ẩn đề` riêng từng câu.
 - **Chế độ xem**: `Đề + bài làm` / `Chỉ bài làm`.
 - **Ảnh đề gốc**: mở lightbox 3 trang ảnh của từng đề.
@@ -44,7 +45,13 @@ npx http-server pe
 
 ## Deploy lên Vercel
 
-Từ thư mục gốc repo:
+Cách nhanh nhất từ thư mục gốc repo:
+
+```powershell
+npm run deploy:pe
+```
+
+Hoặc deploy thủ công:
 
 ```powershell
 cd pe
@@ -55,10 +62,10 @@ Lần đầu Vercel sẽ hỏi/tạo project; các lần sau chỉ cần chạy 
 
 ## Cập nhật dữ liệu
 
-Nếu sửa `public/data/b5.json`, `no1.json`, `no2.json` hoặc ảnh trong `public/images/`, chạy lại:
+Nếu sửa `public/data/b5.json`, `no1.json`, `no2.json`, ảnh trong `public/images/`, hoặc nội dung hướng dẫn trong `scripts/pe-guides.mjs`, chạy lại:
 
 ```powershell
 node scripts/build-pe-folder.mjs
 ```
 
-Script sẽ chuẩn hoá lại nội dung, chép ảnh và bundle lại `marked`/`mermaid` vào `pe/`.
+Script sẽ chuẩn hoá lại nội dung, gắn hướng dẫn tiếng Việt vào từng câu, chép ảnh và bundle lại `marked`/`mermaid` vào `pe/`.

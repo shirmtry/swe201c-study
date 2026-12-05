@@ -5,12 +5,14 @@
 //
 //   node scripts/build-pe-folder.mjs
 //
-// Sources: public/data/<slug>.json and public/images/<slug>/*
-// The exam text and the solutions are kept intact; only whitespace/Unicode is
-// normalised so the same markdown renders identically everywhere.
+// Sources: public/data/<slug>.json, public/images/<slug>/* and the Vietnamese
+// study guides in scripts/pe-guides.mjs. The exam text, the English solutions
+// and the guides are kept intact; only whitespace/Unicode is normalised so the
+// same markdown renders identically everywhere.
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PE_GUIDES } from './pe-guides.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, 'pe');
@@ -51,15 +53,21 @@ function normalizePaper(slug) {
   if (!existsSync(source)) throw new Error(`missing source paper: ${source}`);
   const paper = cleanField(JSON.parse(readFileSync(source, 'utf8')));
 
-  paper.questions = (paper.questions || []).map((q, index) => ({
-    ...q,
-    id: q.id || `q${q.number || index + 1}`,
-    number: Number(q.number || index + 1),
-    content: clean(q.content),
-    answer: clean(q.answer),
-    notes: clean(q.notes),
-    diagram: clean(q.diagram),
-  }));
+  paper.questions = (paper.questions || []).map((q, index) => {
+    const number = Number(q.number || index + 1);
+    const guide = PE_GUIDES[slug]?.[number];
+    const next = {
+      ...q,
+      id: q.id || `q${number}`,
+      number,
+      content: clean(q.content),
+      answer: clean(q.answer),
+      notes: clean(q.notes),
+      diagram: clean(q.diagram),
+    };
+    if (guide) next.guide = cleanField(guide);
+    return next;
+  });
   paper.caseStudy = clean(paper.caseStudy);
   paper.title = clean(paper.title);
   paper.subtitle = clean(paper.subtitle);

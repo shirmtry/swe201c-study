@@ -167,7 +167,7 @@
           <div class="chips">
             <span class="chip"><b>${paper.totalQuestions}</b> câu</span>
             <span class="chip"><b>${formatPoints(paper.totalPoints)}</b></span>
-            <span class="chip">Bài làm có sẵn</span>
+            <span class="chip">Hướng dẫn VI + bài làm EN</span>
           </div>
           <div class="card-foot">
             Mở đề &amp; bài làm <span class="arrow">→</span>
@@ -179,16 +179,18 @@
     app.innerHTML = `
       <section class="hero">
         <p class="eyebrow">SWE201C · Practical Exam</p>
-        <h1>Bài làm <span>PE</span> — đề và đáp án song song</h1>
+        <h1>Bài làm <span>PE</span> — hướng dẫn Việt, bài giải Anh</h1>
         <p class="lead">
           Chỉ gồm 3 đề thực hành: <strong>B5</strong>, <strong>NO1</strong> và <strong>NO2</strong>.
           Mỗi câu hiển thị đề ở bên trái và bài làm ở bên phải; bấm <strong>Ẩn đề</strong> để đọc bài làm
-          trên toàn bộ chiều rộng.
+          trên toàn bộ chiều rộng. Dưới mỗi câu có thêm <strong>hướng dẫn làm &amp; suy luận bằng tiếng Việt</strong>;
+          phần bài làm giữ nguyên tiếng Anh.
         </p>
         <div class="hero-chips">
           <span class="chip accent">${papers.length} đề PE</span>
           <span class="chip"><b>${papers.reduce((sum, p) => sum + (p.totalQuestions || 0), 0)}</b> câu hỏi</span>
           <span class="chip"><b>${papers.reduce((sum, p) => sum + (Number(p.totalPoints) || 0), 0)}</b> điểm</span>
+          <span class="chip">Hướng dẫn tiếng Việt</span>
           <span class="chip">Không gồm FE</span>
         </div>
       </section>
@@ -198,8 +200,9 @@
       <div class="note">
         <span aria-hidden="true">ℹ️</span>
         <p style="margin:0">
-          <strong>Bài làm PE do AI đề xuất</strong> — ngắn gọn, bám sát case study. Hãy đối chiếu lại với slide
-          môn học trước khi nộp. Phần <em>đề</em> có thể ẩn/hiện bất cứ lúc nào.
+          <strong>Bài làm PE do AI đề xuất</strong> — ngắn gọn, bám sát case study. Mỗi câu có thêm
+          <strong>hướng dẫn &amp; suy luận tiếng Việt</strong> để bạn tự viết trước, rồi mới đối chiếu với
+          bài làm tiếng Anh. Hãy kiểm tra lại với slide môn học trước khi nộp. Phần <em>đề</em> có thể ẩn/hiện bất cứ lúc nào.
         </p>
       </div>
     `;
@@ -215,6 +218,7 @@
       `<span class="chip"><b>${paper.questions.length}</b> câu</span>`,
       paper.totalPoints ? `<span class="chip"><b>${formatPoints(paper.totalPoints)}</b></span>` : '',
       paper.source ? `<span class="chip">${escapeHtml(paper.source)}</span>` : '',
+      `<span class="chip guide-chip">Hướng dẫn tiếng Việt</span>`,
       `<span class="chip accent">PE · ${escapeHtml(paper.slug.toUpperCase())}</span>`,
     ]
       .filter(Boolean)
@@ -227,6 +231,43 @@
             <details class="diagram" open>
               <summary>Sơ đồ minh hoạ</summary>
               <div class="mermaid" data-mermaid data-diagram="${escapeHtml(q.diagram)}"></div>
+            </details>`
+          : '';
+
+        const guide = q.guide
+          ? `
+            <details class="guide" open>
+              <summary>
+                <span class="guide-dot" aria-hidden="true"></span>
+                Hướng dẫn làm &amp; suy luận
+                <span class="guide-tag">Tiếng Việt</span>
+              </summary>
+              <div class="guide-body">
+                ${
+                  q.guide.reasoning
+                    ? `<section class="guide-block">
+                        <h4>Trích xuất suy luận</h4>
+                        <div class="md">${md(q.guide.reasoning)}</div>
+                      </section>`
+                    : ''
+                }
+                ${
+                  q.guide.steps
+                    ? `<section class="guide-block">
+                        <h4>Các bước làm</h4>
+                        <div class="md">${md(q.guide.steps)}</div>
+                      </section>`
+                    : ''
+                }
+                ${
+                  q.guide.tips
+                    ? `<section class="guide-block guide-tips">
+                        <h4>Mẹo ăn điểm</h4>
+                        <div class="md">${md(q.guide.tips)}</div>
+                      </section>`
+                    : ''
+                }
+              </div>
             </details>`
           : '';
 
@@ -247,11 +288,12 @@
                 ${q.notes ? `<p class="chip" style="margin-top:14px">${escapeHtml(q.notes)}</p>` : ''}
               </article>
               <article class="panel answer-panel">
-                <div class="panel-label">Bài làm</div>
+                <div class="panel-label">Bài làm · English</div>
                 <div class="md">${q.answer ? md(q.answer) : '<p><em>Chưa có bài làm cho câu này.</em></p>'}</div>
                 ${diagram}
               </article>
             </div>
+            ${guide}
           </section>`;
       })
       .join('');

@@ -796,6 +796,118 @@ body.hide-exam .answer-panel {
   grid-template-columns: minmax(0, 1fr);
 }
 
+/* ---------- Vietnamese study guide ---------- */
+.guide {
+  border-top: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--green) 5%, transparent), transparent 160px),
+    color-mix(in srgb, var(--green-soft) 42%, var(--surface));
+}
+
+.guide > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 18px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.guide > summary::-webkit-details-marker {
+  display: none;
+}
+
+.guide-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  background: var(--green);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--green) 14%, transparent);
+}
+
+.guide-tag {
+  margin-left: auto;
+  border: 1px solid color-mix(in srgb, var(--green) 35%, var(--border));
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--green);
+  padding: 2px 8px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.guide > summary::after {
+  content: '⌄';
+  color: var(--green);
+  font-size: 14px;
+  line-height: 1;
+  transition: transform 150ms ease;
+}
+
+.guide[open] > summary::after {
+  transform: rotate(180deg);
+}
+
+.guide-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 12px;
+  padding: 0 18px 18px;
+}
+
+.guide-block {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface);
+  padding: 12px 14px;
+}
+
+.guide-block h4 {
+  margin: 0 0 8px;
+  color: var(--green);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.guide-block .md {
+  font-size: 13px;
+  line-height: 1.62;
+}
+
+.guide-block .md h1,
+.guide-block .md h2,
+.guide-block .md h3,
+.guide-block .md h4 {
+  margin-top: 0.55em;
+}
+
+.guide-block .md > * + * {
+  margin-top: 0.55em;
+}
+
+.guide-tips {
+  border-color: color-mix(in srgb, var(--amber) 32%, var(--border));
+  background: var(--amber-soft);
+}
+
+.guide-tips h4 {
+  color: var(--amber);
+}
+
+.chip.guide-chip {
+  border-color: color-mix(in srgb, var(--green) 32%, var(--border));
+  background: var(--green-soft);
+  color: var(--green);
+}
+
 /* ---------- markdown ---------- */
 .md {
   font-size: 14px;
@@ -1089,6 +1201,15 @@ pre.mermaid-error {
     border-bottom: 1px solid var(--border);
   }
 
+  .guide-body {
+    grid-template-columns: 1fr;
+    padding: 0 14px 14px;
+  }
+
+  .guide > summary {
+    padding: 12px 14px;
+  }
+
   .hero::after {
     font-size: 100px;
     right: 14px;
@@ -1184,6 +1305,16 @@ pre.mermaid-error {
   body.hide-exam .qa-grid,
   .qa.exam-off .qa-grid {
     grid-template-columns: 1fr;
+  }
+
+  .guide-body,
+  .guide:not([open]) .guide-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .guide > summary::after {
+    display: none;
   }
 
   .case-study:not([open]) .case-body {

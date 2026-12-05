@@ -24,7 +24,12 @@
       "answer": "**Agree — Kanban fits CSCMS.**\n\n- **Visualise the workflow:** a board To Do → Dev → Review → Test → Deploy → Done for every feature and every store onboarding wave.\n- **Limit WIP:** split the 4–5 developers; cap 2 items per column (dev/test) so the team never onboards 200 stores at once.\n- **Manage flow:** measure cycle time per store go-live; deploy continuously instead of in fixed sprints.\n- **Make policies explicit:** definition of done, onboarding checklist, POS-integration policy and incident escalation thresholds.\n- **Implement feedback loops:** a daily replenishment/review meeting with store-ops representatives; a demo every 2 weeks.\n- **Improve collaboratively / evolve experimentally:** use classes of service on the board (urgent POS bug vs. new feature).\n- **Project fit:** requirements appear gradually as stores are onboarded, deployment is continuous, and the team is 4–5 developers + BA + store-ops → a **pull system** fits better than fixed sprints.\n- **Caveat:** a planning/replenishment cadence and a release plan (2 months → 12 months) are still needed → **Kanban + Scrum (hybrid)** is a valid option.",
       "answerSource": "ai_suggested",
       "notes": "",
-      "diagram": ""
+      "diagram": "",
+      "guide": {
+        "reasoning": "**Dạng bài:** hỏi có đồng ý dùng Kanban cho dự án không; sau đó nêu principles/practices và match với case.\n\n**Suy luận:**\n- CSCMS thay thế nhiều công cụ rời rạc, mỗi cửa hàng đang vận hành độc lập, yêu cầu xuất hiện dần khi onboard từng cửa hàng → rất hợp với **pull system** và flow liên tục của Kanban.\n- Đề cho mốc: cửa hàng đầu tiên trong 2 tháng, toàn chuỗi trong 12 tháng, tính năng deploy liên tục → Kanban hợp hơn sprint cố định.\n- Đội 4–5 dev + BA + đại diện store-ops → cần giới hạn WIP để tránh ôm quá nhiều việc.\n- Tuy nhiên vẫn cần nhịp planning/replenishment và release plan → có thể dùng **Kanban + Scrum hybrid**.",
+        "steps": "1. Kết luận: “Agree — Kanban fits CSCMS”.\n2. Nêu 6 principles/practices: visualize workflow, limit WIP, manage flow, make policies explicit, implement feedback loops, improve collaboratively.\n3. Với mỗi principle, gắn một bằng chứng trong case.\n4. Nêu cách áp dụng cụ thể: board, WIP limit, cycle time, definition of done, classes of service.\n5. Kết luận có điều kiện: vẫn cần cadence/release plan; hybrid là hợp lý.",
+        "tips": "- Đừng nói Kanban “không cần kế hoạch”; Kanban vẫn cần cadence và release plan.\n- Phải có **WIP limit** và **flow metrics**; đây là điểm phân biệt Kanban với làm việc tự do.\n- Dùng bằng chứng: onboard từng cửa hàng, deploy liên tục, 2 tháng → 12 tháng.\n- Nêu classes of service cho bug POS khẩn cấp và feature mới."
+      }
     },
     {
       "id": "q2",
@@ -34,7 +39,12 @@
       "answer": "**a. Type/level (0.7) — the V-model, four levels:**\n\n- **Unit test** — white-box/structural: checks the program structure (statement/branch coverage).\n- **Integration test** — checks the interfaces and communication between modules.\n- **System test** — black-box against the **functional requirements**, end to end.\n- **Acceptance test (UAT)** — against the customer's business needs.\n\n**b. Who performs each level (0.3):**\n\n- Unit → the **developer** who wrote the code (knows the internals, needs white-box, runs fast in CI).\n- Integration → **developer + tester** (understand the interfaces and the build environment).\n- System → an **independent tester/QA** (black-box perspective, not biased by the code, driven by the requirements).\n- Acceptance → the **customer/product owner + business representatives** (the people who confirm business value).",
       "answerSource": "ai_suggested",
       "notes": "",
-      "diagram": ""
+      "diagram": "",
+      "guide": {
+        "reasoning": "**Dạng bài:** nhận diện mô hình kiểm thử khi đề mô tả các mức test từ nhỏ đến lớn.\n\n**Suy luận:**\n- “Từ đơn vị nhỏ nhất lên hệ thống tích hợp” là cách nói của **V-model**.\n- Unit test kiểm tra **cấu trúc chương trình** → white-box.\n- Các mức cao hơn kiểm tra **functional requirements** → black-box, đi từ integration → system → acceptance.\n- Câu (b) không hỏi “ai giỏi nhất” mà hỏi **ai phù hợp với từng mức và vì sao**. Mỗi mức cần một góc nhìn khác nhau: người viết code, người hiểu interface, QA độc lập, và khách hàng/đại diện nghiệp vụ.",
+        "steps": "1. Mở bài: xác định ngay đây là **V-model với 4 mức**.\n2. Nêu từng mức theo thứ tự: Unit → Integration → System → Acceptance.\n3. Với mỗi mức, ghi rõ **mục tiêu** và **cách kiểm tra**: white-box hay black-box, kiểm tra cấu trúc hay yêu cầu chức năng.\n4. Trả lời câu (b) bằng cách ghép người thực hiện với từng mức.\n5. Giải thích ngắn gọn lý do: hiểu code, hiểu interface, độc lập với code, hiểu giá trị nghiệp vụ.",
+        "tips": "- Đừng nhầm **system test** với **acceptance test**: system test bám functional requirements; acceptance test bám nhu cầu kinh doanh của khách hàng.\n- Nhớ cặp từ khóa: unit = white-box/structural; system = black-box/functional.\n- Phần (b) chỉ 0.3 điểm nên viết ngắn, mỗi mức một dòng là đủ.\n- Có thể dùng chung câu trả lời này cho cả B5, NO1 và NO2 vì đề giống nhau."
+      }
     },
     {
       "id": "q3",
@@ -44,7 +54,12 @@
       "answer": "**Functional (5)**\n\n- F1: A cashier scans products at the POS; the system records the transaction, applies promotions/loyalty discounts and issues a printed or digital receipt.\n- F2: Store inventory is decremented in real time; below the reorder threshold the system automatically sends a replenishment request to the nearest warehouse.\n- F3: Warehouse staff receive pick-and-pack orders on their handheld devices and update dispatch status; the system reconciles stock across the whole chain.\n- F4: A store manager sets shift schedules, logs the daily cash reconciliation and tracks staff performance; any cash discrepancy alerts the store manager and HQ finance.\n- F5: An HQ admin views a real-time dashboard of sales/margin/inventory KPIs, configures the catalogue and pricing rules and pushes campaigns; suppliers submit electronic delivery notes matched against purchase orders and discrepancies are flagged.\n\n**Security (3)**\n\n- S1: Role-based credentials plus **MFA** are mandatory for store-manager and HQ accounts.\n- S2: Data is encrypted with **TLS 1.3** in transit and **AES-256** at rest.\n- S3: A **tamper-evident audit log** records every transaction, stock adjustment and configuration change, retained for **≥3 years**.\n\n**Scalability (2)**\n\n- SC1: Support **≥200 concurrent POS sessions** without degrading performance.\n- SC2: The backend scales **horizontally** via container orchestration; every inter-service API is **stateless and versioned** so modules can be deployed independently.\n- (Related performance: POS <1 s, dashboard <2 s, 99.9% uptime with failover.)",
       "answerSource": "ai_suggested",
       "notes": "",
-      "diagram": ""
+      "diagram": "",
+      "guide": {
+        "reasoning": "**Dạng bài:** phân loại requirement thành functional, security, scalability.\n\n**Suy luận:**\n- Case NO1 có một đoạn riêng về security và một đoạn riêng về scalability, nên chỉ cần bám đúng các câu trong đó.\n- **Functional**: bán hàng, tồn kho, replenishment, quản lý ca, dashboard, catalogue/pricing, supplier EDI.\n- **Security**: MFA, TLS 1.3, AES-256, audit log tamper-evident ≥3 năm.\n- **Scalability**: ≥200 POS đồng thời, scale ngang bằng container orchestration, API stateless và versioned.\n- Cẩn thận không lấy “POS <1 giây” hay “dashboard <2 giây” vào scalability; đó là performance.",
+        "steps": "1. Viết 5 functional requirement, mỗi câu có actor + hành động + kết quả.\n2. Lấy đúng 3 security requirement từ đoạn security.\n3. Lấy đúng 2 scalability requirement từ đoạn scalability.\n4. Giữ nguyên các con số: 200 POS, 3 năm, TLS 1.3, AES-256.\n5. Kiểm tra lại không trộn performance vào scalability.",
+        "tips": "- Security và scalability là hai nhóm dễ bị trộn; hãy đọc đúng đoạn của đề.\n- “Stateless và versioned” là scalability/kiến trúc, không phải functional.\n- Audit log ≥3 năm là security/compliance.\n- Có thể thêm ghi chú performance riêng, nhưng vẫn phải đủ 5 + 3 + 2."
+      }
     },
     {
       "id": "q4",
@@ -54,7 +69,12 @@
       "answer": "1. **As a** cashier, **I want** to scan items and apply promotions/loyalty discounts at the POS **so that** checkout completes in under 1 second and the customer gets a receipt.\n2. **As a** store manager, **I want** real-time stock levels with an automatic replenishment request below the reorder threshold **so that** fast-moving products never go out of stock.\n3. **As a** warehouse staff member, **I want** pick-and-pack orders and dispatch updates on my handheld **so that** stock is reconciled across all locations automatically.\n4. **As a** store manager, **I want** to log the daily cash reconciliation and be alerted on any discrepancy **so that** the HQ finance team can act immediately.\n5. **As an** HQ administrator, **I want** a real-time KPI dashboard plus central catalogue/pricing configuration and campaign push **so that** I can manage the whole chain consistently.\n\n- (Extra: **As a** supplier, **I want** to submit electronic delivery notes matched against purchase orders **so that** discrepancies are flagged before goods enter stock.)",
       "answerSource": "ai_suggested",
       "notes": "",
-      "diagram": ""
+      "diagram": "",
+      "guide": {
+        "reasoning": "**Dạng bài:** chuyển requirement thành user story.\n\n**Suy luận:**\n- Chọn 5 chức năng đại diện cho các actor khác nhau để bài sinh động: cashier, store manager, warehouse staff, HQ admin.\n- Mỗi story cần actor + nhu cầu + giá trị. Phần “so that” nên gắn với mục tiêu vận hành: checkout nhanh, không hết hàng, stock khớp, xử lý lệch tiền, quản lý toàn chuỗi.\n- Không nên chọn 5 story đều là “HQ admin xem dashboard”; sẽ mất điểm vì thiếu phạm vi nghiệp vụ.",
+        "steps": "1. Chọn 5 requirement chức năng ở câu 3.\n2. Gán actor cụ thể cho từng requirement.\n3. Viết “I want …” bằng một hành động rõ ràng.\n4. Viết “so that …” bằng kết quả kinh doanh/vận hành.\n5. Kiểm tra lại: câu có đúng format, có giá trị, và không trùng ý không.",
+        "tips": "- “So that” không được chỉ lặp lại “I want”.\n- Dùng actor thật: cashier, store manager, warehouse staff, HQ administrator, supplier.\n- Có thể thêm acceptance criteria phía sau nếu muốn ăn điểm trình bày.\n- Câu trả lời mẫu giữ tiếng Anh; phần này chỉ là cách nghĩ để viết."
+      }
     },
     {
       "id": "q5",
@@ -64,7 +84,12 @@
       "answer": "**1. Observer (Publish–Subscribe)**\n\n- **Intent:** the Subject changes state and notifies every registered Observer automatically.\n- **Applied to CSCMS:** Subject = InventoryService/PromotionService; Observers = POS terminal, HQ dashboard, replenishment service and cash-discrepancy alert.\n- **Benefit:** when stock drops below the threshold, the POS, dashboard and warehouse update together without hard coupling.\n\n**2. Adapter (or Facade)**\n\n- **Intent:** an Adapter converts the interface of a legacy POS terminal or supplier (EDI) into the CSCMS standard interface; a Facade exposes several services behind one simple API.\n- **Applied to CSCMS:** LegacyPosAdapter and SupplierEdiAdapter (delivery note ↔ PO); a CheckoutFacade wraps scan → promotion → inventory → receipt.\n- **Benefit:** 200 stores with different POS models are onboarded without touching the core; changing a supplier means adding an adapter.",
       "answerSource": "ai_suggested",
       "diagram": "flowchart LR\n  POS[POS terminal legacy] --> AD[PosAdapter]\n  POS2[Modern POS terminal] --> AD\n  AD --> CK[CheckoutFacade]\n  CK --> INV[InventoryService]\n  INV --> OB[Observer: Dashboard/Replenishment/Alert]\n  SUP[Supplier EDI] --> AD2[SupplierEdiAdapter]\n  AD2 --> PO[PurchaseOrderService]",
-      "notes": ""
+      "notes": "",
+      "guide": {
+        "reasoning": "**Dạng bài:** chọn 2 design patterns áp dụng cho CSCMS.\n\n**Suy luận:**\n- CSCMS có nhiều hệ thống cũ và nhiều loại POS khác nhau → **Adapter** rất hợp để chuyển interface legacy về interface chuẩn.\n- Khi tồn kho, khuyến mãi, dashboard và cảnh báo cần cập nhật cùng lúc → **Observer** rất hợp.\n- Có thể chọn **Facade** thay cho Adapter nếu muốn nhấn mạnh việc gói nhiều bước checkout sau một API đơn giản.\n- Bài làm mẫu chọn Observer + Adapter/Facade; điều quan trọng là mô tả được intent, role mapping và lợi ích.",
+        "steps": "1. Chọn 2 pattern: Observer và Adapter (hoặc Facade).\n2. Observer: Subject = InventoryService/PromotionService; Observers = POS, dashboard, replenishment, alert.\n3. Adapter/Facade: LegacyPosAdapter, SupplierEdiAdapter, CheckoutFacade.\n4. Nêu lợi ích: onboard 200 cửa hàng mà không sửa core; thay supplier chỉ cần thêm adapter.\n5. Có thể thêm sơ đồ Mermaid.",
+        "tips": "- Phải gắn với bối cảnh 200 cửa hàng và nhiều loại POS; đây là lý do chọn Adapter.\n- Observer giúp real-time update, giảm coupling.\n- Facade giúp đơn giản hóa luồng checkout, nhưng không thay thế Adapter.\n- Đừng chọn Singleton chỉ vì “tiện”; phải có lý do thiết kế."
+      }
     },
     {
       "id": "q6",
@@ -74,7 +99,12 @@
       "answer": "**A. Activities and user tasks**\n\n1. Sell products at the POS\n   - 1.1 Scan a product and record the transaction\n   - 1.2 Apply the promotion and loyalty discount\n   - 1.3 Issue a printed/digital receipt\n2. Control inventory\n   - 2.1 Decrement stock in real time\n   - 2.2 Trigger the replenishment request\n   - 2.3 Reconcile stock across locations\n3. Manage store operations\n   - 3.1 Set shift schedules\n   - 3.2 Log the daily cash reconciliation\n   - 3.3 Track staff performance\n4. Configure chain-wide sales\n   - 4.1 Monitor sales/margin/inventory KPIs\n   - 4.2 Configure the catalogue and pricing rules\n   - 4.3 Push promotions to the stores\n\n**B. Releases**\n\n- **Release 1** — 1.1.1 scan & record; 1.2.1 apply promotion/loyalty; 1.3.1 issue receipt; 2.1.1 real-time stock decrement; 2.2.1 automatic replenishment request.\n- **Release 2** — 3.1.1 shift scheduling; 3.2.1 daily cash reconciliation + discrepancy alert; 4.2.1 central catalogue/pricing config; 2.3.1 cross-location stock reconciliation; 4.3.1 campaign push.\n- **Release 3** — 4.1.1 real-time KPI dashboard; 3.3.1 staff performance tracking; supplier delivery note ↔ PO matching; MFA/audit-log compliance.\n\n| Release | User tasks (story) |\n|---|---|\n| R1 | 1.1.1, 1.2.1, 1.3.1, 2.1.1, 2.2.1 |\n| R2 | 3.1.1, 3.2.1, 4.2.1, 2.3.1, 4.3.1 |\n| R3 | 4.1.1, 3.3.1, supplier EDI matching, audit log |",
       "answerSource": "ai_suggested",
       "diagram": "flowchart LR\n  subgraph R1[Release 1]\n    A1[Scan & record transaction]\n    A2[Apply promotion/loyalty]\n    A3[Issue receipt]\n    A4[Real-time stock decrement]\n    A5[Auto replenishment request]\n  end\n  subgraph R2[Release 2]\n    B1[Shift scheduling]\n    B2[Cash reconciliation + alert]\n    B3[Central catalogue/pricing]\n    B4[Cross-location reconciliation]\n    B5[Campaign push]\n  end\n  subgraph R3[Release 3]\n    C1[Real-time KPI dashboard]\n    C2[Staff performance tracking]\n    C3[Supplier EDI matching]\n    C4[MFA + audit log]\n  end\n  R1 --> R2 --> R3",
-      "notes": ""
+      "notes": "",
+      "guide": {
+        "reasoning": "**Dạng bài:** Story Map cho activity “Manage Product Sales”.\n\n**Suy luận:**\n- Xương sống nên đi theo hoạt động bán hàng: bán tại POS → kiểm soát tồn kho → quản lý vận hành cửa hàng → cấu hình bán hàng toàn chuỗi.\n- Release 1 nên là vòng lặp bán hàng cốt lõi: scan → áp khuyến mãi → in receipt → trừ kho → tạo yêu cầu replenishment.\n- Các phần quản trị như shift schedule, cash reconciliation, catalogue/pricing, campaign, KPI, supplier EDI, audit log nên ở R2–R3.\n- Đề nhấn mạnh 200 cửa hàng onboard dần, nên story map cũng nên thể hiện phạm vi tăng dần.",
+        "steps": "1. Xác định 4 activity: Sell products at the POS; Control inventory; Manage store operations; Configure chain-wide sales.\n2. Mỗi activity chia 3 task nhỏ.\n3. Đưa task vào 3 release theo giá trị và dependency.\n4. R1: luồng POS + inventory tối thiểu.\n5. R2: quản lý cửa hàng + cấu hình trung tâm + campaign.\n6. R3: KPI, staff performance, supplier EDI, MFA/audit.\n7. Vẽ bảng Release → task ID và sơ đồ nếu có.",
+        "tips": "- Đừng biến story map thành danh sách module kỹ thuật; hãy giữ góc nhìn người dùng.\n- Release 1 phải là một luồng bán hàng hoàn chỉnh, không phải chỉ “scan sản phẩm”.\n- Dùng ID nhất quán giữa bảng và sơ đồ.\n- Có thể thêm cột actor hoặc acceptance criteria nếu muốn rõ hơn."
+      }
     }
   ]
 }
