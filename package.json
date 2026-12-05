@@ -6,7 +6,7 @@
   "scripts": {
     "sync-data": "node scripts/sync-data.mjs",
     "dev": "vite --host 127.0.0.1",
-    "build": "node scripts/sync-data.mjs && vite build",
+    "build": "node scripts/sync-data.mjs && node scripts/build-site.mjs",
     "preview": "vite preview --host 127.0.0.1",
     "deploy": "npm run build && node scripts/make-prebuilt.mjs && vercel deploy --prebuilt --prod --yes",
     "build:exe": "node scripts/build-exe.mjs",

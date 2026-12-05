@@ -85,6 +85,26 @@ export const IconSpark = (p) => (
   </svg>
 );
 
+export const IconCheck = (p) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </svg>
+);
+
+export const IconClock = (p) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 7.5V12l3 2" />
+  </svg>
+);
+
+export const IconDownload = (p) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="M12 4v11m0 0 4-4m-4 4-4-4" />
+    <path d="M5 20h14" />
+  </svg>
+);
+
 export const IconZoom = (p) => (
   <svg viewBox="0 0 24 24" {...base} {...p}>
     <circle cx="11" cy="11" r="7" />

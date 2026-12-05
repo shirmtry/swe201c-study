@@ -8,5 +8,7 @@ public/images
 .env*
 
 # standalone Windows exe build output
-desktop/
+/desktop/
 sea/sea-prep.blob
+
+.tmp/
