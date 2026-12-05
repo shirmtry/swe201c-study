@@ -37,7 +37,13 @@ function QuestionCard({ q, highlight }) {
         ) : null}
       </div>
 
-      <p className="mt-3 whitespace-pre-line text-[15px] font-medium leading-relaxed">{q.content}</p>
+      {/\*\*|`/.test(q.content || '') ? (
+        <div className="md mt-3 text-[15px] font-medium leading-relaxed">
+          <Markdown text={q.content} />
+        </div>
+      ) : (
+        <p className="mt-3 whitespace-pre-line text-[15px] font-medium leading-relaxed">{q.content}</p>
+      )}
 
       {q.options?.length ? (
         <ul className="mt-3 flex flex-col gap-1.5">
@@ -111,7 +117,7 @@ function AnswerCard({ q, exam, shown, onShow, onHide, highlight }) {
                 <p>
                   <strong style={{ color: 'var(--accent)' }}>Answer: {q.correctAnswer}</strong>
                 </p>
-                {q.explanation ? <p style={{ color: 'var(--muted)' }}>{q.explanation}</p> : null}
+                {q.explanation ? <Markdown text={q.explanation} /> : null}
               </div>
             )
           ) : (
