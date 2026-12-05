@@ -1,0 +1,5 @@
+{
+  "main": "sea/server.cjs",
+  "output": "sea/sea-prep.blob",
+  "disableExperimentalSEAWarning": true
+}

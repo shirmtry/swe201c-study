@@ -6,3 +6,7 @@ public/images
 
 .vercel
 .env*
+
+# standalone Windows exe build output
+desktop/
+sea/sea-prep.blob

@@ -8,7 +8,8 @@
     "dev": "vite --host 127.0.0.1",
     "build": "node scripts/sync-data.mjs && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "deploy": "vercel --prod --yes"
+    "deploy": "vercel --prod --yes",
+    "build:exe": "node scripts/build-exe.mjs"
   },
   "dependencies": {
     "marked": "^14.1.3",
@@ -20,6 +21,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
     "@vitejs/plugin-react": "^4.3.3",
+    "postject": "^1.0.0-alpha.6",
     "tailwindcss": "^4.0.0",
     "vite": "^6.0.0"
   }
